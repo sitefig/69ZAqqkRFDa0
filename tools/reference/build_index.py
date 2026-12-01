@@ -1,6 +1,9 @@
-# python3 -I tools/reference/build_index.py   Reads .reference/ and writes .reference/index.json (English UI term -> translations and their source).
+# python3 -I tools/reference/build_index.py   Reads .reference/ and writes .reference/index.json (English UI term -> translations and their source),
+# from the sources listed with verdict ok in tools/reference/sources.json.
 import re,json,glob,os,collections,sys
 R=os.environ.get('REF_DIR') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','.reference')
+# Only sources whose licence was checked (tools/reference/sources.json, verdict ok) are indexed.
+OK={k for k,v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sources.json')))['sources'].items() if v.get('verdict')=='ok'}
 def norm(s):
     s=s.replace('…','...').replace('’',"'").replace('“','"').replace('”','"')
     s=re.sub(r'[&_](?=\w)','',s) if len(s)<40 else s
@@ -50,6 +53,7 @@ raw=collections.defaultdict(dict)
 langs=sorted({os.path.basename(p).split('.')[0] for p in glob.glob(R+'/wp/*.po')}|{'mt'})
 bad=re.compile(r'%[sd0-9$]|\{\$|\$\d|\{|\}|<|>|\[')
 def add(l,en,tr,src):
+    if ('wp' if src.startswith('wp-') else src) not in OK: return
     if not en or not tr or bad.search(en) or bad.search(tr): return
     if len(en)>90: return
     ne,nt=norm(en),norm(tr)

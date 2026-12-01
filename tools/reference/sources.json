@@ -1,0 +1,76 @@
+{
+  "checked_on": "2026-12-01",
+  "use": "Glossary only (owner, 2026-12-01, ticket 064): look up how a project translates a term, then write our own sentence. Do not copy reference strings into src/ in bulk. build_index.py indexes only sources with verdict ok.",
+  "sources": {
+    "django-admin": {
+      "files": ".reference/po/django-admin/<lang>.po",
+      "spdx": "BSD-3-Clause",
+      "evidence": "po header 'distributed under the same license as the Django package'; https://raw.githubusercontent.com/django/django/main/LICENSE is the 3-clause BSD text",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "django-conf": {
+      "files": ".reference/po/django-conf/<lang>.po",
+      "spdx": "BSD-3-Clause",
+      "evidence": "as django-admin",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "drupal": {
+      "files": ".reference/po/drupal/<lang>.po",
+      "spdx": "GPL-2.0-or-later",
+      "evidence": "po header names only the translation team; https://localize.drupal.org/ footer: 'All translations are submitted under the GNU GPL v2 license'",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "gitlab": {
+      "files": ".reference/po/gitlab/<lang>.po",
+      "spdx": "MIT",
+      "evidence": "no licence line in the po header; the file is locale/<lang>/gitlab.po, outside ee/, jh/ and doc/, so https://gitlab.com/gitlab-org/gitlab/-/raw/master/LICENSE puts it under 'MIT Expat'",
+      "verdict": "ok",
+      "languages": ["bg", "de", "es", "fr", "it", "pt"]
+    },
+    "gnome-shell": {
+      "files": ".reference/po/gnome-shell/<lang>.po",
+      "spdx": "GPL-2.0-or-later",
+      "evidence": "po header 'same license as the gnome-shell package'; meson.build of gnome-shell main: license: 'GPL-2.0-or-later'",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "gtk": {
+      "files": ".reference/po/gtk/<lang>.po",
+      "spdx": "LGPL-2.1-or-later",
+      "evidence": "meson.build of gtk main: license: 'LGPL-2.1-or-later'",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "odoo-web": {
+      "files": ".reference/po/odoo-web/<lang>.po",
+      "spdx": "LGPL-3.0-only",
+      "evidence": "no licence line in the po header; addons/web/__manifest__.py of odoo master: 'license': 'LGPL-3'",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "wp": {
+      "files": ".reference/wp/<lang>.{core,admin}.po",
+      "spdx": "GPL-2.0-or-later",
+      "evidence": "po header 'same license as the WordPress package'; https://raw.githubusercontent.com/WordPress/WordPress/master/license.txt: GPL version 2 or any later version",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "moz": {
+      "files": ".reference/moz/<lang>.<file>.ftl (Fluent, not po)",
+      "spdx": "MPL-2.0",
+      "evidence": "all 115 .ftl files carry the MPL 2.0 header",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    },
+    "mw": {
+      "files": ".reference/mw/<lang>.json (MediaWiki messages, not po)",
+      "spdx": "GPL-2.0-or-later",
+      "evidence": "https://raw.githubusercontent.com/wikimedia/mediawiki/master/COPYING: GNU GPL version 2 or later",
+      "verdict": "ok",
+      "languages": ["bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "sk", "sl", "sv"]
+    }
+  }
+}

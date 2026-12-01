@@ -62,11 +62,16 @@ test('length ratio is a warning above 3x', () => {
   assert.equal(errs('de', { 'Crawl now': 'x'.repeat(27) }).warnings.length, 0);
 });
 
-test('reviewed needs a named reviewer', () => {
-  assert.equal(checkStatus({ de: { status: 'reviewed' } }, languages).length, 2);
-  assert.deepEqual(checkStatus({ de: { status: 'reviewed', reviewed_by: 'A B', reviewed_on: '2026-11-03' } }, languages), []);
-  assert.equal(checkStatus({ de: { status: 'drafted', reviewed_by: 'A B' } }, languages).length, 1);
-  assert.equal(checkStatus({ xx: { status: 'drafted' } }, languages).length, 1);
+const rev = { status: 'reviewed', reviewed_by: 'A B', reviewed_on: '2026-11-03' };
+
+test('status is per bundle and reviewed needs a named reviewer', () => {
+  assert.equal(checkStatus({ de: { bundles: { core: { status: 'reviewed' } } } }, languages).length, 2);
+  assert.deepEqual(checkStatus({ de: { bundles: { core: rev, findings: { status: 'drafted' } } } }, languages), []);
+  assert.equal(checkStatus({ de: { bundles: { core: { status: 'drafted', reviewed_by: 'A B' } } } }, languages).length, 1);
+  assert.equal(checkStatus({ xx: { bundles: {} } }, languages).length, 1);
+  assert.match(checkStatus({ de: { bundles: { other: rev } } }, languages)[0], /bundle must be/);
+  assert.match(checkStatus({ de: rev }, languages)[0], /per bundle/);
+  assert.match(checkStatus({ de: { status: 'drafted', bundles: {} } }, languages)[0], /per bundle/);
 });
 
 const files = (lang, bundle, data) => ({ [lang]: { [bundle]: { data, text: toJson(data, 2) } } });
@@ -90,9 +95,10 @@ test('toJson sorts keys at every level, even integer-like ones', () => {
   assert.equal(toJson({ a: [1], b: {} }, 2), '{\n  "a": [\n    1\n  ],\n  "b": {}\n}\n');
 });
 
-test('build: manifest shape, hashed names, determinism', () => {
-  const a = buildDist(inputs({ de: { status: 'reviewed', reviewed_by: 'A B', reviewed_on: '2026-11-03' } }));
-  const b = buildDist(inputs({ de: { status: 'reviewed', reviewed_by: 'A B', reviewed_on: '2026-11-03' } }));
+test('build: manifest shape, hashed names, determinism, status per bundle', () => {
+  const st = { de: { bundles: { core: rev, findings: { status: 'drafted' } } } };
+  const a = buildDist(inputs(st));
+  const b = buildDist(inputs(st));
   assert.deepEqual([...a.files].map(([k, v]) => [k, v.toString()]), [...b.files].map(([k, v]) => [k, v.toString()]));
   const m = a.manifest;
   assert.equal(m.schema, 'i18n-manifest/1');
@@ -100,10 +106,12 @@ test('build: manifest shape, hashed names, determinism', () => {
   assert.deepEqual(Object.keys(m.languages), ['de', 'pl']);
   assert.equal(m.languages.en, undefined);
   const de = m.languages.de;
-  assert.deepEqual([de.endonym, de.status, de.reviewed_by, de.reviewed_on], ['Deutsch', 'reviewed', 'A B', '2026-11-03']);
+  assert.equal(de.endonym, 'Deutsch');
+  assert.equal('status' in de, false);
+  assert.deepEqual([de.core.status, de.core.reviewed_by, de.core.reviewed_on], ['reviewed', 'A B', '2026-11-03']);
   assert.equal(de.findings, undefined);
-  assert.equal(m.languages.pl.status, 'drafted');
-  assert.equal('reviewed_by' in m.languages.pl, false);
+  assert.equal(m.languages.pl.findings.status, 'drafted');
+  assert.equal('reviewed_by' in m.languages.pl.findings, false);
   assert.equal(m.languages.pl.core, undefined);
   for (const [lang, bundle] of [['de', 'core'], ['pl', 'findings']]) {
     const e = m.languages[lang][bundle];
@@ -127,3 +135,16 @@ test('a changed entry changes the file name', () => {
   assert.notEqual(buildDist(i).manifest.languages.pl.findings.file, before);
 });
 
+
+test('glossary sources: licence recorded, every language has a checked .po source', async () => {
+  const { readFileSync } = await import('node:fs');
+  const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
+  const { sources } = read('../tools/reference/sources.json');
+  for (const [name, s] of Object.entries(sources)) {
+    assert.ok(s.spdx && s.evidence, `${name}: spdx and evidence`);
+    assert.ok(['ok', 'unverified', 'excluded'].includes(s.verdict), `${name}: verdict`);
+  }
+  const langs = read('../source/languages.json').map((l) => l.code).filter((c) => c !== 'en');
+  const po = Object.values(sources).filter((s) => s.verdict === 'ok' && s.files.endsWith('.po'));
+  for (const l of langs) assert.ok(po.some((s) => s.languages.includes(l)), `${l}: no checked .po source`);
+});

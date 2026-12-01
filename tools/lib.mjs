@@ -122,17 +122,33 @@ export function loadInputs(root) {
   return { source, languages, status, dirs, files };
 }
 
-/** Status entry per language: errors for a reviewed language without a named reviewer. */
+/** Review status of one bundle of one language (status.json, I18N.md 3.2). A bundle not listed is drafted. */
+export const bundleStatus = (status, lang, bundle) => status[lang]?.bundles?.[bundle] ?? { status: 'drafted' };
+
+/**
+ * status.json is per bundle (owner, 2026-12-01): { "<lang>": { "bundles": { "core": {...}, "findings": {...} } } }.
+ * Errors for an unknown language or bundle, the old per-language shape, and a reviewed bundle without a named reviewer.
+ */
 export function checkStatus(status, languages) {
   const errors = [];
   const codes = languages.map((l) => l.code);
   for (const [lang, s] of Object.entries(status)) {
     if (!codes.includes(lang)) { errors.push(`status.json: "${lang}" is not a language`); continue; }
-    if (s.status !== 'drafted' && s.status !== 'reviewed') errors.push(`status.json: ${lang}: status must be drafted or reviewed`);
-    if (s.status === 'reviewed') {
-      if (!s.reviewed_by || !String(s.reviewed_by).trim()) errors.push(`status.json: ${lang}: reviewed needs reviewed_by`);
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(s.reviewed_on ?? '')) errors.push(`status.json: ${lang}: reviewed needs reviewed_on as YYYY-MM-DD`);
-    } else if (s.reviewed_by || s.reviewed_on) errors.push(`status.json: ${lang}: reviewed_by and reviewed_on only with status reviewed`);
+    const keys = s && typeof s === 'object' ? Object.keys(s) : [];
+    if (keys.length !== 1 || keys[0] !== 'bundles' || !s.bundles || typeof s.bundles !== 'object' || Array.isArray(s.bundles)) {
+      errors.push(`status.json: ${lang}: must be { "bundles": { "core": {...}, "findings": {...} } }; the status is per bundle`);
+      continue;
+    }
+    for (const [bundle, b] of Object.entries(s.bundles)) {
+      const at = `status.json: ${lang}.${bundle}`;
+      if (!BUNDLES.includes(bundle)) { errors.push(`${at}: bundle must be core or findings`); continue; }
+      if (!b || typeof b !== 'object') { errors.push(`${at}: must be an object`); continue; }
+      if (b.status !== 'drafted' && b.status !== 'reviewed') errors.push(`${at}: status must be drafted or reviewed`);
+      if (b.status === 'reviewed') {
+        if (!b.reviewed_by || !String(b.reviewed_by).trim()) errors.push(`${at}: reviewed needs reviewed_by`);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(b.reviewed_on ?? '')) errors.push(`${at}: reviewed needs reviewed_on as YYYY-MM-DD`);
+      } else if (b.reviewed_by || b.reviewed_on) errors.push(`${at}: reviewed_by and reviewed_on only with status reviewed`);
+    }
   }
   return errors;
 }
@@ -150,7 +166,7 @@ export function checkAll({ source, languages, status, dirs, files }) {
   errors.push(...checkStatus(status, languages));
   let missingTotal = 0;
   for (const lang of dirs) {
-    const row = { lang, errors: [], warnings: [], bundles: {}, status: status[lang]?.status ?? 'drafted' };
+    const row = { lang, errors: [], warnings: [], bundles: {}, status: Object.fromEntries(BUNDLES.map((b) => [b, bundleStatus(status, lang, b).status])) };
     if (!codes.includes(lang)) row.errors.push(`src/${lang}: not one of the 23 languages in source/languages.json (en has no file)`);
     for (const bundle of BUNDLES) {
       const f = files[lang][bundle];
@@ -173,14 +189,13 @@ export function checkAll({ source, languages, status, dirs, files }) {
 
 /**
  * Builds dist in memory: Map of path -> string, plus the manifest. Callers must have run checkAll without errors.
- * Hash and manifest follow I18N.md 3.1 and 3.2. Languages with no entries are left out.
+ * Hash and manifest follow I18N.md 3.1 and 3.2 (status per bundle). Languages with no entries are left out.
  */
 export function buildDist({ source, languages, status, files }) {
   const out = new Map();
   const manifest = { schema: 'i18n-manifest/1', source: source.hash.slice(0, 8), languages: {} };
   for (const { code, endonym } of languages) {
-    const entry = { endonym, status: status[code]?.status ?? 'drafted' };
-    if (entry.status === 'reviewed') { entry.reviewed_by = status[code].reviewed_by; entry.reviewed_on = status[code].reviewed_on; }
+    const entry = { endonym };
     for (const bundle of BUNDLES) {
       const data = files[code]?.[bundle]?.data;
       if (!data || !Object.keys(data).length) continue;
@@ -188,7 +203,9 @@ export function buildDist({ source, languages, status, files }) {
       const digest = sha256(bytes);
       const file = `${bundle}.${code}.${digest.slice(0, 8)}.json`;
       out.set(`dict/${file}`, bytes);
-      entry[bundle] = { file, sha256: digest, entries: Object.keys(data).length, bytes: bytes.length };
+      const st = bundleStatus(status, code, bundle);
+      entry[bundle] = { file, sha256: digest, entries: Object.keys(data).length, bytes: bytes.length, status: st.status };
+      if (st.status === 'reviewed') { entry[bundle].reviewed_by = st.reviewed_by; entry[bundle].reviewed_on = st.reviewed_on; }
     }
     if (entry.core || entry.findings) manifest.languages[code] = entry;
   }

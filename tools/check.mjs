@@ -10,10 +10,10 @@ const inp = loadInputs(root);
 const { rows, errors, missingTotal } = checkAll(inp);
 
 const cell = (b) => `${b.have}/${b.total}`;
-const lines = [['lang', 'status', 'core', 'findings', 'missing', 'errors', 'warnings']];
+const lines = [['lang', 'status core/findings', 'core', 'findings', 'missing', 'errors', 'warnings']];
 for (const r of rows) {
   const miss = Object.values(r.bundles).reduce((n, b) => n + b.missing.length, 0);
-  lines.push([r.lang, r.status, cell(r.bundles.core), cell(r.bundles.findings), String(miss), String(r.errors.length), String(r.warnings.length)]);
+  lines.push([r.lang, `${r.status.core}/${r.status.findings}`, cell(r.bundles.core), cell(r.bundles.findings), String(miss), String(r.errors.length), String(r.warnings.length)]);
 }
 const w = lines[0].map((_, i) => Math.max(...lines.map((l) => l[i].length)));
 for (const l of lines) console.log(l.map((c, i) => c.padEnd(w[i])).join('  ').trimEnd());

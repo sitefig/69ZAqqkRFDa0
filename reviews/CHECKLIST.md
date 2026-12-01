@@ -33,4 +33,4 @@ After the text is final, load the app in this language at 400 percent zoom (320 
 
 ## Sign-off
 
-The reviewer writes name, date and language in the pull request. Only then the maintainer sets `reviewed_by` and `reviewed_on` in `status.json` and the status to `reviewed`. Without a named reviewer the status stays `drafted`.
+The reviewer writes name, date and language in the pull request. Only then the maintainer sets `reviewed_by`, `reviewed_on` and the status `reviewed` in `status.json` for the bundle that was read (`core` or `findings`; the status is per bundle since 2026-12-01). Without a named reviewer the status stays `drafted`.
