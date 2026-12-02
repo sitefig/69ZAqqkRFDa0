@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "e976f486d9b43cd19a8127b2d7bd5ccd0d2018a10dc543d4dda8b06578d0180e",
-  "count": 2982,
+  "hash": "46db177701ed41bb77f329545539f707b950153f32078e6b4322ab6e67fb2701",
+  "count": 3037,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -413,6 +413,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:48"
+      ],
+      "note": ""
+    },
+    "A critical change is a new problem of high severity that the previous crawl did not have. A saved schedule sends one email per domain and crawl, and nothing when no critical change was found.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/monitoring.ts:73"
       ],
       "note": ""
     },
@@ -1896,7 +1905,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:352"
+        "src/app/app-page.ts:365"
       ],
       "note": ""
     },
@@ -2049,7 +2058,7 @@
       "plural": false,
       "where": [
         "src/app/decisions.ts:364",
-        "src/app/table.ts:209"
+        "src/app/table.ts:212"
       ],
       "note": ""
     },
@@ -2254,7 +2263,7 @@
       ],
       "note": ""
     },
-    "Alerts are part of monitoring, a paid feature. After a scheduled crawl finds a critical change, we tell you. A critical change is a new problem of high severity, such as Disallow: / on the whole site. Nothing is sent until a schedule is saved. Alerts about what changed in the new audits are not connected yet. Set it up under Settings, Schedule and monitoring.": {
+    "Alerts are part of monitoring, a paid feature. After a scheduled crawl finds a critical change, we tell you. A critical change is a new problem of high severity, such as Disallow: / on the whole site. Nothing is sent until a schedule is saved. Set it up under Settings, Schedule and monitoring.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -2922,6 +2931,17 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:66"
+      ],
+      "note": ""
+    },
+    "At most {count} exclusions can be saved.": {
+      "bundle": "core",
+      "vars": [
+        "count"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:63"
       ],
       "note": ""
     },
@@ -3715,6 +3735,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/project-delete.ts:35",
         "src/app/tracker-connect.ts:174",
         "_site/account/settings/index.html:175",
         "_site/extension/connect/index.html:36"
@@ -3853,15 +3874,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:1380"
-      ],
-      "note": ""
-    },
-    "Change alerts are not connected to the audits yet. A saved schedule runs crawls; alerts about what changed between two crawls come later.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/monitoring.ts:73"
       ],
       "note": ""
     },
@@ -4008,6 +4020,27 @@
       ],
       "note": ""
     },
+    "Check state": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:60",
+        "src/app/send-to-it.ts:73"
+      ],
+      "note": ""
+    },
+    "Check state of {key}": {
+      "bundle": "core",
+      "vars": [
+        "key"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:62"
+      ],
+      "note": ""
+    },
     "Check that abbreviations and special words are explained": {
       "bundle": "core",
       "vars": [],
@@ -4108,6 +4141,15 @@
       "where": [
         "src/app/domains-manage.ts:56",
         "src/app/onboard-review.ts:40"
+      ],
+      "note": ""
+    },
+    "Checking…": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:67"
       ],
       "note": ""
     },
@@ -4533,10 +4575,10 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:21",
-        "config/app/pages/settings-general.json:41",
+        "config/app/pages/settings-general.json:26",
         "src/app/measurements-blocks.ts:42",
         "_site/app/pages/detail/index.html:112",
-        "_site/app/settings/general/index.html:126"
+        "_site/app/settings/general/index.html:115"
       ],
       "note": ""
     },
@@ -5762,7 +5804,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:140"
+        "_site/app/settings/general/index.html:129"
       ],
       "note": ""
     },
@@ -6238,9 +6280,21 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:77",
-        "_site/app/settings/general/index.html:144",
-        "_site/app/settings/general/index.html:145"
+        "config/app/pages/settings-general.json:62",
+        "src/app/project-delete.ts:37",
+        "src/app/project-settings.ts:99",
+        "_site/app/settings/general/index.html:133"
+      ],
+      "note": ""
+    },
+    "Delete project: {domain}": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:101"
       ],
       "note": ""
     },
@@ -6253,12 +6307,41 @@
       ],
       "note": ""
     },
+    "Delete {domain}?": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:23"
+      ],
+      "note": ""
+    },
     "Deletes your account, profile, plan, purchases and dashboards right away. Devices that are still logged in lose access within an hour.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "_site/account/settings/index.html:150"
+      ],
+      "note": ""
+    },
+    "Deleting a project needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/general/index.html:135"
+      ],
+      "note": ""
+    },
+    "Deleting…": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:60"
       ],
       "note": ""
     },
@@ -6848,6 +6931,16 @@
       ],
       "note": ""
     },
+    "Download CSV": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/reports-detail.json:91",
+        "_site/app/reports/detail/index.html:119"
+      ],
+      "note": ""
+    },
     "Download a copy of everything in your account as one JSON file: your profile, plan, purchases and license keys, login history and your dashboards. Product content isn't included; it stays available here.": {
       "bundle": "core",
       "vars": [],
@@ -7203,7 +7296,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:262"
+        "src/app/app-page.ts:275"
       ],
       "note": ""
     },
@@ -7582,16 +7675,6 @@
       ],
       "note": ""
     },
-    "Exclusions are not connected yet. They will list URL patterns that a crawl skips. Nothing can be saved here today, and every crawl reads the whole site.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-exclusions.json:13",
-        "_site/app/settings/exclusions/index.html:109"
-      ],
-      "note": ""
-    },
     "Exclusions · sus.bot": {
       "bundle": "core",
       "vars": [],
@@ -7652,26 +7735,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:605"
-      ],
-      "note": ""
-    },
-    "Export as CSV or PDF": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/reports-detail.json:90",
-        "_site/app/reports/detail/index.html:119"
-      ],
-      "note": ""
-    },
-    "Export is not connected yet. Printing works now.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/reports-detail.json:91",
-        "_site/app/reports/detail/index.html:120"
       ],
       "note": ""
     },
@@ -7788,7 +7851,7 @@
         "config/app/pages/modules-audits.json:35",
         "config/app/pages/modules-detail.json:46",
         "config/app/pages/modules-pages.json:42",
-        "config/app/pages/reports-detail.json:54",
+        "config/app/pages/reports-detail.json:55",
         "config/app/pages/runs.json:66"
       ],
       "note": ""
@@ -7916,7 +7979,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:59"
+        "src/app/dashboard.ts:62"
       ],
       "note": ""
     },
@@ -8784,7 +8847,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:217"
+        "src/app/table.ts:220"
       ],
       "note": ""
     },
@@ -9118,7 +9181,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:71"
+        "src/app/send-to-it.ts:101"
       ],
       "note": ""
     },
@@ -9232,7 +9295,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:85"
+        "src/app/send-to-it.ts:115"
       ],
       "note": ""
     },
@@ -9277,8 +9340,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:53",
-        "_site/app/settings/general/index.html:132"
+        "config/app/pages/settings-general.json:38",
+        "_site/app/settings/general/index.html:121"
       ],
       "note": ""
     },
@@ -9344,8 +9407,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:36",
-        "_site/app/settings/general/index.html:124"
+        "config/app/pages/settings-general.json:21",
+        "_site/app/settings/general/index.html:113"
       ],
       "note": ""
     },
@@ -9390,8 +9453,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:54",
-        "_site/app/settings/general/index.html:133"
+        "config/app/pages/settings-general.json:39",
+        "_site/app/settings/general/index.html:122"
       ],
       "note": ""
     },
@@ -9922,7 +9985,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:356"
+        "src/app/app-page.ts:369"
       ],
       "note": ""
     },
@@ -9931,7 +9994,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:248"
+        "src/app/app-page.ts:261"
       ],
       "note": ""
     },
@@ -9969,7 +10032,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:249"
+        "src/app/app-page.ts:262"
       ],
       "note": ""
     },
@@ -10394,8 +10457,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:47",
-        "_site/app/settings/general/index.html:129"
+        "config/app/pages/settings-general.json:32",
+        "_site/app/settings/general/index.html:118"
       ],
       "note": ""
     },
@@ -10674,6 +10737,18 @@
       "plural": false,
       "where": [
         "src/app/measurements-blocks.ts:26"
+      ],
+      "note": ""
+    },
+    "Line {line} is not a path. Start it with /, and leave out spaces; it can have at most {max} characters.": {
+      "bundle": "core",
+      "vars": [
+        "line",
+        "max"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:62"
       ],
       "note": ""
     },
@@ -11527,7 +11602,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:71"
+        "src/app/send-to-it.ts:101"
       ],
       "note": ""
     },
@@ -11850,7 +11925,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:71"
+        "src/app/send-to-it.ts:101"
       ],
       "note": ""
     },
@@ -12020,7 +12095,7 @@
         "config/app/pages/incidents.json:27",
         "config/app/pages/modules-detail.json:7",
         "config/app/pages/overview.json:33",
-        "config/app/pages/reports-detail.json:44"
+        "config/app/pages/reports-detail.json:45"
       ],
       "note": ""
     },
@@ -12538,7 +12613,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:254"
+        "src/app/table.ts:257"
       ],
       "note": ""
     },
@@ -12586,7 +12661,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/reports-detail.json:74",
+        "config/app/pages/reports-detail.json:75",
         "_site/app/reports/detail/index.html:117"
       ],
       "note": ""
@@ -12750,6 +12825,17 @@
       "plural": false,
       "where": [
         "config/app/labels.json:1275"
+      ],
+      "note": ""
+    },
+    "No exclusions are saved for {domain}. A crawl reads the whole site.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:28"
       ],
       "note": ""
     },
@@ -12976,9 +13062,20 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:100",
+        "src/app/dashboard.ts:118",
         "src/app/domains.ts:145",
         "src/app/switcher.ts:108"
+      ],
+      "note": ""
+    },
+    "No project name is saved for {domain}. The domain is shown.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:29"
       ],
       "note": ""
     },
@@ -12989,7 +13086,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:132"
+        "src/app/dashboard.ts:150"
       ],
       "note": ""
     },
@@ -13147,6 +13244,15 @@
       "plural": false,
       "where": [
         "src/app/tracker-connect.ts:39"
+      ],
+      "note": ""
+    },
+    "No tracker is connected, so the state cannot be read.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:50"
       ],
       "note": ""
     },
@@ -13514,7 +13620,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:84"
+        "src/app/dashboard.ts:102"
       ],
       "note": ""
     },
@@ -13581,7 +13687,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:73"
+        "src/app/dashboard.ts:76"
       ],
       "note": ""
     },
@@ -13645,7 +13751,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:224"
+        "src/app/table.ts:227"
       ],
       "note": ""
     },
@@ -13654,7 +13760,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:114"
+        "src/app/table.ts:117"
       ],
       "note": ""
     },
@@ -13663,7 +13769,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:189"
+        "src/app/table.ts:192"
       ],
       "note": ""
     },
@@ -13718,8 +13824,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:72",
-        "_site/app/settings/general/index.html:142"
+        "config/app/pages/settings-general.json:57",
+        "_site/app/settings/general/index.html:131"
       ],
       "note": ""
     },
@@ -13728,8 +13834,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:48",
-        "_site/app/settings/general/index.html:130"
+        "config/app/pages/settings-general.json:33",
+        "_site/app/settings/general/index.html:119"
       ],
       "note": ""
     },
@@ -13941,6 +14047,15 @@
       ],
       "note": ""
     },
+    "One path per line, starting with /. A path matches every address that starts with it, and * stands for any characters, for example /cart or /search*. Leave it empty to remove all.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:44"
+      ],
+      "note": ""
+    },
     "One person, one account. Tell us at once if you think someone else is using yours.": {
       "bundle": "core",
       "vars": [],
@@ -14001,7 +14116,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:353"
+        "src/app/app-page.ts:366"
       ],
       "note": ""
     },
@@ -14010,7 +14125,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:250"
+        "src/app/app-page.ts:263"
       ],
       "note": ""
     },
@@ -14048,7 +14163,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:184"
+        "src/app/app-page.ts:190"
       ],
       "note": ""
     },
@@ -14079,6 +14194,15 @@
       ],
       "note": ""
     },
+    "Open a domain to delete its project.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:97"
+      ],
+      "note": ""
+    },
     "Open a domain to edit its word list.": {
       "bundle": "core",
       "vars": [],
@@ -14106,6 +14230,15 @@
       ],
       "note": ""
     },
+    "Open a domain to set its exclusions.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:94"
+      ],
+      "note": ""
+    },
     "Open a domain to set its language model route.": {
       "bundle": "core",
       "vars": [],
@@ -14130,6 +14263,15 @@
       "plural": false,
       "where": [
         "src/app/origin.ts:90"
+      ],
+      "note": ""
+    },
+    "Open a domain to set its project name.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:85"
       ],
       "note": ""
     },
@@ -14253,7 +14395,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:182"
+        "src/app/app-page.ts:188"
       ],
       "note": ""
     },
@@ -14319,8 +14461,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:71",
-        "_site/app/settings/general/index.html:141"
+        "config/app/pages/settings-general.json:56",
+        "_site/app/settings/general/index.html:130"
       ],
       "note": ""
     },
@@ -14392,8 +14534,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:35",
-        "_site/app/settings/general/index.html:123"
+        "config/app/pages/settings-general.json:20",
+        "_site/app/settings/general/index.html:112"
       ],
       "note": ""
     },
@@ -15399,8 +15541,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:42",
-        "_site/app/settings/general/index.html:127"
+        "config/app/pages/settings-general.json:27",
+        "_site/app/settings/general/index.html:116"
       ],
       "note": ""
     },
@@ -15716,6 +15858,35 @@
       "plural": false,
       "where": [
         "config/app/labels.json:984"
+      ],
+      "note": ""
+    },
+    "Paths that a crawl does not load, such as a cart or the search results. Every address that starts with a path in the list is left out when the crawl builds its list of pages.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-exclusions.json:14",
+        "_site/app/settings/exclusions/index.html:110"
+      ],
+      "note": ""
+    },
+    "Paths that a crawl of this project skips.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-exclusions.json:22",
+        "_site/app/settings/exclusions/index.html:102"
+      ],
+      "note": ""
+    },
+    "Paths the crawl skips": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:43"
       ],
       "note": ""
     },
@@ -16362,7 +16533,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/reports-detail.json:84",
+        "config/app/pages/reports-detail.json:85",
         "_site/app/reports/detail/index.html:119"
       ],
       "note": ""
@@ -16507,11 +16678,20 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:19",
+        "config/app/pages/settings-general.json:14",
         "_site/app/audits/detail/index.html:27",
         "_site/app/changes/detail/index.html:27",
         "_site/app/decisions/index.html:27",
         "_site/app/i/detail/index.html:27"
+      ],
+      "note": ""
+    },
+    "Project domain": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:32"
       ],
       "note": ""
     },
@@ -16531,8 +16711,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:23",
-        "_site/app/settings/general/index.html:113"
+        "src/app/project-settings.ts:36"
       ],
       "note": ""
     },
@@ -17060,6 +17239,15 @@
       ],
       "note": ""
     },
+    "Remove": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/index.html:64"
+      ],
+      "note": ""
+    },
     "Remove access": {
       "bundle": "core",
       "vars": [],
@@ -17069,12 +17257,33 @@
       ],
       "note": ""
     },
-    "Removing a project is not connected yet.": {
+    "Remove project": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/index.html:83"
+        "src/app/dashboard.ts:88"
+      ],
+      "note": ""
+    },
+    "Remove project: {domain}": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/dashboard.ts:90"
+      ],
+      "note": ""
+    },
+    "Removes the settings, schedule, saved answers, upload tokens and stored reports of this project from your account. Crawl measurements that were already collected are kept without a link to your account. This cannot be undone.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-general.json:63",
+        "_site/app/settings/general/index.html:134"
       ],
       "note": ""
     },
@@ -17086,6 +17295,17 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:30"
+      ],
+      "note": ""
+    },
+    "Removing the exclusions of {domain}.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:29"
       ],
       "note": ""
     },
@@ -17945,16 +18165,6 @@
       ],
       "note": ""
     },
-    "Save": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-general.json:29",
-        "_site/app/settings/general/index.html:120"
-      ],
-      "note": ""
-    },
     "Save address": {
       "bundle": "core",
       "vars": [],
@@ -17971,6 +18181,26 @@
       "where": [
         "src/app/decisions.ts:167",
         "src/app/ip-anonymisation.ts:43"
+      ],
+      "note": ""
+    },
+    "Save as PDF": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/reports-detail.json:97",
+        "_site/app/reports/detail/index.html:119"
+      ],
+      "note": ""
+    },
+    "Save as PDF opens the print window: choose Save as PDF as the printer. The CSV file has the rows of the table above.": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/reports-detail.json:100",
+        "_site/app/reports/detail/index.html:120"
       ],
       "note": ""
     },
@@ -18028,6 +18258,15 @@
       ],
       "note": ""
     },
+    "Save exclusions": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:45"
+      ],
+      "note": ""
+    },
     "Save key": {
       "bundle": "core",
       "vars": [],
@@ -18043,6 +18282,15 @@
       "plural": false,
       "where": [
         "src/app/model-route.ts:45"
+      ],
+      "note": ""
+    },
+    "Save project name": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:37"
       ],
       "note": ""
     },
@@ -18101,7 +18349,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:134"
+        "_site/app/settings/general/index.html:123"
       ],
       "note": ""
     },
@@ -18110,7 +18358,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:143"
+        "_site/app/settings/general/index.html:132"
       ],
       "note": ""
     },
@@ -18119,7 +18367,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:128"
+        "_site/app/settings/general/index.html:117"
       ],
       "note": ""
     },
@@ -18129,6 +18377,15 @@
       "plural": false,
       "where": [
         "_site/app/settings/integrations/index.html:69"
+      ],
+      "note": ""
+    },
+    "Saving the exclusions needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/exclusions/index.html:111"
       ],
       "note": ""
     },
@@ -18155,7 +18412,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:131"
+        "_site/app/settings/general/index.html:120"
       ],
       "note": ""
     },
@@ -18164,17 +18421,16 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:125"
+        "_site/app/settings/general/index.html:114"
       ],
       "note": ""
     },
-    "Saving the project name and report language is not connected yet. Nothing you type in the Project form is stored, and the project cannot be deleted from this page.": {
+    "Saving the project name needs JavaScript.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:14",
-        "_site/app/settings/general/index.html:109"
+        "_site/app/settings/general/index.html:111"
       ],
       "note": ""
     },
@@ -18183,7 +18439,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:137"
+        "_site/app/settings/general/index.html:126"
       ],
       "note": ""
     },
@@ -18956,8 +19212,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:66",
-        "_site/app/settings/general/index.html:139"
+        "config/app/pages/settings-general.json:51",
+        "_site/app/settings/general/index.html:128"
       ],
       "note": ""
     },
@@ -19022,7 +19278,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:80"
+        "src/app/send-to-it.ts:110"
       ],
       "note": ""
     },
@@ -19031,7 +19287,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:58"
+        "src/app/send-to-it.ts:88"
       ],
       "note": ""
     },
@@ -19042,7 +19298,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:62"
+        "src/app/send-to-it.ts:92"
       ],
       "note": ""
     },
@@ -19125,7 +19381,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:114"
+        "src/app/send-to-it.ts:144"
       ],
       "note": ""
     },
@@ -19491,7 +19747,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:276"
+        "src/app/table.ts:279"
       ],
       "note": ""
     },
@@ -19929,6 +20185,16 @@
       ],
       "note": ""
     },
+    "Skipped paths": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-exclusions.json:13",
+        "_site/app/settings/exclusions/index.html:109"
+      ],
+      "note": ""
+    },
     "Slack": {
       "bundle": "core",
       "vars": [],
@@ -20131,8 +20397,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/table.ts:204",
-        "src/app/table.ts:218"
+        "src/app/table.ts:207",
+        "src/app/table.ts:221"
       ],
       "note": ""
     },
@@ -20143,8 +20409,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/table.ts:204",
-        "src/app/table.ts:218"
+        "src/app/table.ts:207",
+        "src/app/table.ts:221"
       ],
       "note": ""
     },
@@ -21092,7 +21358,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:253"
+        "src/app/app-page.ts:266"
       ],
       "note": ""
     },
@@ -21119,7 +21385,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:357"
+        "src/app/app-page.ts:370"
       ],
       "note": ""
     },
@@ -21137,7 +21403,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:251"
+        "src/app/app-page.ts:264"
       ],
       "note": ""
     },
@@ -21795,6 +22061,16 @@
       ],
       "note": ""
     },
+    "The crawler does not read saved exclusions yet. Your list is stored, and every crawl still reads the whole site until the crawler side is switched on.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-exclusions.json:19",
+        "_site/app/settings/exclusions/index.html:112"
+      ],
+      "note": ""
+    },
     "The data lights up": {
       "bundle": "core",
       "vars": [],
@@ -21917,12 +22193,51 @@
       ],
       "note": ""
     },
+    "The exclusions are saved for {domain}. The crawler gets them within a minute, or after the first crawl of {domain}.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:35"
+      ],
+      "note": ""
+    },
+    "The exclusions were refused for {domain}: {reason}.": {
+      "bundle": "core",
+      "vars": [
+        "domain",
+        "reason"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:33"
+      ],
+      "note": ""
+    },
     "The file could not be read.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "src/app/term-policy.ts:67"
+      ],
+      "note": ""
+    },
+    "The file {name} was downloaded with {n} rows.": {
+      "bundle": "core",
+      "vars": [
+        "n",
+        "name"
+      ],
+      "plural": true,
+      "forms": {
+        "one": "The file {name} was downloaded with {n} row.",
+        "other": "The file {name} was downloaded with {n} rows."
+      },
+      "where": [
+        "src/app/csv-export.ts:24"
       ],
       "note": ""
     },
@@ -22028,7 +22343,7 @@
       ],
       "note": ""
     },
-    "The incident or opportunity shows its ticket from then on and links to it. Checking the ticket's state from here is not available yet.": {
+    "The incident or opportunity shows its ticket from then on and links to it. Press Check state next to the ticket to read its state from the tracker.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -22054,7 +22369,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:281"
+        "src/app/app-page.ts:294"
       ],
       "note": ""
     },
@@ -22231,6 +22546,15 @@
       ],
       "note": ""
     },
+    "The list was refused. Check that each line starts with / and has no spaces.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:75"
+      ],
+      "note": ""
+    },
     "The live site runs a development build or a development server": {
       "bundle": "findings",
       "vars": [],
@@ -22286,13 +22610,42 @@
       ],
       "note": ""
     },
+    "The name can have at most {count} characters.": {
+      "bundle": "core",
+      "vars": [
+        "count"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:53"
+      ],
+      "note": ""
+    },
+    "The name has characters that are not allowed. Use letters, digits and punctuation.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:65"
+      ],
+      "note": ""
+    },
     "The name shown instead of the domain.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:24",
-        "_site/app/settings/general/index.html:117"
+        "config/app/pages/settings-general.json:15",
+        "_site/app/settings/general/index.html:110"
+      ],
+      "note": ""
+    },
+    "The name shown instead of the domain. Leave it empty to show the domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:36"
       ],
       "note": ""
     },
@@ -22548,6 +22901,27 @@
       ],
       "note": ""
     },
+    "The project name of {domain} is saved as {name}.": {
+      "bundle": "core",
+      "vars": [
+        "domain",
+        "name"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:28"
+      ],
+      "note": ""
+    },
+    "The project was removed. It leaves the list of your projects within a minute.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/dashboard.ts:32"
+      ],
+      "note": ""
+    },
     "The project's own settings.": {
       "bundle": "core",
       "vars": [],
@@ -22598,6 +22972,15 @@
       "where": [
         "src/app/domains-manage.ts:55",
         "src/app/onboard-review.ts:39"
+      ],
+      "note": ""
+    },
+    "The report is not loaded yet, so there is nothing to download.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/csv-export.ts:17"
       ],
       "note": ""
     },
@@ -23115,12 +23498,39 @@
       ],
       "note": ""
     },
+    "The tracker connection cannot be read right now. An admin should reconnect it in Settings, Integrations.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:51"
+      ],
+      "note": ""
+    },
     "The tracker could not find that project or repository, or this account cannot see it. Nothing was saved.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "src/app/tracker-connect.ts:19"
+      ],
+      "note": ""
+    },
+    "The tracker has no ticket with that key, or this connection cannot see it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:53"
+      ],
+      "note": ""
+    },
+    "The tracker refused the saved credentials. An admin should reconnect it in Settings, Integrations.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:52"
       ],
       "note": ""
     },
@@ -23223,7 +23633,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:118"
+        "src/app/app-page.ts:121"
       ],
       "note": ""
     },
@@ -23232,7 +23642,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:167"
+        "src/app/app-page.ts:173"
       ],
       "note": ""
     },
@@ -23262,7 +23672,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:252"
+        "src/app/app-page.ts:265"
       ],
       "note": ""
     },
@@ -23271,7 +23681,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:354"
+        "src/app/app-page.ts:367"
       ],
       "note": ""
     },
@@ -23280,7 +23690,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:358"
+        "src/app/app-page.ts:371"
       ],
       "note": ""
     },
@@ -23538,7 +23948,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:142"
+        "src/app/table.ts:145"
       ],
       "note": ""
     },
@@ -23627,7 +24037,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:127"
+        "src/app/app-page.ts:130"
       ],
       "note": ""
     },
@@ -23655,6 +24065,17 @@
       "plural": false,
       "where": [
         "src/app/decisions.ts:71"
+      ],
+      "note": ""
+    },
+    "This removes the settings, schedule, saved answers, upload tokens and stored reports of {domain} from your account. It cannot be undone. Type {domain} to confirm.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:25"
       ],
       "note": ""
     },
@@ -24134,6 +24555,18 @@
       ],
       "note": ""
     },
+    "Type {domain} exactly to confirm.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:55",
+        "src/app/project-delete.ts:70"
+      ],
+      "note": ""
+    },
     "Typing sent before form is submitted": {
       "bundle": "findings",
       "vars": [],
@@ -24247,7 +24680,7 @@
       ],
       "note": ""
     },
-    "URL patterns the crawl skips. Not connected yet.": {
+    "URL patterns the crawl skips.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -24494,8 +24927,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:65",
-        "_site/app/settings/general/index.html:138"
+        "config/app/pages/settings-general.json:50",
+        "_site/app/settings/general/index.html:127"
       ],
       "note": ""
     },
@@ -24580,7 +25013,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/reports-detail.json:80",
+        "config/app/pages/reports-detail.json:81",
         "_site/app/reports/detail/index.html:118"
       ],
       "note": ""
@@ -24671,7 +25104,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:77"
+        "src/app/dashboard.ts:80"
       ],
       "note": ""
     },
@@ -24682,7 +25115,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:81"
+        "src/app/dashboard.ts:84"
       ],
       "note": ""
     },
@@ -24941,7 +25374,16 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:116"
+        "src/app/send-to-it.ts:146"
+      ],
+      "note": ""
+    },
+    "We could not reach sus.bot. Try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:72"
       ],
       "note": ""
     },
@@ -24954,6 +25396,15 @@
       ],
       "note": ""
     },
+    "We could not reach the tracker. Try again in a minute.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:54"
+      ],
+      "note": ""
+    },
     "We could not read this: {reason}": {
       "bundle": "core",
       "vars": [
@@ -24962,8 +25413,8 @@
       "plural": false,
       "where": [
         "src/app/analytics-connection.ts:101",
-        "src/app/app-page.ts:134",
-        "src/app/app-page.ts:328",
+        "src/app/app-page.ts:137",
+        "src/app/app-page.ts:341",
         "src/app/crux-key.ts:72"
       ],
       "note": ""
@@ -24992,7 +25443,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:373"
+        "src/app/app-page.ts:386"
       ],
       "note": ""
     },
@@ -25035,6 +25486,17 @@
       ],
       "note": ""
     },
+    "We couldn't delete the project ({reason}). Nothing was deleted; try again.": {
+      "bundle": "core",
+      "vars": [
+        "reason"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:65"
+      ],
+      "note": ""
+    },
     "We couldn't disconnect Slack": {
       "bundle": "core",
       "vars": [],
@@ -25058,7 +25520,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:170"
+        "src/app/app-page.ts:176"
       ],
       "note": ""
     },
@@ -25067,7 +25529,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:135"
+        "src/app/dashboard.ts:153"
       ],
       "note": ""
     },
@@ -25085,8 +25547,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:184",
-        "src/app/app-page.ts:197"
+        "src/app/app-page.ts:190",
+        "src/app/app-page.ts:203"
       ],
       "note": ""
     },
@@ -25144,6 +25606,15 @@
       ],
       "note": ""
     },
+    "We couldn't read the exclusions. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:97"
+      ],
+      "note": ""
+    },
     "We couldn't read the language model setting. Reload to try again.": {
       "bundle": "core",
       "vars": [],
@@ -25159,6 +25630,15 @@
       "plural": false,
       "where": [
         "src/app/origin.ts:93"
+      ],
+      "note": ""
+    },
+    "We couldn't read the project name. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:88"
       ],
       "note": ""
     },
@@ -25280,6 +25760,16 @@
       ],
       "note": ""
     },
+    "We couldn't save the exclusions": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:71",
+        "src/app/exclusions.ts:80"
+      ],
+      "note": ""
+    },
     "We couldn't save the key": {
       "bundle": "core",
       "vars": [],
@@ -25307,6 +25797,16 @@
       "where": [
         "src/app/origin.ts:67",
         "src/app/origin.ts:76"
+      ],
+      "note": ""
+    },
+    "We couldn't save the project name": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-settings.ts:61",
+        "src/app/project-settings.ts:70"
       ],
       "note": ""
     },
@@ -25344,7 +25844,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:277"
+        "src/app/app-page.ts:290"
       ],
       "note": ""
     },
@@ -25420,7 +25920,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:254"
+        "src/app/app-page.ts:267"
       ],
       "note": ""
     },
@@ -25620,7 +26120,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/reports-detail.json:69"
+        "config/app/pages/reports-detail.json:70"
       ],
       "note": ""
     },
@@ -25941,7 +26441,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:86"
+        "src/app/send-to-it.ts:116"
       ],
       "note": ""
     },
@@ -25977,8 +26477,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:59",
-        "_site/app/settings/general/index.html:135"
+        "config/app/pages/settings-general.json:44",
+        "_site/app/settings/general/index.html:124"
       ],
       "note": ""
     },
@@ -26023,8 +26523,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:60",
-        "_site/app/settings/general/index.html:136"
+        "config/app/pages/settings-general.json:45",
+        "_site/app/settings/general/index.html:125"
       ],
       "note": ""
     },
@@ -26033,7 +26533,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:219"
+        "src/app/table.ts:222"
       ],
       "note": ""
     },
@@ -26054,7 +26554,7 @@
       "where": [
         "config/app/pages/modules-audits.json:50",
         "config/app/pages/modules-detail.json:61",
-        "config/app/pages/reports-detail.json:49"
+        "config/app/pages/reports-detail.json:50"
       ],
       "note": ""
     },
@@ -26235,7 +26735,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:355"
+        "src/app/app-page.ts:368"
       ],
       "note": ""
     },
@@ -27331,6 +27831,15 @@
       ],
       "note": ""
     },
+    "the crawler did not accept a pattern": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:32"
+      ],
+      "note": ""
+    },
     "the crawler did not accept the value": {
       "bundle": "core",
       "vars": [],
@@ -27663,6 +28172,7 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:34",
+        "src/app/exclusions.ts:32",
         "src/app/model-route.ts:29",
         "src/app/origin.ts:34"
       ],
@@ -27677,9 +28187,9 @@
       "where": [
         "src/app/audit-switch.ts:57",
         "src/app/competitors.ts:85",
+        "src/app/exclusions.ts:80",
         "src/app/ip-anonymisation.ts:65",
-        "src/app/model-route.ts:66",
-        "src/app/origin.ts:76"
+        "src/app/model-route.ts:66"
       ],
       "note": ""
     },
@@ -27703,6 +28213,17 @@
       "plural": false,
       "where": [
         "src/shared/monitoring.ts:57"
+      ],
+      "note": ""
+    },
+    "{domain} was removed. It leaves the list of your projects within a minute.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/dashboard.ts:96"
       ],
       "note": ""
     },
@@ -27752,6 +28273,28 @@
       "plural": false,
       "where": [
         "src/app/findings-blocks.ts:546"
+      ],
+      "note": ""
+    },
+    "{key} is closed.": {
+      "bundle": "core",
+      "vars": [
+        "key"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:71"
+      ],
+      "note": ""
+    },
+    "{key} is open.": {
+      "bundle": "core",
+      "vars": [
+        "key"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/send-to-it.ts:71"
       ],
       "note": ""
     },
@@ -27930,6 +28473,22 @@
       ],
       "note": ""
     },
+    "{n} exclusions are skipped by the crawl of {domain}.": {
+      "bundle": "core",
+      "vars": [
+        "domain",
+        "n"
+      ],
+      "plural": true,
+      "forms": {
+        "one": "{n} exclusion is skipped by the crawl of {domain}.",
+        "other": "{n} exclusions are skipped by the crawl of {domain}."
+      },
+      "where": [
+        "src/app/exclusions.ts:30"
+      ],
+      "note": ""
+    },
     "{n} failing incidents": {
       "bundle": "core",
       "vars": [
@@ -28034,7 +28593,7 @@
         "other": "{n} pages: {fail} failing, {review} to review"
       },
       "where": [
-        "src/app/table.ts:258"
+        "src/app/table.ts:261"
       ],
       "note": ""
     },
@@ -28052,7 +28611,7 @@
         "other": "{n} pages: {fail} failing, {review} to review, worst severity {severity}"
       },
       "where": [
-        "src/app/table.ts:257"
+        "src/app/table.ts:260"
       ],
       "note": ""
     },
@@ -28084,7 +28643,7 @@
         "other": "{n} projects on the {plan} plan."
       },
       "where": [
-        "src/app/dashboard.ts:131"
+        "src/app/dashboard.ts:149"
       ],
       "note": ""
     },
@@ -28139,7 +28698,7 @@
       "plural": false,
       "where": [
         "src/app/alert-channels.ts:54",
-        "src/app/app-page.ts:197",
+        "src/app/app-page.ts:203",
         "src/app/domains-manage.ts:46",
         "src/app/onboard-review.ts:28"
       ],
@@ -28163,7 +28722,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:373",
+        "src/app/app-page.ts:386",
         "src/app/decisions.ts:353",
         "src/app/upload-token.ts:52"
       ],
@@ -28213,7 +28772,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:277"
+        "src/app/app-page.ts:290"
       ],
       "note": ""
     },
@@ -28224,7 +28783,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/dashboard.ts:135"
+        "src/app/dashboard.ts:153"
       ],
       "note": ""
     },
@@ -28235,7 +28794,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:170"
+        "src/app/app-page.ts:176"
       ],
       "note": ""
     },
@@ -28330,7 +28889,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:167"
+        "src/app/app-page.ts:173"
       ],
       "note": ""
     },
@@ -28341,7 +28900,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:167"
+        "src/app/app-page.ts:173"
       ],
       "note": ""
     },
