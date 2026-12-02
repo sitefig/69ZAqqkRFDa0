@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "3858d432dab75ca444fcc7a0dcc14269b69d34b69856e7633d2b3931ec17e4d6",
-  "count": 2879,
+  "hash": "d02d9283bdab6de998b9ee4fda7ff13c58c57f55b3e2ce700baa1f983811baca",
+  "count": 2935,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -213,6 +213,15 @@
       "where": [
         "_site/terms/index.html:75",
         "_site/terms/index.html:88"
+      ],
+      "note": ""
+    },
+    "A CSV export of links to your site, for example the Links export of Search Console, Ahrefs or Semrush.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:20"
       ],
       "note": ""
     },
@@ -1878,7 +1887,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:346"
+        "src/app/app-page.ts:352"
       ],
       "note": ""
     },
@@ -2514,6 +2523,15 @@
       ],
       "note": ""
     },
+    "An access log in combined log format, one file per upload. IP addresses are masked when the file arrives.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:19"
+      ],
+      "note": ""
+    },
     "An accessibility failure, graded by how many scanners report it": {
       "bundle": "findings",
       "vars": [],
@@ -2642,6 +2660,19 @@
       ],
       "note": ""
     },
+    "An upload token for {kind} of {domain} was made on {date}. It is not shown again.": {
+      "bundle": "core",
+      "vars": [
+        "date",
+        "domain",
+        "kind"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:24"
+      ],
+      "note": ""
+    },
     "Analysing the interactions": {
       "bundle": "findings",
       "vars": [],
@@ -2657,6 +2688,16 @@
       "plural": false,
       "where": [
         "config/app/words.json:37"
+      ],
+      "note": ""
+    },
+    "Analytics": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-integrations.json:57",
+        "_site/app/settings/integrations/index.html:67"
       ],
       "note": ""
     },
@@ -2684,6 +2725,15 @@
       "plural": false,
       "where": [
         "_site/privacy/index.html:67"
+      ],
+      "note": ""
+    },
+    "Analytics product": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:48"
       ],
       "note": ""
     },
@@ -3116,6 +3166,15 @@
       "where": [
         "config/app/pages/settings-integrations.json:33",
         "_site/app/settings/integrations/index.html:57"
+      ],
+      "note": ""
+    },
+    "Backlink export": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:17"
       ],
       "note": ""
     },
@@ -3922,6 +3981,15 @@
       ],
       "note": ""
     },
+    "Check the product, the id, the key and the https address. Matomo needs an address and a key; Plausible needs a key.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:72"
+      ],
+      "note": ""
+    },
     "Check your connection and try again.": {
       "bundle": "core",
       "vars": [],
@@ -4329,6 +4397,15 @@
       ],
       "note": ""
     },
+    "Command that uploads a file": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:71"
+      ],
+      "note": ""
+    },
     "Company name differs between pages": {
       "bundle": "findings",
       "vars": [],
@@ -4509,6 +4586,16 @@
       ],
       "note": ""
     },
+    "Connect Google Analytics 4, Matomo or Plausible to compare real visits with what the crawl found. We read page visits, where visitors come from and, for GA4, conversions. Your key is stored encrypted and never shown again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-integrations.json:58",
+        "_site/app/settings/integrations/index.html:68"
+      ],
+      "note": ""
+    },
     "Connect Search Console": {
       "bundle": "core",
       "vars": [],
@@ -4516,6 +4603,15 @@
       "where": [
         "src/app/search-console-text.ts:10",
         "_site/app/settings/integrations/index.html:62"
+      ],
+      "note": ""
+    },
+    "Connect Search Console first. Google Analytics 4 uses that Google access.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:77"
       ],
       "note": ""
     },
@@ -4617,8 +4713,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:57",
-        "_site/app/settings/integrations/index.html:67"
+        "config/app/pages/settings-integrations.json:63",
+        "_site/app/settings/integrations/index.html:70"
       ],
       "note": ""
     },
@@ -5168,6 +5264,15 @@
       ],
       "note": ""
     },
+    "Copy the token now. It is shown only once, and a new token makes this one stop working.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:64"
+      ],
+      "note": ""
+    },
     "Copying did not work. Select the text and copy it yourself.": {
       "bundle": "core",
       "vars": [],
@@ -5540,6 +5645,15 @@
       ],
       "note": ""
     },
+    "Create upload token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:32"
+      ],
+      "note": ""
+    },
     "Create your account": {
       "bundle": "core",
       "vars": [],
@@ -5564,6 +5678,24 @@
       "plural": false,
       "where": [
         "src/app/signup.ts:61"
+      ],
+      "note": ""
+    },
+    "Creating an upload token needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/general/index.html:145"
+      ],
+      "note": ""
+    },
+    "Creating…": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:43"
       ],
       "note": ""
     },
@@ -6030,9 +6162,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:70",
-        "_site/app/settings/general/index.html:143",
-        "_site/app/settings/general/index.html:144"
+        "config/app/pages/settings-general.json:82",
+        "_site/app/settings/general/index.html:149",
+        "_site/app/settings/general/index.html:150"
       ],
       "note": ""
     },
@@ -6986,7 +7118,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:256"
+        "src/app/app-page.ts:262"
       ],
       "note": ""
     },
@@ -8316,6 +8448,15 @@
       ],
       "note": ""
     },
+    "Full IP addresses are sent": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:37"
+      ],
+      "note": ""
+    },
     "Full crawl": {
       "bundle": "findings",
       "vars": [],
@@ -8343,6 +8484,15 @@
       "plural": false,
       "where": [
         "src/app/screenshot.ts:209"
+      ],
+      "note": ""
+    },
+    "GA4: the numeric property id. Matomo: the site id. Plausible: the domain as written in Plausible.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:51"
       ],
       "note": ""
     },
@@ -8440,6 +8590,24 @@
       "plural": false,
       "where": [
         "config/app/labels.json:705"
+      ],
+      "note": ""
+    },
+    "Google Analytics 4": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:18"
+      ],
+      "note": ""
+    },
+    "Google Analytics 4 uses the Google access you gave for Search Console. Connect Search Console again after we added Analytics to the request.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:49"
       ],
       "note": ""
     },
@@ -8963,6 +9131,25 @@
       ],
       "note": ""
     },
+    "IP addresses are anonymised": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:37"
+      ],
+      "note": ""
+    },
+    "IP anonymisation": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-general.json:58",
+        "_site/app/settings/general/index.html:137"
+      ],
+      "note": ""
+    },
     "IP location: the country of a web server comes from the DB-IP Lite country database, licensed under CC BY 4.0. IP Geolocation by DB-IP: https://db-ip.com. We look the address up in a file on our own servers; no address is sent to DB-IP.": {
       "bundle": "core",
       "vars": [],
@@ -8988,8 +9175,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:101",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:107",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -9063,6 +9250,16 @@
       "plural": false,
       "where": [
         "_site/privacy/index.html:48"
+      ],
+      "note": ""
+    },
+    "If your privacy policy says visitor IP addresses are anonymised, only you can say whether your analytics really does that. Your answer settles the check that compares the claim with the setting.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-general.json:59",
+        "_site/app/settings/general/index.html:138"
       ],
       "note": ""
     },
@@ -9593,7 +9790,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:350"
+        "src/app/app-page.ts:356"
       ],
       "note": ""
     },
@@ -9602,7 +9799,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:242"
+        "src/app/app-page.ts:248"
       ],
       "note": ""
     },
@@ -9640,7 +9837,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:243"
+        "src/app/app-page.ts:249"
       ],
       "note": ""
     },
@@ -9712,8 +9909,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:102",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:108",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -9722,8 +9919,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:92",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:98",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -10214,7 +10411,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:74"
+        "config/app/pages/settings-integrations.json:80"
       ],
       "note": ""
     },
@@ -10849,7 +11046,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:73"
+        "_site/app/settings/integrations/index.html:76"
       ],
       "note": ""
     },
@@ -11124,6 +11321,15 @@
       ],
       "note": ""
     },
+    "Look in the settings of your analytics product. Choose the first answer only when anonymising is switched on there.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:51"
+      ],
+      "note": ""
+    },
     "Look-alike domain looks malicious": {
       "bundle": "findings",
       "vars": [],
@@ -11395,6 +11601,33 @@
       },
       "where": [
         "src/app/source-view.ts:127"
+      ],
+      "note": ""
+    },
+    "Matomo": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:18"
+      ],
+      "note": ""
+    },
+    "Matomo always. Plausible only when you run it yourself. An https address such as https://stats.example.com. A subdomain of your own site is fine.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:55"
+      ],
+      "note": ""
+    },
+    "Matomo token_auth or Plausible API key": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:52"
       ],
       "note": ""
     },
@@ -12117,6 +12350,35 @@
       ],
       "note": ""
     },
+    "No analytics product is connected, so visits are not compared with the crawl.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:22"
+      ],
+      "note": ""
+    },
+    "No answer": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:37"
+      ],
+      "note": ""
+    },
+    "No answer is saved for {domain}, so the claim in the privacy policy stays a question for a person.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:30"
+      ],
+      "note": ""
+    },
     "No audio description for video": {
       "bundle": "findings",
       "vars": [],
@@ -12653,8 +12915,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:87",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:93",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -12682,6 +12944,18 @@
       "plural": false,
       "where": [
         "config/app/labels.json:735"
+      ],
+      "note": ""
+    },
+    "No upload token exists for {kind} of {domain}.": {
+      "bundle": "core",
+      "vars": [
+        "domain",
+        "kind"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:25"
       ],
       "note": ""
     },
@@ -12749,6 +13023,15 @@
         "src/shared/findings.ts:323",
         "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:116"
+      ],
+      "note": ""
+    },
+    "None (remove the connection)": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:28"
       ],
       "note": ""
     },
@@ -13033,6 +13316,15 @@
       ],
       "note": ""
     },
+    "Not needed for GA4. A saved key is never shown again; leave it empty only for GA4.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:53"
+      ],
+      "note": ""
+    },
     "Not reachable with the keyboard": {
       "bundle": "findings",
       "vars": [],
@@ -13103,8 +13395,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:79",
-        "_site/app/settings/integrations/index.html:69"
+        "config/app/pages/settings-integrations.json:85",
+        "_site/app/settings/integrations/index.html:72"
       ],
       "note": ""
     },
@@ -13195,8 +13487,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:65",
-        "_site/app/settings/general/index.html:141"
+        "config/app/pages/settings-general.json:77",
+        "_site/app/settings/general/index.html:147"
       ],
       "note": ""
     },
@@ -13319,8 +13611,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:97",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:103",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -13469,7 +13761,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:347"
+        "src/app/app-page.ts:353"
       ],
       "note": ""
     },
@@ -13478,7 +13770,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:244"
+        "src/app/app-page.ts:250"
       ],
       "note": ""
     },
@@ -13516,7 +13808,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:178"
+        "src/app/app-page.ts:184"
       ],
       "note": ""
     },
@@ -13526,6 +13818,24 @@
       "plural": false,
       "where": [
         "src/app/crawl-now.ts:16"
+      ],
+      "note": ""
+    },
+    "Open a domain to answer for it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:79"
+      ],
+      "note": ""
+    },
+    "Open a domain to create upload tokens for it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:88"
       ],
       "note": ""
     },
@@ -13606,8 +13916,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:91",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:97",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -13703,7 +14013,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:176"
+        "src/app/app-page.ts:182"
       ],
       "note": ""
     },
@@ -13769,8 +14079,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:64",
-        "_site/app/settings/general/index.html:140"
+        "config/app/pages/settings-general.json:76",
+        "_site/app/settings/general/index.html:146"
       ],
       "note": ""
     },
@@ -15364,6 +15674,15 @@
       ],
       "note": ""
     },
+    "Plausible": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:18"
+      ],
+      "note": ""
+    },
     "Please contact support.": {
       "bundle": "core",
       "vars": [],
@@ -15684,8 +16003,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:96",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:102",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -16001,6 +16320,15 @@
       "plural": false,
       "where": [
         "_site/app/index.html:6"
+      ],
+      "note": ""
+    },
+    "Property, site or website id": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:50"
       ],
       "note": ""
     },
@@ -16511,6 +16839,16 @@
       "plural": false,
       "where": [
         "src/app/tracker-connect.ts:69"
+      ],
+      "note": ""
+    },
+    "Replace upload token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:32",
+        "src/app/upload-token.ts:57"
       ],
       "note": ""
     },
@@ -17347,7 +17685,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/decisions.ts:167"
+        "src/app/decisions.ts:167",
+        "src/app/ip-anonymisation.ts:43"
       ],
       "note": ""
     },
@@ -17384,6 +17723,15 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:48"
+      ],
+      "note": ""
+    },
+    "Save connection": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:40"
       ],
       "note": ""
     },
@@ -17464,12 +17812,21 @@
       ],
       "note": ""
     },
+    "Saving the answer needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/general/index.html:139"
+      ],
+      "note": ""
+    },
     "Saving the audit setting needs JavaScript.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:142"
+        "_site/app/settings/general/index.html:148"
       ],
       "note": ""
     },
@@ -17479,6 +17836,15 @@
       "plural": false,
       "where": [
         "_site/app/settings/general/index.html:133"
+      ],
+      "note": ""
+    },
+    "Saving the connection needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/integrations/index.html:69"
       ],
       "note": ""
     },
@@ -17533,7 +17899,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:139"
+        "_site/app/settings/general/index.html:142"
       ],
       "note": ""
     },
@@ -17542,11 +17908,11 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/analytics-connection.ts:60",
         "src/app/audit-switch.ts:47",
         "src/app/competitors.ts:59",
         "src/app/crux-key.ts:37",
-        "src/app/decisions.ts:199",
-        "src/app/decisions.ts:292"
+        "src/app/decisions.ts:199"
       ],
       "note": ""
     },
@@ -17926,7 +18292,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:66"
+        "config/app/pages/settings-integrations.json:72"
       ],
       "note": ""
     },
@@ -18292,6 +18658,16 @@
       ],
       "note": ""
     },
+    "Send a server log or a backlink export for this domain. You get an upload token for each kind and send the file with it from your own machine or server. The token is shown once; make a new one to replace it. Server logs let us compare what bots fetch with what we crawl. A backlink export adds links that no free source gives.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-general.json:71",
+        "_site/app/settings/general/index.html:144"
+      ],
+      "note": ""
+    },
     "Send an incident to your ticket tracker": {
       "bundle": "core",
       "vars": [],
@@ -18315,8 +18691,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:85",
-        "_site/app/settings/integrations/index.html:70"
+        "config/app/pages/settings-integrations.json:91",
+        "_site/app/settings/integrations/index.html:73"
       ],
       "note": ""
     },
@@ -18469,6 +18845,15 @@
       ],
       "note": ""
     },
+    "Server address": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:54"
+      ],
+      "note": ""
+    },
     "Server error": {
       "bundle": "findings",
       "vars": [],
@@ -18484,6 +18869,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:916"
+      ],
+      "note": ""
+    },
+    "Server logs": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:17"
       ],
       "note": ""
     },
@@ -19449,7 +19843,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:28",
-        "config/app/pages/settings-integrations.json:62",
+        "config/app/pages/settings-integrations.json:68",
         "src/app/findings-blocks.ts:525",
         "_site/app/pages/detail/index.html:111"
       ],
@@ -20359,7 +20753,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:247"
+        "src/app/app-page.ts:253"
       ],
       "note": ""
     },
@@ -20386,7 +20780,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:351"
+        "src/app/app-page.ts:357"
       ],
       "note": ""
     },
@@ -20404,7 +20798,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:245"
+        "src/app/app-page.ts:251"
       ],
       "note": ""
     },
@@ -20666,6 +21060,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:8"
+      ],
+      "note": ""
+    },
+    "The answer is stored here and does not reach the checks yet.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:27"
       ],
       "note": ""
     },
@@ -21282,8 +21685,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:107",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:113",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -21303,7 +21706,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:275"
+        "src/app/app-page.ts:281"
       ],
       "note": ""
     },
@@ -22323,8 +22726,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:106",
-        "_site/app/settings/integrations/index.html:71"
+        "config/app/pages/settings-integrations.json:112",
+        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -22370,6 +22773,24 @@
       "plural": false,
       "where": [
         "src/app/tracker-connect.ts:18"
+      ],
+      "note": ""
+    },
+    "The upload server is not set up yet. Keep the token; uploads start when it is.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:75"
+      ],
+      "note": ""
+    },
+    "The upload token was created. Copy it now; it is shown only once.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:80"
       ],
       "note": ""
     },
@@ -22435,7 +22856,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:115"
+        "src/app/app-page.ts:118"
       ],
       "note": ""
     },
@@ -22444,7 +22865,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:161"
+        "src/app/app-page.ts:167"
       ],
       "note": ""
     },
@@ -22474,7 +22895,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:246"
+        "src/app/app-page.ts:252"
       ],
       "note": ""
     },
@@ -22483,7 +22904,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:348"
+        "src/app/app-page.ts:354"
       ],
       "note": ""
     },
@@ -22492,7 +22913,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:352"
+        "src/app/app-page.ts:358"
       ],
       "note": ""
     },
@@ -22827,7 +23248,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:124"
+        "src/app/app-page.ts:127"
       ],
       "note": ""
     },
@@ -23661,6 +24082,25 @@
       ],
       "note": ""
     },
+    "Upload token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:62"
+      ],
+      "note": ""
+    },
+    "Uploads": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-general.json:70",
+        "_site/app/settings/general/index.html:143"
+      ],
+      "note": ""
+    },
     "Uptime and response time": {
       "bundle": "findings",
       "vars": [],
@@ -23962,6 +24402,15 @@
       ],
       "note": ""
     },
+    "Visitor IP addresses in your analytics": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:50"
+      ],
+      "note": ""
+    },
     "Visitors cannot zoom": {
       "bundle": "findings",
       "vars": [],
@@ -24114,8 +24563,9 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:131",
-        "src/app/app-page.ts:322",
+        "src/app/analytics-connection.ts:101",
+        "src/app/app-page.ts:134",
+        "src/app/app-page.ts:328",
         "src/app/crux-key.ts:72"
       ],
       "note": ""
@@ -24144,7 +24594,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:367"
+        "src/app/app-page.ts:373"
       ],
       "note": ""
     },
@@ -24163,6 +24613,16 @@
       "plural": false,
       "where": [
         "src/app/alert-channels.ts:70"
+      ],
+      "note": ""
+    },
+    "We couldn't create the upload token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:49",
+        "src/app/upload-token.ts:53"
       ],
       "note": ""
     },
@@ -24200,7 +24660,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:164"
+        "src/app/app-page.ts:170"
       ],
       "note": ""
     },
@@ -24227,8 +24687,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:178",
-        "src/app/app-page.ts:191"
+        "src/app/app-page.ts:184",
+        "src/app/app-page.ts:197"
       ],
       "note": ""
     },
@@ -24256,6 +24716,15 @@
       "plural": false,
       "where": [
         "src/app/auth.ts:147"
+      ],
+      "note": ""
+    },
+    "We couldn't read the answer. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:82"
       ],
       "note": ""
     },
@@ -24292,6 +24761,15 @@
       "plural": false,
       "where": [
         "src/app/origin.ts:93"
+      ],
+      "note": ""
+    },
+    "We couldn't read the upload tokens. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:95"
       ],
       "note": ""
     },
@@ -24351,6 +24829,16 @@
       ],
       "note": ""
     },
+    "We couldn't save the answer": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:61",
+        "src/app/ip-anonymisation.ts:65"
+      ],
+      "note": ""
+    },
     "We couldn't save the audit setting": {
       "bundle": "core",
       "vars": [],
@@ -24368,6 +24856,16 @@
       "where": [
         "src/app/competitors.ts:74",
         "src/app/competitors.ts:85"
+      ],
+      "note": ""
+    },
+    "We couldn't save the connection": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:68",
+        "src/app/analytics-connection.ts:82"
       ],
       "note": ""
     },
@@ -24448,7 +24946,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:271"
+        "src/app/app-page.ts:277"
       ],
       "note": ""
     },
@@ -24524,7 +25022,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:248"
+        "src/app/app-page.ts:254"
       ],
       "note": ""
     },
@@ -24930,8 +25428,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:115",
-        "_site/app/settings/integrations/index.html:73"
+        "config/app/pages/settings-integrations.json:121",
+        "_site/app/settings/integrations/index.html:76"
       ],
       "note": ""
     },
@@ -25081,8 +25579,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:58",
-        "_site/app/settings/general/index.html:137"
+        "config/app/pages/settings-general.json:64",
+        "_site/app/settings/general/index.html:140"
       ],
       "note": ""
     },
@@ -25122,13 +25620,13 @@
       ],
       "note": ""
     },
-    "Words your site should not use, or should use instead of others, words of your own that pages should explain, and abbreviations that need no explanation. The check for banned words reports each page that uses a banned word. Your list is saved, but it does not reach the checks yet. Until it does, no page is checked against it.": {
+    "Words your site should not use, or should use instead of others, words of your own that pages should explain, and abbreviations that need no explanation. The check for banned words reports each page that uses a banned word. Your list is saved and sent to the checks when a crawl is published. It applies from the next full crawl after that. Until a list is saved, no page is checked against it.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:59",
-        "_site/app/settings/general/index.html:138"
+        "config/app/pages/settings-general.json:65",
+        "_site/app/settings/general/index.html:141"
       ],
       "note": ""
     },
@@ -25330,7 +25828,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:349"
+        "src/app/app-page.ts:355"
       ],
       "note": ""
     },
@@ -25369,6 +25867,28 @@
         "_site/app/onboard/confirm/index.html:43",
         "_site/app/onboard/crawling/index.html:43",
         "_site/app/onboard/index.html:43"
+      ],
+      "note": ""
+    },
+    "You said the analytics of {domain} anonymise visitor IP addresses.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:28"
+      ],
+      "note": ""
+    },
+    "You said the analytics of {domain} send full visitor IP addresses.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/ip-anonymisation.ts:29"
       ],
       "note": ""
     },
@@ -25799,8 +26319,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:114",
-        "_site/app/settings/integrations/index.html:72"
+        "config/app/pages/settings-integrations.json:120",
+        "_site/app/settings/integrations/index.html:75"
       ],
       "note": ""
     },
@@ -26726,9 +27246,9 @@
       "where": [
         "src/app/audit-switch.ts:57",
         "src/app/competitors.ts:85",
+        "src/app/ip-anonymisation.ts:65",
         "src/app/model-route.ts:66",
-        "src/app/origin.ts:76",
-        "src/app/term-policy.ts:106"
+        "src/app/origin.ts:76"
       ],
       "note": ""
     },
@@ -27140,6 +27660,18 @@
       ],
       "note": ""
     },
+    "{product} is connected (saved on {date}).": {
+      "bundle": "core",
+      "vars": [
+        "date",
+        "product"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/analytics-connection.ts:21"
+      ],
+      "note": ""
+    },
     "{reason}. Nothing changed.": {
       "bundle": "core",
       "vars": [
@@ -27148,7 +27680,7 @@
       "plural": false,
       "where": [
         "src/app/alert-channels.ts:54",
-        "src/app/app-page.ts:191",
+        "src/app/app-page.ts:197",
         "src/app/domains-manage.ts:46",
         "src/app/onboard-review.ts:28"
       ],
@@ -27172,8 +27704,9 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:367",
-        "src/app/decisions.ts:353"
+        "src/app/app-page.ts:373",
+        "src/app/decisions.ts:353",
+        "src/app/upload-token.ts:49"
       ],
       "note": ""
     },
@@ -27206,11 +27739,11 @@
       ],
       "plural": false,
       "where": [
+        "src/app/analytics-connection.ts:68",
+        "src/app/analytics-connection.ts:82",
         "src/app/audit-switch.ts:53",
         "src/app/competitors.ts:74",
-        "src/app/crux-key.ts:44",
-        "src/app/crux-key.ts:53",
-        "src/app/decisions.ts:184"
+        "src/app/crux-key.ts:44"
       ],
       "note": ""
     },
@@ -27221,7 +27754,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:271"
+        "src/app/app-page.ts:277"
       ],
       "note": ""
     },
@@ -27243,7 +27776,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:164"
+        "src/app/app-page.ts:170"
       ],
       "note": ""
     },
@@ -27338,7 +27871,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:161"
+        "src/app/app-page.ts:167"
       ],
       "note": ""
     },
@@ -27349,7 +27882,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:161"
+        "src/app/app-page.ts:167"
       ],
       "note": ""
     },
