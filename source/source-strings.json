@@ -1,6 +1,6 @@
 {
   "schema": "i18n-source/1",
-  "hash": "6cc1ddb08aa53d75a79fafc43eba1f894cff386307344cace542e042fbbba80d",
+  "hash": "e976f486d9b43cd19a8127b2d7bd5ccd0d2018a10dc543d4dda8b06578d0180e",
   "count": 2982,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
@@ -39,8 +39,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:110",
-        "_site/account/settings/index.html:131",
+        "src/app/ui.ts:113",
+        "_site/account/settings/index.html:132",
         "_site/reset-password/index.html:40",
         "_site/signup/index.html:53"
       ],
@@ -1927,7 +1927,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:23"
+        "src/app/measurements-blocks.ts:22"
       ],
       "note": ""
     },
@@ -1994,7 +1994,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:165"
+        "_site/account/settings/index.html:166"
       ],
       "note": ""
     },
@@ -2838,6 +2838,15 @@
       "where": [
         "src/app/decisions.ts:265",
         "src/app/decisions.ts:364"
+      ],
+      "note": ""
+    },
+    "Apply language": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/account/settings/index.html:87"
       ],
       "note": ""
     },
@@ -3707,7 +3716,7 @@
       "plural": false,
       "where": [
         "src/app/tracker-connect.ts:174",
-        "_site/account/settings/index.html:174",
+        "_site/account/settings/index.html:175",
         "_site/extension/connect/index.html:36"
       ],
       "note": ""
@@ -3870,8 +3879,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:112",
-        "_site/account/settings/index.html:135"
+        "_site/account/settings/index.html:113",
+        "_site/account/settings/index.html:136"
       ],
       "note": ""
     },
@@ -3959,7 +3968,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:101"
+        "_site/account/settings/index.html:102"
       ],
       "note": ""
     },
@@ -4438,7 +4447,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:71"
+        "src/app/upload-token.ts:79"
       ],
       "note": ""
     },
@@ -4524,10 +4533,10 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:21",
-        "config/app/pages/settings-general.json:46",
-        "src/app/measurements-blocks.ts:41",
+        "config/app/pages/settings-general.json:41",
+        "src/app/measurements-blocks.ts:42",
         "_site/app/pages/detail/index.html:112",
-        "_site/app/settings/general/index.html:133"
+        "_site/app/settings/general/index.html:126"
       ],
       "note": ""
     },
@@ -5336,7 +5345,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:64"
+        "src/app/upload-token.ts:67"
       ],
       "note": ""
     },
@@ -5717,7 +5726,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:32"
+        "src/app/upload-token.ts:33"
       ],
       "note": ""
     },
@@ -5753,7 +5762,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:147"
+        "_site/app/settings/general/index.html:140"
       ],
       "note": ""
     },
@@ -5762,7 +5771,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:43"
+        "src/app/upload-token.ts:46"
       ],
       "note": ""
     },
@@ -5807,7 +5816,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:115"
+        "_site/account/settings/index.html:116"
       ],
       "note": ""
     },
@@ -6202,7 +6211,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:148"
+        "_site/account/settings/index.html:149"
       ],
       "note": ""
     },
@@ -6211,7 +6220,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:175"
+        "_site/account/settings/index.html:176"
       ],
       "note": ""
     },
@@ -6220,7 +6229,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:153"
+        "_site/account/settings/index.html:154"
       ],
       "note": ""
     },
@@ -6229,9 +6238,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:82",
-        "_site/app/settings/general/index.html:151",
-        "_site/app/settings/general/index.html:152"
+        "config/app/pages/settings-general.json:77",
+        "_site/app/settings/general/index.html:144",
+        "_site/app/settings/general/index.html:145"
       ],
       "note": ""
     },
@@ -6240,7 +6249,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:162"
+        "_site/account/settings/index.html:163"
       ],
       "note": ""
     },
@@ -6249,7 +6258,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:149"
+        "_site/account/settings/index.html:150"
       ],
       "note": ""
     },
@@ -6258,7 +6267,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:155"
+        "_site/account/settings/index.html:156"
       ],
       "note": ""
     },
@@ -6562,7 +6571,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:244"
+        "src/app/ui.ts:247"
       ],
       "note": ""
     },
@@ -6844,7 +6853,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:105"
+        "_site/account/settings/index.html:106"
       ],
       "note": ""
     },
@@ -6853,8 +6862,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:106",
-        "_site/account/settings/index.html:152"
+        "_site/account/settings/index.html:107",
+        "_site/account/settings/index.html:153"
       ],
       "note": ""
     },
@@ -6909,7 +6918,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:21",
-        "_site/account/settings/index.html:92",
+        "_site/account/settings/index.html:93",
         "_site/app/settings/alerts/index.html:111",
         "_site/forgot-password/index.html:33",
         "_site/login/index.html:37"
@@ -6922,7 +6931,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-team.json:16",
-        "_site/account/settings/index.html:89"
+        "_site/account/settings/index.html:90"
       ],
       "note": ""
     },
@@ -7203,7 +7212,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:180"
+        "src/app/ui.ts:183"
       ],
       "note": ""
     },
@@ -7252,7 +7261,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:179"
+        "src/app/ui.ts:182"
       ],
       "note": ""
     },
@@ -7804,18 +7813,6 @@
         "config/app/pages/modules-audits.json:45",
         "config/app/pages/modules-detail.json:56",
         "config/app/pages/pages.json:59"
-      ],
-      "note": ""
-    },
-    "Failing items: {fail}. To review: {review}.": {
-      "bundle": "core",
-      "vars": [
-        "fail",
-        "review"
-      ],
-      "plural": false,
-      "where": [
-        "src/app/measurements-blocks.ts:46"
       ],
       "note": ""
     },
@@ -9280,8 +9277,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:58",
-        "_site/app/settings/general/index.html:139"
+        "config/app/pages/settings-general.json:53",
+        "_site/app/settings/general/index.html:132"
       ],
       "note": ""
     },
@@ -9347,8 +9344,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:41",
-        "_site/app/settings/general/index.html:131"
+        "config/app/pages/settings-general.json:36",
+        "_site/app/settings/general/index.html:124"
       ],
       "note": ""
     },
@@ -9393,8 +9390,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:59",
-        "_site/app/settings/general/index.html:140"
+        "config/app/pages/settings-general.json:54",
+        "_site/app/settings/general/index.html:133"
       ],
       "note": ""
     },
@@ -10397,18 +10394,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:52",
-        "_site/app/settings/general/index.html:136"
-      ],
-      "note": ""
-    },
-    "Language of reports": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-general.json:28",
-        "_site/app/settings/general/index.html:120"
+        "config/app/pages/settings-general.json:47",
+        "_site/app/settings/general/index.html:129"
       ],
       "note": ""
     },
@@ -10686,7 +10673,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:27"
+        "src/app/measurements-blocks.ts:26"
       ],
       "note": ""
     },
@@ -11193,7 +11180,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:98"
+        "src/app/measurements-blocks.ts:102"
       ],
       "note": ""
     },
@@ -11329,7 +11316,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:142"
+        "_site/account/settings/index.html:143"
       ],
       "note": ""
     },
@@ -12439,7 +12426,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:124",
+        "_site/account/settings/index.html:125",
         "_site/reset-password/index.html:33"
       ],
       "note": ""
@@ -12648,7 +12635,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:40"
+        "src/app/measurements-blocks.ts:39"
       ],
       "note": ""
     },
@@ -12906,7 +12893,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:141"
+        "_site/account/settings/index.html:142"
       ],
       "note": ""
     },
@@ -13536,7 +13523,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:32",
+        "src/app/measurements-blocks.ts:31",
         "src/app/measurements-blocks.ts:75"
       ],
       "note": ""
@@ -13731,8 +13718,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:77",
-        "_site/app/settings/general/index.html:149"
+        "config/app/pages/settings-general.json:72",
+        "_site/app/settings/general/index.html:142"
       ],
       "note": ""
     },
@@ -13741,8 +13728,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:53",
-        "_site/app/settings/general/index.html:137"
+        "config/app/pages/settings-general.json:48",
+        "_site/app/settings/general/index.html:130"
       ],
       "note": ""
     },
@@ -14088,7 +14075,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:88"
+        "src/app/upload-token.ts:96"
       ],
       "note": ""
     },
@@ -14097,7 +14084,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/term-policy.ts:120"
+        "src/app/term-policy.ts:127"
       ],
       "note": ""
     },
@@ -14305,7 +14292,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/ui.ts:88"
+        "src/app/ui.ts:91"
       ],
       "note": ""
     },
@@ -14332,8 +14319,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:76",
-        "_site/app/settings/general/index.html:148"
+        "config/app/pages/settings-general.json:71",
+        "_site/app/settings/general/index.html:141"
       ],
       "note": ""
     },
@@ -14405,8 +14392,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:40",
-        "_site/app/settings/general/index.html:130"
+        "config/app/pages/settings-general.json:35",
+        "_site/app/settings/general/index.html:123"
       ],
       "note": ""
     },
@@ -15412,8 +15399,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:47",
-        "_site/app/settings/general/index.html:134"
+        "config/app/pages/settings-general.json:42",
+        "_site/app/settings/general/index.html:127"
       ],
       "note": ""
     },
@@ -15636,7 +15623,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:131",
+        "_site/account/settings/index.html:132",
         "_site/reset-password/index.html:40",
         "_site/signup/index.html:53"
       ],
@@ -15665,7 +15652,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:187"
+        "src/app/ui.ts:190"
       ],
       "note": ""
     },
@@ -17131,13 +17118,21 @@
       ],
       "note": ""
     },
+    "Replace the file name with the file to upload. The command contains the token, so keep it private.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/upload-token.ts:76"
+      ],
+      "note": ""
+    },
     "Replace upload token": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:32",
-        "src/app/upload-token.ts:57"
+        "src/app/upload-token.ts:33"
       ],
       "note": ""
     },
@@ -17321,7 +17316,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/ui.ts:144"
+        "src/app/ui.ts:147"
       ],
       "note": ""
     },
@@ -17955,8 +17950,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:34",
-        "_site/app/settings/general/index.html:127"
+        "config/app/pages/settings-general.json:29",
+        "_site/app/settings/general/index.html:120"
       ],
       "note": ""
     },
@@ -18106,7 +18101,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:141"
+        "_site/app/settings/general/index.html:134"
       ],
       "note": ""
     },
@@ -18115,7 +18110,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:150"
+        "_site/app/settings/general/index.html:143"
       ],
       "note": ""
     },
@@ -18124,7 +18119,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:135"
+        "_site/app/settings/general/index.html:128"
       ],
       "note": ""
     },
@@ -18160,7 +18155,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:138"
+        "_site/app/settings/general/index.html:131"
       ],
       "note": ""
     },
@@ -18169,7 +18164,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:132"
+        "_site/app/settings/general/index.html:125"
       ],
       "note": ""
     },
@@ -18188,7 +18183,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:144"
+        "_site/app/settings/general/index.html:137"
       ],
       "note": ""
     },
@@ -18961,8 +18956,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:71",
-        "_site/app/settings/general/index.html:146"
+        "config/app/pages/settings-general.json:66",
+        "_site/app/settings/general/index.html:139"
       ],
       "note": ""
     },
@@ -19247,7 +19242,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:139"
+        "_site/account/settings/index.html:140"
       ],
       "note": ""
     },
@@ -19532,7 +19527,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:92"
+        "src/app/measurements-blocks.ts:97"
       ],
       "note": ""
     },
@@ -21907,16 +21902,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:105"
-      ],
-      "note": ""
-    },
-    "The elements of this template are shown.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/measurements-blocks.ts:104"
+        "src/app/measurements-blocks.ts:111"
       ],
       "note": ""
     },
@@ -22147,16 +22133,6 @@
       ],
       "note": ""
     },
-    "The language the reports are written in.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-general.json:29",
-        "_site/app/settings/general/index.html:124"
-      ],
-      "note": ""
-    },
     "The last 24, newest first. \"Open this crawl in the project\" shows the whole project as it was in that crawl.": {
       "bundle": "findings",
       "vars": [],
@@ -22222,7 +22198,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/term-policy.ts:88"
+        "src/app/term-policy.ts:90"
       ],
       "note": ""
     },
@@ -22240,7 +22216,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/term-policy.ts:101"
+        "src/app/term-policy.ts:108"
       ],
       "note": ""
     },
@@ -23162,7 +23138,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:75"
+        "src/app/upload-token.ts:83"
       ],
       "note": ""
     },
@@ -23171,7 +23147,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:80"
+        "src/app/upload-token.ts:88"
       ],
       "note": ""
     },
@@ -23632,6 +23608,18 @@
       ],
       "note": ""
     },
+    "This page: failing items {fail}, to review {review}.": {
+      "bundle": "core",
+      "vars": [
+        "fail",
+        "review"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/measurements-blocks.ts:46"
+      ],
+      "note": ""
+    },
     "This part could not be shown: {reason}": {
       "bundle": "core",
       "vars": [
@@ -23684,7 +23672,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/measurements-blocks.ts:102"
+        "src/app/measurements-blocks.ts:109"
       ],
       "note": ""
     },
@@ -24039,6 +24027,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/measurements-blocks.ts:91",
         "src/app/screenshot.ts:141",
         "_site/maintenance/index.html:43"
       ],
@@ -24121,7 +24110,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:163"
+        "_site/account/settings/index.html:164"
       ],
       "note": ""
     },
@@ -24130,7 +24119,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:186"
+        "src/app/ui.ts:189"
       ],
       "note": ""
     },
@@ -24469,7 +24458,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:99"
+        "_site/account/settings/index.html:100"
       ],
       "note": ""
     },
@@ -24496,7 +24485,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:62"
+        "src/app/upload-token.ts:65"
       ],
       "note": ""
     },
@@ -24505,8 +24494,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:70",
-        "_site/app/settings/general/index.html:145"
+        "config/app/pages/settings-general.json:65",
+        "_site/app/settings/general/index.html:138"
       ],
       "note": ""
     },
@@ -24563,7 +24552,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/ui.ts:194"
+        "src/app/ui.ts:197"
       ],
       "note": ""
     },
@@ -24924,7 +24913,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:150"
+        "_site/account/settings/index.html:151"
       ],
       "note": ""
     },
@@ -25030,8 +25019,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:49",
-        "src/app/upload-token.ts:53"
+        "src/app/upload-token.ts:52",
+        "src/app/upload-token.ts:56"
       ],
       "note": ""
     },
@@ -25178,7 +25167,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/upload-token.ts:95"
+        "src/app/upload-token.ts:103"
       ],
       "note": ""
     },
@@ -25187,7 +25176,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/term-policy.ts:123"
+        "src/app/term-policy.ts:130"
       ],
       "note": ""
     },
@@ -25336,8 +25325,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/term-policy.ts:106",
-        "src/app/term-policy.ts:97"
+        "src/app/term-policy.ts:104",
+        "src/app/term-policy.ts:113"
       ],
       "note": ""
     },
@@ -25988,8 +25977,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:64",
-        "_site/app/settings/general/index.html:142"
+        "config/app/pages/settings-general.json:59",
+        "_site/app/settings/general/index.html:135"
       ],
       "note": ""
     },
@@ -26034,8 +26023,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-general.json:65",
-        "_site/app/settings/general/index.html:143"
+        "config/app/pages/settings-general.json:60",
+        "_site/app/settings/general/index.html:136"
       ],
       "note": ""
     },
@@ -26237,7 +26226,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/ui.ts:148"
+        "src/app/ui.ts:151"
       ],
       "note": ""
     },
@@ -26425,7 +26414,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:104"
+        "_site/account/settings/index.html:105"
       ],
       "note": ""
     },
@@ -26896,7 +26885,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:110"
+        "src/app/ui.ts:113"
       ],
       "note": ""
     },
@@ -26905,7 +26894,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:110"
+        "src/app/ui.ts:113"
       ],
       "note": ""
     },
@@ -26914,7 +26903,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:104"
+        "src/app/ui.ts:107"
       ],
       "note": ""
     },
@@ -27057,8 +27046,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:118",
-        "_site/account/settings/index.html:127",
+        "_site/account/settings/index.html:119",
+        "_site/account/settings/index.html:128",
         "_site/login/index.html:48",
         "_site/reset-password/index.html:36",
         "_site/reset-password/index.html:48"
@@ -27267,9 +27256,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:104",
-        "_site/account/settings/index.html:118",
-        "_site/account/settings/index.html:127",
+        "src/app/ui.ts:107",
+        "_site/account/settings/index.html:119",
+        "_site/account/settings/index.html:128",
         "_site/login/index.html:48",
         "_site/reset-password/index.html:36"
       ],
@@ -27280,7 +27269,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:110"
+        "src/app/ui.ts:113"
       ],
       "note": ""
     },
@@ -27380,7 +27369,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/ui.ts:130"
+        "src/app/ui.ts:133"
       ],
       "note": ""
     },
@@ -27416,7 +27405,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/ui.ts:110"
+        "src/app/ui.ts:113"
       ],
       "note": ""
     },
@@ -27512,7 +27501,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:94",
+        "_site/account/settings/index.html:95",
         "_site/forgot-password/index.html:35",
         "_site/login/index.html:39",
         "_site/magic-link/index.html:35",
@@ -27895,6 +27884,22 @@
       ],
       "note": ""
     },
+    "{n} elements are shown: {devices}.": {
+      "bundle": "core",
+      "vars": [
+        "devices",
+        "n"
+      ],
+      "plural": true,
+      "forms": {
+        "one": "{n} element is shown: {devices}.",
+        "other": "{n} elements are shown: {devices}."
+      },
+      "where": [
+        "src/app/measurements-blocks.ts:108"
+      ],
+      "note": ""
+    },
     "{n} evidence rows": {
       "bundle": "findings",
       "vars": [
@@ -27982,7 +27987,7 @@
         "other": "{n} more lines have a problem."
       },
       "where": [
-        "src/app/term-policy.ts:87"
+        "src/app/term-policy.ts:89"
       ],
       "note": ""
     },
@@ -28160,7 +28165,7 @@
       "where": [
         "src/app/app-page.ts:373",
         "src/app/decisions.ts:353",
-        "src/app/upload-token.ts:49"
+        "src/app/upload-token.ts:52"
       ],
       "note": ""
     },

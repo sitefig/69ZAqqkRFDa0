@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Svar fortrudt. Spørgsmålet er åbent igen.",
   "Anything you type into your profile, such as a display name and a company site.": "Alt, hvad du skriver i din profil, fx et visningsnavn og et firmasite.",
   "Applies to": "Gælder for",
+  "Apply language": "Anvend sprog",
   "Ask for an integration": "Bed om en integration",
   "Ask support": "Spørg support",
   "Ask us": "Spørg os",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Fejlede tjek på konkurrentsiderne",
   "Failing incidents": "Fejlende hændelser",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Fejlende hændelser: {fail}. Hændelser til gennemgang: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Fejlende elementer: {fail}. Til gennemgang: {review}.",
   "Failing, high severity": "Fejler, høj alvorlighed",
   "Failing, low or info": "Fejler, lav eller info",
   "Failing, medium severity": "Fejler, middel alvorlighed",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Vid, hvad den seneste scanning fandt",
   "Language": "Sprog",
   "Language model route": "Rute til sprogmodel",
-  "Language of reports": "Rapporternes sprog",
   "Language of the app": "Appens sprog",
   "Language: {name}": "Sprog: {name}",
   "Last crawl": "Seneste scanning",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "Konkurrentsiderne for {domain} fjernes.",
   "Removing the origin address of {domain}.": "Origin-adressen for {domain} fjernes.",
   "Replace connection": "Erstat forbindelsen",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Erstat filnavnet med den fil, der skal uploades. Kommandoen indeholder tokenet, så hold den privat.",
   "Replace upload token": "Erstat uploadtoken",
   "Report a broken link": "Rapportér et brudt link",
   "Report · sus.bot": "Rapport · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Databasen havde intet at melde. Intet er ændret.",
   "The domain": "Domænet",
   "The elements could not be read.": "Elementerne kunne ikke læses.",
-  "The elements of this template are shown.": "Skabelonens elementer vises.",
   "The email was sent to:": "E-mailen blev sendt til:",
   "The file could not be read.": "Filen kunne ikke læses.",
   "The first alert handled, or a week with us": "Det første varsel håndteret, eller en uge hos os",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Ruten til sprogmodellen er gemt som slået fra for {domain}. Crawleren får den inden for et minut eller efter den første crawl af {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Ruten til sprogmodellen er gemt som slået til for {domain}. Crawleren får den inden for et minut eller efter den første crawl af {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "Indstillingen for ruten til sprogmodellen blev afvist for {domain}: {reason}.",
-  "The language the reports are written in.": "Det sprog, rapporterne skrives på.",
   "The latest": "Den seneste",
   "The list can hold at most {count} words.": "Listen kan højst indeholde {count} ord.",
   "The list was refused. Check each line against the format above.": "Listen blev afvist. Kontrollér hver linje i forhold til formatet ovenfor.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Denne side kræver linket fra din e-mail. Åbn den nyeste e-mail fra os, og vælg linket i den.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Denne side virker kun, når et AI-værktøj sender dig hertil for at tilslutte. Tilføj sus.bot i dit værktøj, og følg derefter dets loginlink.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Denne side virker kun, når sus.bot-udvidelsen åbner den. Åbn sus.bot i Chrome, og vælg knappen \"Log ind\" i udvidelsen.",
+  "This page: failing items {fail}, to review {review}.": "Denne side: fejlende punkter {fail}, til gennemgang {review}.",
   "This part could not be shown: {reason}": "Denne del kunne ikke vises: {reason}",
   "This path isn't in the file": "Denne sti er ikke i filen",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Dette projekt har allerede 5.000 beslutninger, hvilket er det mest, det gemmer. Intet blev gemt.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "{n} afvist af beslutninger, tælles stadig med i totalerne ovenfor",
     "other": "{n} afvist af beslutninger, tælles stadig med i totalerne ovenfor"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "{n} element vises: {devices}.",
+    "other": "{n} elementer vises: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} fejlende hændelse",

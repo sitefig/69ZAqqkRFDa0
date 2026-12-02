@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Válasz visszavonva. A kérdés újra nyitott.",
   "Anything you type into your profile, such as a display name and a company site.": "Minden, amit a profiljába beír, például a megjelenített név és a cég webhelye.",
   "Applies to": "Hatókör",
+  "Apply language": "Nyelv alkalmazása",
   "Ask for an integration": "Integráció kérése",
   "Ask support": "Kérdés az ügyfélszolgálatnak",
   "Ask us": "Kérdezzen tőlünk",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Sikertelen ellenőrzések a versenytársak oldalain",
   "Failing incidents": "Sikertelen incidensek",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Sikertelen incidensek: {fail}. Áttekintendő incidensek: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Sikertelen elemek: {fail}. Áttekintendő: {review}.",
   "Failing, high severity": "Sikertelen, magas súlyosság",
   "Failing, low or info": "Sikertelen, alacsony vagy információ",
   "Failing, medium severity": "Sikertelen, közepes súlyosság",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Tudja meg, mit talált az utolsó bejárás",
   "Language": "Nyelv",
   "Language model route": "Út a nyelvi modellhez",
-  "Language of reports": "A jelentések nyelve",
   "Language of the app": "Az alkalmazás nyelve",
   "Language: {name}": "Nyelv: {name}",
   "Last crawl": "Utolsó bejárás",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "A(z) {domain} versenytárs-oldalainak eltávolítása folyamatban van.",
   "Removing the origin address of {domain}.": "A(z) {domain} forráscímének eltávolítása folyamatban.",
   "Replace connection": "Kapcsolat cseréje",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Cserélje le a fájlnevet a feltöltendő fájlra. A parancs tartalmazza a tokent, ezért tartsa titokban.",
   "Replace upload token": "Feltöltési token cseréje",
   "Report a broken link": "Hibás hivatkozás jelentése",
   "Report · sus.bot": "Jelentés · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Az adatbázis nem adott választ. Nem történt változás.",
   "The domain": "A domain",
   "The elements could not be read.": "Az elemeket nem sikerült beolvasni.",
-  "The elements of this template are shown.": "A sablon elemei megjelennek.",
   "The email was sent to:": "Az e-mailt ide küldtük:",
   "The file could not be read.": "A fájlt nem sikerült beolvasni.",
   "The first alert handled, or a week with us": "Az első riasztás kezelve, vagy egy hét nálunk",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "A nyelvi modellhez vezető út kikapcsoltként mentve a(z) {domain} domainhez. A bejáró egy percen belül, vagy a(z) {domain} első bejárása után megkapja.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "A nyelvi modellhez vezető út bekapcsoltként mentve a(z) {domain} domainhez. A bejáró egy percen belül, vagy a(z) {domain} első bejárása után megkapja.",
   "The language model route setting was refused for {domain}: {reason}.": "A nyelvi modellhez vezető út beállítását elutasítottuk a(z) {domain} domainhez: {reason}.",
-  "The language the reports are written in.": "A nyelv, amelyen a jelentések készülnek.",
   "The latest": "A legutóbbi",
   "The list can hold at most {count} words.": "A lista legfeljebb {count} szót tartalmazhat.",
   "The list was refused. Check each line against the format above.": "A listát elutasítottuk. Ellenőrizze minden sorát a fenti formátum szerint.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Ehhez az oldalhoz az e-mailben kapott hivatkozás kell. Nyissa meg a tőlünk kapott legutóbbi levelet, és válassza a benne lévő hivatkozást.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Ez az oldal csak akkor működik, ha egy MI-eszköz küldi ide a csatlakoztatáshoz. Adja hozzá a sus.bot-ot az eszközében, majd kövesse annak bejelentkezési hivatkozását.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Ez az oldal csak akkor működik, ha a sus.bot-bővítmény nyitja meg. Nyissa meg a sus.bot-ot Chrome-ban, és válassza a bővítményben a „Bejelentkezés” gombot.",
+  "This page: failing items {fail}, to review {review}.": "Ez az oldal: sikertelen elemek {fail}, ellenőrzendő {review}.",
   "This part could not be shown: {reason}": "Ezt a részt nem lehetett megjeleníteni: {reason}",
   "This path isn't in the file": "Ez az útvonal nincs a fájlban",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Ennek a projektnek már 5000 döntése van, ennél többet nem tárol. Semmi nem mentődött.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "Döntésekkel elvetve: {n}, a fenti összesítésekben továbbra is szerepel",
     "other": "Döntésekkel elvetve: {n}, a fenti összesítésekben továbbra is szerepelnek"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "{n} elem látható: {devices}.",
+    "other": "{n} elem látható: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} sikertelen incidens",

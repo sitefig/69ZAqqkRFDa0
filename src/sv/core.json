@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Svaret har ångrats. Frågan är öppen igen.",
   "Anything you type into your profile, such as a display name and a company site.": "Allt du skriver i din profil, till exempel ett visningsnamn och en företagswebbplats.",
   "Applies to": "Gäller för",
+  "Apply language": "Tillämpa språk",
   "Ask for an integration": "Be om en integration",
   "Ask support": "Fråga supporten",
   "Ask us": "Fråga oss",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Underkända kontroller på konkurrentsidorna",
   "Failing incidents": "Underkända incidenter",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Underkända incidenter: {fail}. Incidenter att granska: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Underkända objekt: {fail}. Att granska: {review}.",
   "Failing, high severity": "Underkänt, hög allvarlighetsgrad",
   "Failing, low or info": "Underkänt, låg eller info",
   "Failing, medium severity": "Underkänt, medelhög allvarlighetsgrad",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Se vad den senaste genomsökningen hittade",
   "Language": "Språk",
   "Language model route": "Väg till en språkmodell",
-  "Language of reports": "Rapporternas språk",
   "Language of the app": "Appens språk",
   "Language: {name}": "Språk: {name}",
   "Last crawl": "Senaste genomsökning",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "Konkurrentsidorna för {domain} tas bort.",
   "Removing the origin address of {domain}.": "Ursprungsadressen för {domain} tas bort.",
   "Replace connection": "Ersätt anslutningen",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Ersätt filnamnet med filen som ska laddas upp. Kommandot innehåller token, så håll det privat.",
   "Replace upload token": "Ersätt uppladdningstoken",
   "Report a broken link": "Rapportera en trasig länk",
   "Report · sus.bot": "Rapport · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Databasen hade inget att säga. Inget ändrades.",
   "The domain": "Domänen",
   "The elements could not be read.": "Elementen kunde inte läsas.",
-  "The elements of this template are shown.": "Mallens element visas.",
   "The email was sent to:": "E-postmeddelandet skickades till:",
   "The file could not be read.": "Filen kunde inte läsas.",
   "The first alert handled, or a week with us": "Den första hanterade aviseringen, eller en vecka hos oss",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Vägen till en språkmodell är sparad som av för {domain}. Genomsökaren får den inom en minut eller efter första genomsökningen av {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Vägen till en språkmodell är sparad som på för {domain}. Genomsökaren får den inom en minut eller efter första genomsökningen av {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "Inställningen för vägen till en språkmodell avvisades för {domain}: {reason}.",
-  "The language the reports are written in.": "Det språk rapporterna skrivs på.",
   "The latest": "Den senaste",
   "The list can hold at most {count} words.": "Listan kan innehålla högst {count} ord.",
   "The list was refused. Check each line against the format above.": "Listan avvisades. Kontrollera varje rad mot formatet ovan.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Den här sidan behöver länken från ditt mejl. Öppna det senaste mejlet från oss och välj länken i det.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Den här sidan fungerar bara när ett AI-verktyg skickar dig hit för att ansluta. Lägg till sus.bot i verktyget och följ sedan dess inloggningslänk.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Den här sidan fungerar bara när tillägget sus.bot öppnar den. Öppna sus.bot i Chrome och välj knappen \"Logga in\" i tillägget.",
+  "This page: failing items {fail}, to review {review}.": "Den här sidan: misslyckade punkter {fail}, att granska {review}.",
   "This part could not be shown: {reason}": "Den här delen kunde inte visas: {reason}",
   "This path isn't in the file": "Den här sökvägen finns inte i filen",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Det här projektet har redan 5 000 beslut, vilket är det högsta antalet som sparas. Inget sparades.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "{n} avfärdad av beslut, räknas fortfarande i summorna ovan",
     "other": "{n} avfärdade av beslut, räknas fortfarande i summorna ovan"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "{n} element visas: {devices}.",
+    "other": "{n} element visas: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} underkänd incident",

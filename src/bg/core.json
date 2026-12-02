@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Отговорът е отменен. Въпросът отново е отворен.",
   "Anything you type into your profile, such as a display name and a company site.": "Всичко, което въведете в профила си, например показвано име и сайт на компанията.",
   "Applies to": "Отнася се за",
+  "Apply language": "Приложи езика",
   "Ask for an integration": "Поискайте интеграция",
   "Ask support": "Питайте поддръжката",
   "Ask us": "Питайте нас",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Неуспешни проверки на страниците на конкурентите",
   "Failing incidents": "Неуспешни инциденти",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Неуспешни инциденти: {fail}. Инциденти за преглед: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Неуспешни елементи: {fail}. За преглед: {review}.",
   "Failing, high severity": "Неуспешни, висока сериозност",
   "Failing, low or info": "Неуспешни, ниска сериозност или информация",
   "Failing, medium severity": "Неуспешни, средна сериозност",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Знайте какво е намерило последното обхождане",
   "Language": "Език",
   "Language model route": "Маршрут към езиков модел",
-  "Language of reports": "Език на отчетите",
   "Language of the app": "Език на приложението",
   "Language: {name}": "Език: {name}",
   "Last crawl": "Последно обхождане",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "Страниците на конкурентите на {domain} се премахват.",
   "Removing the origin address of {domain}.": "Адресът на изходния сървър за {domain} се премахва.",
   "Replace connection": "Замени връзката",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Заменете името на файла с файла за качване. Командата съдържа токена, затова го пазете в тайна.",
   "Replace upload token": "Замяна на токена за качване",
   "Report a broken link": "Подайте сигнал за неработеща връзка",
   "Report · sus.bot": "Отчет · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Базата данни не отговори. Нищо не е променено.",
   "The domain": "Домейнът",
   "The elements could not be read.": "Елементите не можаха да бъдат прочетени.",
-  "The elements of this template are shown.": "Елементите на този шаблон са показани.",
   "The email was sent to:": "Имейлът е изпратен до:",
   "The file could not be read.": "Файлът не можа да бъде прочетен.",
   "The first alert handled, or a week with us": "Първият обработен сигнал или една седмица при нас",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Маршрутът към езиков модел е запазен като изключен за {domain}. Обхождането го получава до минута или след първото обхождане на {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Маршрутът към езиков модел е запазен като включен за {domain}. Обхождането го получава до минута или след първото обхождане на {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "Настройката за маршрут към езиков модел бе отхвърлена за {domain}: {reason}.",
-  "The language the reports are written in.": "Езикът, на който се пишат отчетите.",
   "The latest": "Последното",
   "The list can hold at most {count} words.": "Списъкът може да съдържа най-много {count} думи.",
   "The list was refused. Check each line against the format above.": "Списъкът беше отхвърлен. Проверете всеки ред спрямо формата по-горе.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Тази страница изисква връзката от имейла Ви. Отворете най-новия имейл от нас и изберете връзката в него.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Тази страница работи само когато ИИ инструмент Ви изпрати тук, за да се свържете. Добавете sus.bot във Вашия инструмент и последвайте връзката му за вход.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Тази страница работи само когато разширението на sus.bot я отвори. Отворете sus.bot в Chrome и изберете бутона „Вход“ в разширението.",
+  "This page: failing items {fail}, to review {review}.": "Тази страница: неуспешни проверки {fail}, за преглед {review}.",
   "This part could not be shown: {reason}": "Тази част не можа да бъде показана: {reason}",
   "This path isn't in the file": "Този път не е във файла",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Този проект вече има 5000 решения, което е максимумът, който пази. Нищо не е запазено.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "{n} отхвърлен с решение, още включен в общите суми по-горе",
     "other": "{n} отхвърлени с решения, още включени в общите суми по-горе"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "Показан е {n} елемент: {devices}.",
+    "other": "Показани са {n} елемента: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} неуспешен инцидент",

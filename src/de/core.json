@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Antwort rückgängig gemacht. Die Frage ist wieder offen.",
   "Anything you type into your profile, such as a display name and a company site.": "Alles, was Sie in Ihr Profil eingeben, etwa Anzeigename und Firmenwebsite.",
   "Applies to": "Gilt für",
+  "Apply language": "Sprache anwenden",
   "Ask for an integration": "Integration anfragen",
   "Ask support": "Support fragen",
   "Ask us": "Fragen Sie uns",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Fehlgeschlagene Prüfungen auf den Konkurrenzseiten",
   "Failing incidents": "Nicht bestandene Vorfälle",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Nicht bestandene Vorfälle: {fail}. Zu prüfende Vorfälle: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Nicht bestandene Elemente: {fail}. Zu prüfen: {review}.",
   "Failing, high severity": "Nicht bestanden, hoher Schweregrad",
   "Failing, low or info": "Nicht bestanden, niedrig oder Info",
   "Failing, medium severity": "Nicht bestanden, mittlerer Schweregrad",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Wissen, was der letzte Crawl gefunden hat",
   "Language": "Sprache",
   "Language model route": "Weg zum Sprachmodell",
-  "Language of reports": "Sprache der Reports",
   "Language of the app": "Sprache der App",
   "Language: {name}": "Sprache: {name}",
   "Last crawl": "Letzter Crawl",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "Die Konkurrenzseiten von {domain} werden entfernt.",
   "Removing the origin address of {domain}.": "Die Origin-Adresse von {domain} wird entfernt.",
   "Replace connection": "Verbindung ersetzen",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Ersetzen Sie den Dateinamen durch die Datei, die hochgeladen werden soll. Der Befehl enthält das Token, halten Sie ihn also privat.",
   "Replace upload token": "Upload-Token ersetzen",
   "Report a broken link": "Defekten Link melden",
   "Report · sus.bot": "Report · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Die Datenbank hatte nichts zu melden. Es wurde nichts geändert.",
   "The domain": "Die Domain",
   "The elements could not be read.": "Die Elemente konnten nicht gelesen werden.",
-  "The elements of this template are shown.": "Die Elemente dieser Vorlage werden angezeigt.",
   "The email was sent to:": "Die E-Mail wurde gesendet an:",
   "The file could not be read.": "Die Datei konnte nicht gelesen werden.",
   "The first alert handled, or a week with us": "Die erste Benachrichtigung bearbeitet, oder eine Woche bei uns",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Der Weg zum Sprachmodell ist für {domain} als ausgeschaltet gespeichert. Der Crawler erhält ihn innerhalb einer Minute oder nach dem ersten Crawl von {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Der Weg zum Sprachmodell ist für {domain} als eingeschaltet gespeichert. Der Crawler erhält ihn innerhalb einer Minute oder nach dem ersten Crawl von {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "Die Einstellung zum Sprachmodell wurde für {domain} abgelehnt: {reason}.",
-  "The language the reports are written in.": "Die Sprache, in der die Reports geschrieben sind.",
   "The latest": "Der neueste",
   "The list can hold at most {count} words.": "Die Liste kann höchstens {count} Wörter enthalten.",
   "The list was refused. Check each line against the format above.": "Die Liste wurde abgelehnt. Prüfen Sie jede Zeile anhand des Formats oben.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Diese Seite braucht den Link aus Ihrer E-Mail. Öffnen Sie die neueste E-Mail von uns und wählen Sie den Link darin.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Diese Seite funktioniert nur, wenn ein KI-Tool Sie zum Verbinden hierher schickt. Fügen Sie sus.bot in Ihrem Tool hinzu und folgen Sie dessen Anmeldelink.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Diese Seite funktioniert nur, wenn die sus.bot-Erweiterung sie öffnet. Öffnen Sie sus.bot in Chrome und wählen Sie in der Erweiterung die Schaltfläche „Anmelden“.",
+  "This page: failing items {fail}, to review {review}.": "Diese Seite: fehlgeschlagene Punkte {fail}, zu prüfen {review}.",
   "This part could not be shown: {reason}": "Dieser Teil konnte nicht angezeigt werden: {reason}",
   "This path isn't in the file": "Dieser Pfad steht nicht in der Datei",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Dieses Projekt hat schon 5.000 Entscheidungen, mehr behält es nicht. Es wurde nichts gespeichert.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "Eine durch Entscheidungen verworfen, in den Summen oben weiter mitgezählt",
     "other": "{n} durch Entscheidungen verworfen, in den Summen oben weiter mitgezählt"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "{n} Element wird angezeigt: {devices}.",
+    "other": "{n} Elemente werden angezeigt: {devices}."
   },
   "{n} failing incidents": {
     "one": "Ein nicht bestandener Vorfall",

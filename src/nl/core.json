@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Antwoord ongedaan gemaakt. De vraag staat weer open.",
   "Anything you type into your profile, such as a display name and a company site.": "Alles wat u in uw profiel invult, zoals een weergavenaam en een bedrijfssite.",
   "Applies to": "Geldt voor",
+  "Apply language": "Taal toepassen",
   "Ask for an integration": "Een integratie aanvragen",
   "Ask support": "Vraag de support",
   "Ask us": "Vraag het ons",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Mislukte controles op de pagina's van concurrenten",
   "Failing incidents": "Mislukte incidenten",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Mislukte incidenten: {fail}. Te beoordelen incidenten: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Mislukte items: {fail}. Te beoordelen: {review}.",
   "Failing, high severity": "Mislukt, hoge ernst",
   "Failing, low or info": "Mislukt, laag of info",
   "Failing, medium severity": "Mislukt, gemiddelde ernst",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Weet wat de laatste crawl heeft gevonden",
   "Language": "Taal",
   "Language model route": "Route naar een taalmodel",
-  "Language of reports": "Taal van de rapporten",
   "Language of the app": "Taal van de app",
   "Language: {name}": "Taal: {name}",
   "Last crawl": "Laatste crawl",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "De concurrentpagina's van {domain} worden verwijderd.",
   "Removing the origin address of {domain}.": "Het originadres van {domain} wordt verwijderd.",
   "Replace connection": "Koppeling vervangen",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Vervang de bestandsnaam door het bestand dat je wilt uploaden. De opdracht bevat het token, dus houd hem privé.",
   "Replace upload token": "Uploadtoken vervangen",
   "Report a broken link": "Een kapotte link melden",
   "Report · sus.bot": "Rapport · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "De database had niets te melden. Er is niets veranderd.",
   "The domain": "Het domein",
   "The elements could not be read.": "De elementen konden niet worden gelezen.",
-  "The elements of this template are shown.": "De elementen van dit sjabloon worden getoond.",
   "The email was sent to:": "De e-mail is verstuurd naar:",
   "The file could not be read.": "Het bestand kon niet worden gelezen.",
   "The first alert handled, or a week with us": "De eerste melding afgehandeld, of een week bij ons",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "De route naar een taalmodel is voor {domain} opgeslagen als uit. De crawler krijgt hem binnen een minuut of na de eerste crawl van {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "De route naar een taalmodel is voor {domain} opgeslagen als aan. De crawler krijgt hem binnen een minuut of na de eerste crawl van {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "De instelling voor de route naar een taalmodel is geweigerd voor {domain}: {reason}.",
-  "The language the reports are written in.": "De taal waarin de rapporten worden geschreven.",
   "The latest": "De laatste",
   "The list can hold at most {count} words.": "De lijst kan maximaal {count} woorden bevatten.",
   "The list was refused. Check each line against the format above.": "De lijst is geweigerd. Controleer elke regel aan de hand van het formaat hierboven.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Deze pagina heeft de link uit uw e-mail nodig. Open de meest recente e-mail van ons en kies de link erin.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Deze pagina werkt alleen als een AI-tool u hierheen stuurt om te koppelen. Voeg sus.bot toe in uw tool en volg dan de loginlink.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Deze pagina werkt alleen als de sus.bot-extensie hem opent. Open sus.bot in Chrome en klik in de extensie op de knop “Inloggen”.",
+  "This page: failing items {fail}, to review {review}.": "Deze pagina: mislukte items {fail}, te beoordelen {review}.",
   "This part could not be shown: {reason}": "Dit deel kon niet worden getoond: {reason}",
   "This path isn't in the file": "Dit pad staat niet in het bestand",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Dit project heeft al 5.000 beslissingen, het maximum dat het bewaart. Er is niets opgeslagen.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "{n} afgewezen door beslissingen, nog steeds meegeteld in de totalen hierboven",
     "other": "{n} afgewezen door beslissingen, nog steeds meegeteld in de totalen hierboven"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "{n} element wordt getoond: {devices}.",
+    "other": "{n} elementen worden getoond: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} mislukt incident",

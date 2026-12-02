@@ -99,6 +99,7 @@
   "Answer undone. The question is open again.": "Η απάντηση αναιρέθηκε. Η ερώτηση είναι ξανά ανοιχτή.",
   "Anything you type into your profile, such as a display name and a company site.": "Ό,τι πληκτρολογείτε στο προφίλ σας, όπως το εμφανιζόμενο όνομα και ο ιστότοπος της εταιρείας.",
   "Applies to": "Ισχύει για",
+  "Apply language": "Εφαρμογή γλώσσας",
   "Ask for an integration": "Ζητήστε μια ενσωμάτωση",
   "Ask support": "Ρωτήστε την υποστήριξη",
   "Ask us": "Ρωτήστε μας",
@@ -326,7 +327,6 @@
   "Failed checks on the competitor pages": "Έλεγχοι που απέτυχαν στις σελίδες των ανταγωνιστών",
   "Failing incidents": "Περιστατικά με αποτυχία",
   "Failing incidents: {fail}. Incidents to review: {review}.": "Περιστατικά με αποτυχία: {fail}. Περιστατικά προς επισκόπηση: {review}.",
-  "Failing items: {fail}. To review: {review}.": "Στοιχεία με αποτυχία: {fail}. Προς επισκόπηση: {review}.",
   "Failing, high severity": "Με αποτυχία, υψηλή σοβαρότητα",
   "Failing, low or info": "Με αποτυχία, χαμηλή ή πληροφοριακή",
   "Failing, medium severity": "Με αποτυχία, μεσαία σοβαρότητα",
@@ -423,7 +423,6 @@
   "Know what the last crawl found": "Μάθετε τι βρήκε η τελευταία σάρωση",
   "Language": "Γλώσσα",
   "Language model route": "Διαδρομή προς γλωσσικό μοντέλο",
-  "Language of reports": "Γλώσσα των αναφορών",
   "Language of the app": "Γλώσσα της εφαρμογής",
   "Language: {name}": "Γλώσσα: {name}",
   "Last crawl": "Τελευταία σάρωση",
@@ -673,6 +672,7 @@
   "Removing the competitor pages of {domain}.": "Αφαιρούνται οι σελίδες ανταγωνιστών του {domain}.",
   "Removing the origin address of {domain}.": "Η διεύθυνση προέλευσης του {domain} αφαιρείται.",
   "Replace connection": "Αντικατάσταση σύνδεσης",
+  "Replace the file name with the file to upload. The command contains the token, so keep it private.": "Αντικαταστήστε το όνομα αρχείου με το αρχείο που θα ανεβάσετε. Η εντολή περιέχει το διακριτικό, γι' αυτό κρατήστε την ιδιωτική.",
   "Replace upload token": "Αντικατάσταση διακριτικού μεταφόρτωσης",
   "Report a broken link": "Αναφορά κατεστραμμένου συνδέσμου",
   "Report · sus.bot": "Αναφορά · sus.bot",
@@ -875,7 +875,6 @@
   "The database had nothing to say. Nothing changed.": "Η βάση δεδομένων δεν επέστρεψε απάντηση. Δεν άλλαξε τίποτα.",
   "The domain": "Ο τομέας",
   "The elements could not be read.": "Τα στοιχεία δεν μπόρεσαν να διαβαστούν.",
-  "The elements of this template are shown.": "Εμφανίζονται τα στοιχεία αυτού του προτύπου.",
   "The email was sent to:": "Το email στάλθηκε στη διεύθυνση:",
   "The file could not be read.": "Δεν ήταν δυνατή η ανάγνωση του αρχείου.",
   "The first alert handled, or a week with us": "Η πρώτη ειδοποίηση που αντιμετωπίστηκε ή μία εβδομάδα μαζί μας",
@@ -890,7 +889,6 @@
   "The language model route is saved as off for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Η διαδρομή προς γλωσσικό μοντέλο αποθηκεύτηκε ως απενεργοποιημένη για το {domain}. Ο crawler την παίρνει σε ένα λεπτό ή μετά την πρώτη σάρωση του {domain}.",
   "The language model route is saved as on for {domain}. The crawler gets it within a minute, or after the first crawl of {domain}.": "Η διαδρομή προς γλωσσικό μοντέλο αποθηκεύτηκε ως ενεργοποιημένη για το {domain}. Ο crawler την παίρνει σε ένα λεπτό ή μετά την πρώτη σάρωση του {domain}.",
   "The language model route setting was refused for {domain}: {reason}.": "Η ρύθμιση διαδρομής προς γλωσσικό μοντέλο απορρίφθηκε για το {domain}: {reason}.",
-  "The language the reports are written in.": "Η γλώσσα στην οποία γράφονται οι αναφορές.",
   "The latest": "Η πιο πρόσφατη",
   "The list can hold at most {count} words.": "Η λίστα μπορεί να έχει έως {count} λέξεις.",
   "The list was refused. Check each line against the format above.": "Η λίστα απορρίφθηκε. Ελέγξτε κάθε γραμμή με βάση την παραπάνω μορφή.",
@@ -953,6 +951,7 @@
   "This page needs the link from your email. Open the most recent email from us and select its link.": "Αυτή η σελίδα χρειάζεται τον σύνδεσμο από το email σας. Ανοίξτε το πιο πρόσφατο email μας και επιλέξτε τον σύνδεσμό του.",
   "This page only works when an AI tool sends you here to connect. Add sus.bot in your tool, then follow its login link.": "Αυτή η σελίδα λειτουργεί μόνο όταν ένα εργαλείο τεχνητής νοημοσύνης σας στείλει εδώ για σύνδεση. Προσθέστε το sus.bot στο εργαλείο σας και ακολουθήστε τον σύνδεσμο σύνδεσής του.",
   "This page only works when the sus.bot extension opens it. Open sus.bot in Chrome and choose the button \"Sign in\" in the extension.": "Αυτή η σελίδα λειτουργεί μόνο όταν την ανοίγει η επέκταση του sus.bot. Ανοίξτε το sus.bot στο Chrome και επιλέξτε το κουμπί «Σύνδεση» στην επέκταση.",
+  "This page: failing items {fail}, to review {review}.": "Αυτή η σελίδα: στοιχεία που απέτυχαν {fail}, προς έλεγχο {review}.",
   "This part could not be shown: {reason}": "Αυτό το τμήμα δεν ήταν δυνατό να εμφανιστεί: {reason}",
   "This path isn't in the file": "Αυτή η διαδρομή δεν υπάρχει στο αρχείο",
   "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": "Αυτό το έργο έχει ήδη 5.000 αποφάσεις, που είναι το μέγιστο που διατηρεί. Δεν αποθηκεύτηκε τίποτα.",
@@ -1247,6 +1246,10 @@
   "{n} dismissed by decisions, still counted in the totals above": {
     "one": "{n} απορρίφθηκε με αποφάσεις, εξακολουθεί να μετράται στα παραπάνω σύνολα",
     "other": "{n} απορρίφθηκαν με αποφάσεις, εξακολουθούν να μετρώνται στα παραπάνω σύνολα"
+  },
+  "{n} elements are shown: {devices}.": {
+    "one": "Εμφανίζεται {n} στοιχείο: {devices}.",
+    "other": "Εμφανίζονται {n} στοιχεία: {devices}."
   },
   "{n} failing incidents": {
     "one": "{n} περιστατικό με αποτυχία",
