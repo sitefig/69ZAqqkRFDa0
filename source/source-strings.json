@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "46db177701ed41bb77f329545539f707b950153f32078e6b4322ab6e67fb2701",
-  "count": 3037,
+  "hash": "c08bbbfe8579ca37a921d6b65045f61f5f2a001c61698dc62de3be4ea57a14e5",
+  "count": 3044,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -3735,7 +3735,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:35",
+        "src/app/project-delete.ts:51",
         "src/app/tracker-connect.ts:174",
         "_site/account/settings/index.html:175",
         "_site/extension/connect/index.html:36"
@@ -4139,7 +4139,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:56",
+        "src/app/domains-manage.ts:57",
         "src/app/onboard-review.ts:40"
       ],
       "note": ""
@@ -4160,7 +4160,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:41"
+        "src/app/domains-manage.ts:42"
       ],
       "note": ""
     },
@@ -5417,7 +5417,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:101"
+        "src/app/domains-manage.ts:102"
       ],
       "note": ""
     },
@@ -6281,7 +6281,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:62",
-        "src/app/project-delete.ts:37",
+        "src/app/project-delete.ts:53",
         "src/app/project-settings.ts:99",
         "_site/app/settings/general/index.html:133"
       ],
@@ -6314,7 +6314,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:23"
+        "src/app/project-delete.ts:24"
       ],
       "note": ""
     },
@@ -6341,7 +6341,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:60"
+        "src/app/project-delete.ts:76"
       ],
       "note": ""
     },
@@ -6887,7 +6887,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains.ts:292"
+        "src/app/domains.ts:297"
       ],
       "note": ""
     },
@@ -7269,7 +7269,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:123"
+        "src/app/domains-manage.ts:124"
       ],
       "note": ""
     },
@@ -7278,7 +7278,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:40"
+        "src/app/onboard-describe.ts:41"
       ],
       "note": ""
     },
@@ -10175,12 +10175,48 @@
       ],
       "note": ""
     },
+    "Its entry in your project list, the project switcher and search.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:35"
+      ],
+      "note": ""
+    },
     "Its incidents are counted again in their own modules, so do not add this card to the others.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "src/app/findings-blocks.ts:192"
+      ],
+      "note": ""
+    },
+    "Its settings: project name, schedule, exclusions, alerts, competitors and the other options of the project.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:31"
+      ],
+      "note": ""
+    },
+    "Its stored reports and screenshots.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:34"
+      ],
+      "note": ""
+    },
+    "Its upload tokens for server logs and backlinks.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:33"
       ],
       "note": ""
     },
@@ -13063,7 +13099,7 @@
       "plural": false,
       "where": [
         "src/app/dashboard.ts:118",
-        "src/app/domains.ts:145",
+        "src/app/domains.ts:150",
         "src/app/switcher.ts:108"
       ],
       "note": ""
@@ -14545,6 +14581,17 @@
       "plural": false,
       "where": [
         "src/app/origin.ts:47"
+      ],
+      "note": ""
+    },
+    "Other accounts that watch {domain} keep their own data. Crawl measurements already collected are not removed by this.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:40"
       ],
       "note": ""
     },
@@ -16691,7 +16738,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:32"
+        "src/app/project-delete.ts:48"
       ],
       "note": ""
     },
@@ -19175,7 +19222,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains.ts:281"
+        "src/app/domains.ts:286"
       ],
       "note": ""
     },
@@ -21349,7 +21396,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:28"
+        "src/app/onboard-describe.ts:29"
       ],
       "note": ""
     },
@@ -21637,7 +21684,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains.ts:279"
+        "src/app/domains.ts:284"
       ],
       "note": ""
     },
@@ -22114,7 +22161,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:51",
+        "src/app/domains-manage.ts:52",
         "src/app/onboard-review.ts:31"
       ],
       "note": ""
@@ -22913,7 +22960,7 @@
       ],
       "note": ""
     },
-    "The project was removed. It leaves the list of your projects within a minute.": {
+    "The project was removed.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -22958,7 +23005,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:55",
+        "src/app/domains-manage.ts:56",
         "src/app/onboard-review.ts:39"
       ],
       "note": ""
@@ -22970,7 +23017,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:55",
+        "src/app/domains-manage.ts:56",
         "src/app/onboard-review.ts:39"
       ],
       "note": ""
@@ -23149,7 +23196,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:46"
+        "src/app/onboard-describe.ts:47"
       ],
       "note": ""
     },
@@ -23763,8 +23810,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:126",
-        "src/app/onboard-describe.ts:29"
+        "src/app/domains-manage.ts:127",
+        "src/app/onboard-describe.ts:30"
       ],
       "note": ""
     },
@@ -23829,7 +23876,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains.ts:273"
+        "src/app/domains.ts:278"
       ],
       "note": ""
     },
@@ -24068,14 +24115,14 @@
       ],
       "note": ""
     },
-    "This removes the settings, schedule, saved answers, upload tokens and stored reports of {domain} from your account. It cannot be undone. Type {domain} to confirm.": {
+    "This removes {domain} and everything your account holds for it. It cannot be undone.": {
       "bundle": "core",
       "vars": [
         "domain"
       ],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:25"
+        "src/app/project-delete.ts:38"
       ],
       "note": ""
     },
@@ -24562,8 +24609,19 @@
       ],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:55",
-        "src/app/project-delete.ts:70"
+        "src/app/project-delete.ts:71",
+        "src/app/project-delete.ts:86"
+      ],
+      "note": ""
+    },
+    "Type {domain} to confirm.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:41"
       ],
       "note": ""
     },
@@ -25355,8 +25413,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:127",
-        "src/app/onboard-describe.ts:30"
+        "src/app/domains-manage.ts:128",
+        "src/app/onboard-describe.ts:31"
       ],
       "note": ""
     },
@@ -25433,8 +25491,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:123",
-        "src/app/onboard-describe.ts:46"
+        "src/app/domains-manage.ts:124",
+        "src/app/onboard-describe.ts:47"
       ],
       "note": ""
     },
@@ -25493,7 +25551,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/project-delete.ts:65"
+        "src/app/project-delete.ts:81"
       ],
       "note": ""
     },
@@ -25835,7 +25893,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:54"
+        "src/app/onboard-describe.ts:56"
       ],
       "note": ""
     },
@@ -25862,8 +25920,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:46",
-        "src/app/domains-manage.ts:51",
+        "src/app/domains-manage.ts:47",
+        "src/app/domains-manage.ts:52",
         "src/app/onboard-review.ts:28",
         "src/app/onboard-review.ts:31"
       ],
@@ -26882,6 +26940,15 @@
       ],
       "note": ""
     },
+    "Your answers and decisions on its findings, and the links to tickets.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/project-delete.ts:32"
+      ],
+      "note": ""
+    },
     "Your answers to the review questions": {
       "bundle": "core",
       "vars": [],
@@ -27294,7 +27361,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:45"
+        "src/app/onboard-describe.ts:46"
       ],
       "note": ""
     },
@@ -27326,7 +27393,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/domains.ts:208"
+        "src/app/domains.ts:213"
       ],
       "note": ""
     },
@@ -28093,7 +28160,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:53",
+        "src/app/domains-manage.ts:54",
         "src/app/onboard-review.ts:38"
       ],
       "note": ""
@@ -28105,7 +28172,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:128"
+        "src/app/domains-manage.ts:129"
       ],
       "note": ""
     },
@@ -28127,7 +28194,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:124"
+        "src/app/domains-manage.ts:125"
       ],
       "note": ""
     },
@@ -28138,7 +28205,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:125"
+        "src/app/domains-manage.ts:126"
       ],
       "note": ""
     },
@@ -28200,7 +28267,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:52",
+        "src/app/domains-manage.ts:53",
         "src/app/onboard-review.ts:37"
       ],
       "note": ""
@@ -28216,7 +28283,7 @@
       ],
       "note": ""
     },
-    "{domain} was removed. It leaves the list of your projects within a minute.": {
+    "{domain} was removed.": {
       "bundle": "core",
       "vars": [
         "domain"
@@ -28361,7 +28428,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains.ts:278"
+        "src/app/domains.ts:283"
       ],
       "note": ""
     },
@@ -28626,7 +28693,7 @@
         "other": "{n} projects"
       },
       "where": [
-        "src/app/domains.ts:144",
+        "src/app/domains.ts:149",
         "src/app/switcher.ts:108"
       ],
       "note": ""
@@ -28699,7 +28766,7 @@
       "where": [
         "src/app/alert-channels.ts:54",
         "src/app/app-page.ts:203",
-        "src/app/domains-manage.ts:46",
+        "src/app/domains-manage.ts:47",
         "src/app/onboard-review.ts:28"
       ],
       "note": ""
@@ -28711,7 +28778,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains-manage.ts:98"
+        "src/app/domains-manage.ts:99"
       ],
       "note": ""
     },
@@ -28805,7 +28872,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/onboard-describe.ts:54"
+        "src/app/onboard-describe.ts:56"
       ],
       "note": ""
     },
@@ -28865,7 +28932,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/domains.ts:145"
+        "src/app/domains.ts:150"
       ],
       "note": ""
     },
