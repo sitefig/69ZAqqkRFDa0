@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "c08bbbfe8579ca37a921d6b65045f61f5f2a001c61698dc62de3be4ea57a14e5",
-  "count": 3044,
+  "hash": "8bd0f24b625ab647916bf3f01be8260b6a5c84daed97f4bb80ab278746deab82",
+  "count": 3047,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -2934,17 +2934,6 @@
       ],
       "note": ""
     },
-    "At most {count} exclusions can be saved.": {
-      "bundle": "core",
-      "vars": [
-        "count"
-      ],
-      "plural": false,
-      "where": [
-        "src/app/exclusions.ts:63"
-      ],
-      "note": ""
-    },
     "Audio and video": {
       "bundle": "findings",
       "vars": [],
@@ -4149,6 +4138,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/exclusions.ts:100",
         "src/app/send-to-it.ts:67"
       ],
       "note": ""
@@ -7002,6 +6992,15 @@
       "plural": false,
       "where": [
         "config/app/words.json:99"
+      ],
+      "note": ""
+    },
+    "Each pattern must start with /, have no spaces, be at most 200 characters, and there can be at most 100.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:32"
       ],
       "note": ""
     },
@@ -10776,18 +10775,6 @@
       ],
       "note": ""
     },
-    "Line {line} is not a path. Start it with /, and leave out spaces; it can have at most {max} characters.": {
-      "bundle": "core",
-      "vars": [
-        "line",
-        "max"
-      ],
-      "plural": false,
-      "where": [
-        "src/app/exclusions.ts:62"
-      ],
-      "note": ""
-    },
     "Line {line} is not a web address. Start it with https:// or http://, and leave out spaces and user names.": {
       "bundle": "core",
       "vars": [
@@ -12871,7 +12858,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:28"
+        "src/app/exclusions.ts:49"
       ],
       "note": ""
     },
@@ -14083,12 +14070,12 @@
       ],
       "note": ""
     },
-    "One path per line, starting with /. A path matches every address that starts with it, and * stands for any characters, for example /cart or /search*. Leave it empty to remove all.": {
+    "One path per line, starting with /. A path hides the page itself and every page below it: /blog hides /blog and /blog/a, not /blog-news. * stands for any characters, for example /search*. Capitals count. Leave it empty to remove all.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:44"
+        "src/app/exclusions.ts:64"
       ],
       "note": ""
     },
@@ -14271,7 +14258,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:94"
+        "src/app/exclusions.ts:144"
       ],
       "note": ""
     },
@@ -15908,7 +15895,7 @@
       ],
       "note": ""
     },
-    "Paths that a crawl does not load, such as a cart or the search results. Every address that starts with a path in the list is left out when the crawl builds its list of pages.": {
+    "Paths that a crawl does not load, such as a cart or the search results. Every page whose path starts with a path in the list is left out when the crawl builds its list of pages. The home page is always crawled.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -15923,7 +15910,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-exclusions.json:22",
+        "config/app/pages/settings-exclusions.json:17",
         "_site/app/settings/exclusions/index.html:102"
       ],
       "note": ""
@@ -15933,7 +15920,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:43"
+        "src/app/exclusions.ts:63"
       ],
       "note": ""
     },
@@ -16490,6 +16477,15 @@
       "plural": false,
       "where": [
         "_site/app/onboard/confirm/index.html:57"
+      ],
+      "note": ""
+    },
+    "Preview hidden pages": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:68"
       ],
       "note": ""
     },
@@ -17352,7 +17348,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:29"
+        "src/app/exclusions.ts:50"
       ],
       "note": ""
     },
@@ -18310,7 +18306,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:45"
+        "src/app/exclusions.ts:65"
       ],
       "note": ""
     },
@@ -21994,6 +21990,15 @@
       ],
       "note": ""
     },
+    "The crawl has no page list yet, so the number of hidden pages is not known.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:86"
+      ],
+      "note": ""
+    },
     "The crawl is running.": {
       "bundle": "core",
       "vars": [],
@@ -22108,13 +22113,23 @@
       ],
       "note": ""
     },
-    "The crawler does not read saved exclusions yet. Your list is stored, and every crawl still reads the whole site until the crawler side is switched on.": {
+    "The crawler did not accept a pattern.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-exclusions.json:19",
-        "_site/app/settings/exclusions/index.html:112"
+        "src/app/exclusions.ts:34"
+      ],
+      "note": ""
+    },
+    "The crawler refused the exclusions of {domain}.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:53"
       ],
       "note": ""
     },
@@ -22247,19 +22262,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:35"
-      ],
-      "note": ""
-    },
-    "The exclusions were refused for {domain}: {reason}.": {
-      "bundle": "core",
-      "vars": [
-        "domain",
-        "reason"
-      ],
-      "plural": false,
-      "where": [
-        "src/app/exclusions.ts:33"
+        "src/app/exclusions.ts:55"
       ],
       "note": ""
     },
@@ -22590,15 +22593,6 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:80"
-      ],
-      "note": ""
-    },
-    "The list was refused. Check that each line starts with / and has no spaces.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/exclusions.ts:75"
       ],
       "note": ""
     },
@@ -24097,6 +24091,15 @@
       ],
       "note": ""
     },
+    "This pattern would hide your home page or the start page of the crawl. Use a narrower path.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:31"
+      ],
+      "note": ""
+    },
     "This project already has 5,000 decisions, which is the most it keeps. Nothing was saved.": {
       "bundle": "core",
       "vars": [],
@@ -25408,6 +25411,17 @@
       ],
       "note": ""
     },
+    "Warning: {pattern} hides more than half of the known pages.": {
+      "bundle": "core",
+      "vars": [
+        "pattern"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:93"
+      ],
+      "note": ""
+    },
     "We are reading a lot of new sites right now. Try again in a few minutes.": {
       "bundle": "core",
       "vars": [],
@@ -25669,7 +25683,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:97"
+        "src/app/exclusions.ts:147"
       ],
       "note": ""
     },
@@ -25823,8 +25837,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/exclusions.ts:71",
-        "src/app/exclusions.ts:80"
+        "src/app/exclusions.ts:121",
+        "src/app/exclusions.ts:130"
       ],
       "note": ""
     },
@@ -27898,15 +27912,6 @@
       ],
       "note": ""
     },
-    "the crawler did not accept a pattern": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/exclusions.ts:32"
-      ],
-      "note": ""
-    },
     "the crawler did not accept the value": {
       "bundle": "core",
       "vars": [],
@@ -28239,9 +28244,19 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:34",
-        "src/app/exclusions.ts:32",
         "src/app/model-route.ts:29",
         "src/app/origin.ts:34"
+      ],
+      "note": ""
+    },
+    "{domain} is not known to the crawler.": {
+      "bundle": "core",
+      "vars": [
+        "domain"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:33"
       ],
       "note": ""
     },
@@ -28254,7 +28269,7 @@
       "where": [
         "src/app/audit-switch.ts:57",
         "src/app/competitors.ts:85",
-        "src/app/exclusions.ts:80",
+        "src/app/exclusions.ts:130",
         "src/app/ip-anonymisation.ts:65",
         "src/app/model-route.ts:66"
       ],
@@ -28552,7 +28567,7 @@
         "other": "{n} exclusions are skipped by the crawl of {domain}."
       },
       "where": [
-        "src/app/exclusions.ts:30"
+        "src/app/exclusions.ts:51"
       ],
       "note": ""
     },
@@ -28742,6 +28757,19 @@
       },
       "where": [
         "src/app/term-policy.ts:36"
+      ],
+      "note": ""
+    },
+    "{pattern} hides about {n} of {total} known pages.": {
+      "bundle": "core",
+      "vars": [
+        "n",
+        "pattern",
+        "total"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/exclusions.ts:90"
       ],
       "note": ""
     },
