@@ -1,6 +1,6 @@
 {
   "schema": "i18n-source/1",
-  "hash": "5c4d2128e44cd424d35046c99bd26d856cb71dc461b6be39b9f7ea5e809609db",
+  "hash": "e2edb463f707d59e0e8475c4544f641f90633c4a4ca7a2a38e2862d1616d6fb8",
   "count": 3098,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
@@ -4852,7 +4852,7 @@
         "config/app/pages/settings-connect-claude.json:6",
         "_site/account/settings/index.html:21",
         "_site/app/experience/index.html:21",
-        "_site/app/index.html:21"
+        "_site/app/experience/index.html:86"
       ],
       "note": ""
     },
