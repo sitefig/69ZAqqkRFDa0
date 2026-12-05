@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "e2edb463f707d59e0e8475c4544f641f90633c4a4ca7a2a38e2862d1616d6fb8",
-  "count": 3098,
+  "hash": "ddb9d45da615e2b5c2eee19b41b83e40bd49e70a64fc23452d3158f446a2b475",
+  "count": 3182,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -40,7 +40,7 @@
       "plural": false,
       "where": [
         "src/app/ui.ts:113",
-        "_site/account/settings/index.html:132",
+        "_site/account/settings/index.html:138",
         "_site/reset-password/index.html:40",
         "_site/signup/index.html:53"
       ],
@@ -93,6 +93,24 @@
       "where": [
         "_site/privacy/index.html:106",
         "_site/privacy/index.html:57"
+      ],
+      "note": ""
+    },
+    "30 days": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:18"
+      ],
+      "note": ""
+    },
+    "365 days": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:18"
       ],
       "note": ""
     },
@@ -216,6 +234,15 @@
       ],
       "note": ""
     },
+    "90 days": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:18"
+      ],
+      "note": ""
+    },
     "A CSV export of links to your site, for example the Links export of Search Console, Ahrefs or Semrush.": {
       "bundle": "core",
       "vars": [],
@@ -261,6 +288,42 @@
       ],
       "note": ""
     },
+    "A DNS record that lists the servers allowed to send email for your domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:98"
+      ],
+      "note": ""
+    },
+    "A DNS record that names which certificate authorities may issue certificates for the domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:94"
+      ],
+      "note": ""
+    },
+    "A DNS record that says which servers receive email for a domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:90"
+      ],
+      "note": ""
+    },
+    "A DNS record that tells receivers what to do with email that fails SPF and DKIM, and where to send reports.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:106"
+      ],
+      "note": ""
+    },
     "A JSON Web Token in the browser is unsigned, never expires, lives long, or sits in web storage": {
       "bundle": "findings",
       "vars": [],
@@ -285,6 +348,15 @@
       "plural": false,
       "where": [
         "_site/app/onboard/confirm/index.html:50"
+      ],
+      "note": ""
+    },
+    "A block of structured data in a page that tells search engines what the page is about, such as a product or an organisation.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:46"
       ],
       "note": ""
     },
@@ -443,6 +515,15 @@
       ],
       "note": ""
     },
+    "A document file format that looks the same everywhere. A PDF needs its own accessibility work.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:150"
+      ],
+      "note": ""
+    },
     "A document is orphaned, very large, old or missing its title or language": {
       "bundle": "findings",
       "vars": [],
@@ -458,6 +539,15 @@
       "plural": false,
       "where": [
         "_site/app/experience/index.html:89"
+      ],
+      "note": ""
+    },
+    "A file that lists the pages of a site you want search engines to find.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:26"
       ],
       "note": ""
     },
@@ -512,6 +602,24 @@
       "plural": false,
       "where": [
         "config/app/labels.json:89"
+      ],
+      "note": ""
+    },
+    "A header that lists the sources a page may load scripts and other resources from, which limits the damage of injected code.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:74"
+      ],
+      "note": ""
+    },
+    "A header that tells browsers to use only HTTPS for a site, for a stated time.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:70"
       ],
       "note": ""
     },
@@ -805,6 +913,15 @@
       ],
       "note": ""
     },
+    "A network of servers that keeps copies of your files near visitors, so pages load faster.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:114"
+      ],
+      "note": ""
+    },
     "A new cookie appeared and the policy has not changed since": {
       "bundle": "findings",
       "vars": [],
@@ -1039,6 +1156,15 @@
       ],
       "note": ""
     },
+    "A page or block that lists common questions with their answers.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:158"
+      ],
+      "note": ""
+    },
     "A page shows a server error message or stack trace": {
       "bundle": "findings",
       "vars": [],
@@ -1202,6 +1328,24 @@
       ],
       "note": ""
     },
+    "A plain text format for structured data, used by APIs and page markup.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:50"
+      ],
+      "note": ""
+    },
+    "A policy that requires other mail servers to use encryption when they deliver email to your domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:110"
+      ],
+      "note": ""
+    },
     "A privacy claim on the site is contradicted by what the pages do": {
       "bundle": "findings",
       "vars": [],
@@ -1288,8 +1432,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:65",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:71",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -1308,6 +1452,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:168"
+      ],
+      "note": ""
+    },
+    "A score for how much the page jumps while it loads, which makes people click the wrong thing.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:134"
       ],
       "note": ""
     },
@@ -1419,13 +1572,22 @@
       ],
       "note": ""
     },
+    "A signature added to outgoing email that lets the receiver check the message came from your domain and was not changed.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:102"
+      ],
+      "note": ""
+    },
     "A single crawl": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:68",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:74",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -1465,6 +1627,24 @@
       ],
       "note": ""
     },
+    "A stripped-down page format for mobile that Google once favoured. Most sites no longer need it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:162"
+      ],
+      "note": ""
+    },
+    "A tag that tells search engines which language or region version of a page to show to which visitor.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:14"
+      ],
+      "note": ""
+    },
     "A team member": {
       "bundle": "core",
       "vars": [],
@@ -1480,6 +1660,24 @@
       "plural": false,
       "where": [
         "config/app/labels.json:335"
+      ],
+      "note": ""
+    },
+    "A text file at the root of a site that tells crawlers which paths they may fetch.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:22"
+      ],
+      "note": ""
+    },
+    "A text format with tags, used for sitemaps and feeds.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:30"
       ],
       "note": ""
     },
@@ -1570,6 +1768,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:96"
+      ],
+      "note": ""
+    },
+    "A way for one program to ask another for data or actions, without a person using a page.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:54"
       ],
       "note": ""
     },
@@ -1925,7 +2132,17 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:367"
+        "src/app/app-page.ts:369"
+      ],
+      "note": ""
+    },
+    "Access tokens": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:53",
+        "_site/app/settings/connect-claude/index.html:61"
       ],
       "note": ""
     },
@@ -2023,7 +2240,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:166"
+        "_site/account/settings/index.html:172"
       ],
       "note": ""
     },
@@ -2072,6 +2289,15 @@
       ],
       "note": ""
     },
+    "Action": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:65"
+      ],
+      "note": ""
+    },
     "Actions": {
       "bundle": "core",
       "vars": [],
@@ -2079,6 +2305,15 @@
       "where": [
         "src/app/decisions.ts:364",
         "src/app/table.ts:212"
+      ],
+      "note": ""
+    },
+    "Active": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:74"
       ],
       "note": ""
     },
@@ -2438,8 +2673,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:61",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:67",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -2720,12 +2955,30 @@
       ],
       "note": ""
     },
+    "An attack where a visitor's browser runs a script that an attacker got into your page.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:78"
+      ],
+      "note": ""
+    },
     "An email or phone field in an account form has no autocomplete purpose": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/labels.json:10"
+      ],
+      "note": ""
+    },
+    "An image format made of shapes in code, which stays sharp at any size.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:154"
       ],
       "note": ""
     },
@@ -2754,6 +3007,24 @@
       "where": [
         "config/app/pages/incidents.json:13",
         "_site/app/incidents/index.html:113"
+      ],
+      "note": ""
+    },
+    "An instruction that sends a visitor from one address to another. A permanent redirect also passes the old page's search ranking on.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:174"
+      ],
+      "note": ""
+    },
+    "An instruction that tells search engines to leave a page out of their results.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:18"
       ],
       "note": ""
     },
@@ -2980,8 +3251,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:58",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:64",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -3049,6 +3320,15 @@
       "plural": false,
       "where": [
         "src/app/competitors.ts:66"
+      ],
+      "note": ""
+    },
+    "Attributes that tell screen readers what a custom control is and what state it is in. Native HTML elements need them less.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:122"
       ],
       "note": ""
     },
@@ -3844,7 +4124,7 @@
       "where": [
         "src/app/project-delete.ts:51",
         "src/app/tracker-connect.ts:174",
-        "_site/account/settings/index.html:175",
+        "_site/account/settings/index.html:181",
         "_site/extension/connect/index.html:36"
       ],
       "note": ""
@@ -3998,8 +4278,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:113",
-        "_site/account/settings/index.html:136"
+        "_site/account/settings/index.html:119",
+        "_site/account/settings/index.html:142"
       ],
       "note": ""
     },
@@ -4087,7 +4367,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:102"
+        "_site/account/settings/index.html:108"
       ],
       "note": ""
     },
@@ -4527,8 +4807,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:54",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:60",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -4830,7 +5110,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/account.ts:78"
+        "src/app/account.ts:97"
       ],
       "note": ""
     },
@@ -4839,7 +5119,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:80"
+        "src/app/account.ts:99"
       ],
       "note": ""
     },
@@ -5570,6 +5850,15 @@
       ],
       "note": ""
     },
+    "Copy the token now. It is shown only once. Paste it into the client as a Bearer token.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:125"
+      ],
+      "note": ""
+    },
     "Copy this address. You paste it into Claude in the next section.": {
       "bundle": "core",
       "vars": [],
@@ -5939,6 +6228,15 @@
       ],
       "note": ""
     },
+    "Create access token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:42"
+      ],
+      "note": ""
+    },
     "Create account": {
       "bundle": "core",
       "vars": [],
@@ -5988,6 +6286,15 @@
       ],
       "note": ""
     },
+    "Created": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:65"
+      ],
+      "note": ""
+    },
     "Creating account…": {
       "bundle": "core",
       "vars": [],
@@ -6011,6 +6318,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/access-tokens.ts:105",
         "src/app/upload-token.ts:46"
       ],
       "note": ""
@@ -6056,7 +6364,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:116"
+        "_site/account/settings/index.html:122"
       ],
       "note": ""
     },
@@ -6451,7 +6759,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:149"
+        "_site/account/settings/index.html:155"
       ],
       "note": ""
     },
@@ -6460,7 +6768,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:176"
+        "_site/account/settings/index.html:182"
       ],
       "note": ""
     },
@@ -6469,7 +6777,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:154"
+        "_site/account/settings/index.html:160"
       ],
       "note": ""
     },
@@ -6501,7 +6809,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:163"
+        "_site/account/settings/index.html:169"
       ],
       "note": ""
     },
@@ -6521,7 +6829,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:150"
+        "_site/account/settings/index.html:156"
       ],
       "note": ""
     },
@@ -6548,7 +6856,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:156"
+        "_site/account/settings/index.html:162"
       ],
       "note": ""
     },
@@ -7144,7 +7452,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:106"
+        "_site/account/settings/index.html:112"
       ],
       "note": ""
     },
@@ -7153,8 +7461,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:107",
-        "_site/account/settings/index.html:153"
+        "_site/account/settings/index.html:113",
+        "_site/account/settings/index.html:159"
       ],
       "note": ""
     },
@@ -7218,7 +7526,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:21",
-        "_site/account/settings/index.html:93",
+        "_site/account/settings/index.html:99",
         "_site/app/settings/alerts/index.html:111",
         "_site/forgot-password/index.html:33",
         "_site/login/index.html:37"
@@ -7231,7 +7539,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-team.json:16",
-        "_site/account/settings/index.html:90"
+        "_site/account/settings/index.html:96"
       ],
       "note": ""
     },
@@ -7489,12 +7797,21 @@
       ],
       "note": ""
     },
+    "Enter a name of 1 to 60 characters.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:108"
+      ],
+      "note": ""
+    },
     "Enter a site like example.com.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:49"
+        "src/app/account.ts:68"
       ],
       "note": ""
     },
@@ -7503,7 +7820,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:277"
+        "src/app/app-page.ts:279"
       ],
       "note": ""
     },
@@ -7552,7 +7869,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:91"
+        "src/app/account.ts:110"
       ],
       "note": ""
     },
@@ -7860,6 +8177,15 @@
       ],
       "note": ""
     },
+    "Example": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/account.ts:38"
+      ],
+      "note": ""
+    },
     "Example pages": {
       "bundle": "core",
       "vars": [],
@@ -7918,6 +8244,15 @@
       ],
       "note": ""
     },
+    "Expired": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:74"
+      ],
+      "note": ""
+    },
     "Expired certificates on forgotten servers": {
       "bundle": "findings",
       "vars": [],
@@ -7933,6 +8268,33 @@
       "plural": false,
       "where": [
         "config/app/labels.json:888"
+      ],
+      "note": ""
+    },
+    "Expires": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:65"
+      ],
+      "note": ""
+    },
+    "Explain special words in reports": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/account/settings/index.html:91"
+      ],
+      "note": ""
+    },
+    "Explain terms": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/account/settings/index.html:90"
       ],
       "note": ""
     },
@@ -8584,6 +8946,16 @@
       ],
       "note": ""
     },
+    "For a client that cannot sign in with a browser. A token gives read access to your account until it expires or you revoke it. Treat it like a password.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:54",
+        "_site/app/settings/connect-claude/index.html:62"
+      ],
+      "note": ""
+    },
     "For anything else, write to us at https://sus.bot/contact/ and we answer within 30 days. You may also complain to the Luxembourg supervisory authority, the Commission nationale pour la protection des données (CNPD).": {
       "bundle": "core",
       "vars": [],
@@ -9130,6 +9502,15 @@
       ],
       "note": ""
     },
+    "HTTP carried inside an encrypted TLS connection, so others on the route cannot read or change what is sent.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:62"
+      ],
+      "note": ""
+    },
     "HTTP header, HTML source and rendered page disagree": {
       "bundle": "findings",
       "vars": [],
@@ -9448,13 +9829,31 @@
       ],
       "note": ""
     },
+    "How long the largest visible element, usually an image or a heading, takes to appear. Under 2.5 seconds counts as good.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:130"
+      ],
+      "note": ""
+    },
+    "How long the page takes to respond after a click, tap or key press. Under 200 milliseconds counts as good.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:138"
+      ],
+      "note": ""
+    },
     "How many incidents a site has, by area, severity and status.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:61",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:67",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -9463,8 +9862,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:68",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:74",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -9949,8 +10348,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:62",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:68",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -10242,7 +10641,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:371"
+        "src/app/app-page.ts:373"
       ],
       "note": ""
     },
@@ -10251,7 +10650,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:263"
+        "src/app/app-page.ts:265"
       ],
       "note": ""
     },
@@ -10289,7 +10688,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:264"
+        "src/app/app-page.ts:266"
       ],
       "note": ""
     },
@@ -10455,8 +10854,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:64",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:70",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -10904,6 +11303,24 @@
       ],
       "note": ""
     },
+    "Last used": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:65"
+      ],
+      "note": ""
+    },
+    "Lasts": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:41"
+      ],
+      "note": ""
+    },
     "Latest": {
       "bundle": "core",
       "vars": [],
@@ -11002,6 +11419,15 @@
       "plural": false,
       "where": [
         "src/shared/findings.ts:177"
+      ],
+      "note": ""
+    },
+    "Lexicon": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/term.ts:61"
       ],
       "note": ""
     },
@@ -11682,7 +12108,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:143"
+        "_site/account/settings/index.html:149"
       ],
       "note": ""
     },
@@ -11709,7 +12135,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:167"
+        "src/app/account.ts:186"
       ],
       "note": ""
     },
@@ -12038,6 +12464,15 @@
       "plural": false,
       "where": [
         "_site/app/settings/billing/index.html:57"
+      ],
+      "note": ""
+    },
+    "Managing access tokens needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/connect-claude/index.html:63"
       ],
       "note": ""
     },
@@ -12473,8 +12908,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:60",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:66",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -12574,11 +13009,12 @@
       "note": ""
     },
     "Name": {
-      "bundle": "findings",
+      "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/standards.json:75"
+        "config/app/pages/standards.json:75",
+        "src/app/access-tokens.ts:65"
       ],
       "note": ""
     },
@@ -12670,6 +13106,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:989"
+      ],
+      "note": ""
+    },
+    "Never": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:19"
       ],
       "note": ""
     },
@@ -12802,7 +13247,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:125",
+        "_site/account/settings/index.html:131",
         "_site/reset-password/index.html:33"
       ],
       "note": ""
@@ -12875,8 +13320,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:66",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:72",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -13290,7 +13735,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:142"
+        "_site/account/settings/index.html:148"
       ],
       "note": ""
     },
@@ -14269,8 +14714,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:59",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:65",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -14279,8 +14724,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:64",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:70",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -14337,8 +14782,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:63",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:69",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -14467,7 +14912,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:368"
+        "src/app/app-page.ts:370"
       ],
       "note": ""
     },
@@ -14476,7 +14921,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:265"
+        "src/app/app-page.ts:267"
       ],
       "note": ""
     },
@@ -14514,7 +14959,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:192"
+        "src/app/app-page.ts:194"
       ],
       "note": ""
     },
@@ -14756,7 +15201,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:190"
+        "src/app/app-page.ts:192"
       ],
       "note": ""
     },
@@ -16110,7 +16555,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:114"
+        "src/app/account.ts:133"
       ],
       "note": ""
     },
@@ -16119,7 +16564,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:111"
+        "src/app/account.ts:130"
       ],
       "note": ""
     },
@@ -16137,7 +16582,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:132",
+        "_site/account/settings/index.html:138",
         "_site/reset-password/index.html:40",
         "_site/signup/index.html:53"
       ],
@@ -16795,7 +17240,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:206"
+        "src/app/account.ts:225"
       ],
       "note": ""
     },
@@ -17041,7 +17486,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:55"
+        "src/app/account.ts:74"
       ],
       "note": ""
     },
@@ -17441,8 +17886,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:67",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:73",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -18072,7 +18517,37 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-team.json:64"
+        "config/app/pages/settings-team.json:64",
+        "src/app/access-tokens.ts:77"
+      ],
+      "note": ""
+    },
+    "Revoke {name}": {
+      "bundle": "core",
+      "vars": [
+        "name"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:79"
+      ],
+      "note": ""
+    },
+    "Revoked": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:74"
+      ],
+      "note": ""
+    },
+    "Revoking…": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:80"
       ],
       "note": ""
     },
@@ -19889,7 +20364,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:140"
+        "_site/account/settings/index.html:146"
       ],
       "note": ""
     },
@@ -20328,6 +20803,15 @@
       ],
       "note": ""
     },
+    "Signatures on DNS answers that let resolvers detect forged answers.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:86"
+      ],
+      "note": ""
+    },
     "Signs of selling or sharing data": {
       "bundle": "findings",
       "vars": [],
@@ -20398,8 +20882,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:57",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:63",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -21548,6 +22032,24 @@
       ],
       "note": ""
     },
+    "Terms are explained.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/account.ts:46"
+      ],
+      "note": ""
+    },
+    "Terms are shown as plain text.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/account.ts:46"
+      ],
+      "note": ""
+    },
     "Test and visitor speed results differ": {
       "bundle": "findings",
       "vars": [],
@@ -21778,7 +22280,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:268"
+        "src/app/app-page.ts:270"
       ],
       "note": ""
     },
@@ -21805,7 +22307,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:372"
+        "src/app/app-page.ts:374"
       ],
       "note": ""
     },
@@ -21814,7 +22316,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:70"
+        "src/app/account.ts:89"
       ],
       "note": ""
     },
@@ -21823,7 +22325,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:266"
+        "src/app/app-page.ts:268"
       ],
       "note": ""
     },
@@ -21859,7 +22361,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:100"
+        "src/app/account.ts:119"
       ],
       "note": ""
     },
@@ -21953,6 +22455,15 @@
       ],
       "note": ""
     },
+    "The EU countries plus Iceland, Liechtenstein and Norway. EU data protection law applies in all of them.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:166"
+      ],
+      "note": ""
+    },
     "The Global Privacy Control signal is sent and advertising requests go on as before": {
       "bundle": "findings",
       "vars": [],
@@ -22034,6 +22545,15 @@
       ],
       "note": ""
     },
+    "The access token was created. Copy it now; it is shown only once.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:131"
+      ],
+      "note": ""
+    },
     "The accessibility statement claims more than the site delivers": {
       "bundle": "findings",
       "vars": [],
@@ -22070,6 +22590,15 @@
       ],
       "note": ""
     },
+    "The address you tell search engines to index when several addresses show the same page.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:10"
+      ],
+      "note": ""
+    },
     "The alternative text names something the image does not show": {
       "bundle": "findings",
       "vars": [],
@@ -22102,8 +22631,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:59",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:65",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -22121,8 +22650,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:65",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:71",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -22235,6 +22764,24 @@
       "plural": false,
       "where": [
         "src/app/audit-switch.ts:26"
+      ],
+      "note": ""
+    },
+    "The code a browser reads to build a page: headings, paragraphs, links, images and forms.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:34"
+      ],
+      "note": ""
+    },
+    "The code that sets how a page looks: colours, fonts, spacing and layout.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:38"
       ],
       "note": ""
     },
@@ -22652,6 +23199,15 @@
       ],
       "note": ""
     },
+    "The encryption that protects an HTTPS connection. A server certificate proves which site you reached.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:66"
+      ],
+      "note": ""
+    },
     "The exclusions are saved for {domain}. The crawler gets them within a minute, or after the first crawl of {domain}.": {
       "bundle": "core",
       "vars": [
@@ -22741,8 +23297,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:57",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:63",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -22805,8 +23361,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:62",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:68",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -22829,6 +23385,15 @@
       ],
       "note": ""
     },
+    "The international standard for accessible web content. Laws such as the European Accessibility Act point to it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:126"
+      ],
+      "note": ""
+    },
     "The invitation was refused: {result}.": {
       "bundle": "core",
       "vars": [
@@ -22836,7 +23401,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:296"
+        "src/app/app-page.ts:298"
       ],
       "note": ""
     },
@@ -22920,8 +23485,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:67",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:73",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -23032,6 +23597,24 @@
       ],
       "note": ""
     },
+    "The lookup service that returns who registered a domain and when it expires.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:170"
+      ],
+      "note": ""
+    },
+    "The lookup service that turns a domain name into the address of a server, and holds mail and security records for the domain.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:82"
+      ],
+      "note": ""
+    },
     "The main image is lazy-loaded or not prioritised, or hidden slides load at once": {
       "bundle": "findings",
       "vars": [],
@@ -23131,8 +23714,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:60",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:66",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -23142,6 +23725,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:279"
+      ],
+      "note": ""
+    },
+    "The number that identifies a server or a device on the internet.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:146"
       ],
       "note": ""
     },
@@ -23187,6 +23779,15 @@
       "plural": false,
       "where": [
         "_site/app/experience/index.html:59"
+      ],
+      "note": ""
+    },
+    "The page as the browser holds it in memory after scripts have run, which can differ from the HTML that was sent.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:42"
       ],
       "note": ""
     },
@@ -23649,13 +24250,22 @@
       ],
       "note": ""
     },
+    "The set of rules a browser and a server use to exchange pages. Without encryption, anyone on the route can read it.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:58"
+      ],
+      "note": ""
+    },
     "The seven areas (SEO, content, QA, accessibility, privacy, security, AI) with incident counts.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:58",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:64",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -23846,8 +24456,17 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:56",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:62",
+        "_site/app/settings/connect-claude/index.html:65"
+      ],
+      "note": ""
+    },
+    "The software editors use to write and publish pages, such as WordPress.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:118"
       ],
       "note": ""
     },
@@ -23987,6 +24606,28 @@
       ],
       "note": ""
     },
+    "The token {name} was already revoked or does not exist.": {
+      "bundle": "core",
+      "vars": [
+        "name"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:89"
+      ],
+      "note": ""
+    },
+    "The token {name} was revoked.": {
+      "bundle": "core",
+      "vars": [
+        "name"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:89"
+      ],
+      "note": ""
+    },
     "The tool asking for access:": {
       "bundle": "core",
       "vars": [],
@@ -24086,6 +24727,15 @@
       ],
       "note": ""
     },
+    "The web address of a page, such as https://example.com/pricing.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:6"
+      ],
+      "note": ""
+    },
     "The web framework's stock favicon or 404 page is still in place": {
       "bundle": "findings",
       "vars": [],
@@ -24131,7 +24781,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:122"
+        "src/app/app-page.ts:123"
       ],
       "note": ""
     },
@@ -24140,7 +24790,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:175"
+        "src/app/app-page.ts:177"
       ],
       "note": ""
     },
@@ -24170,7 +24820,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:267"
+        "src/app/app-page.ts:269"
       ],
       "note": ""
     },
@@ -24179,7 +24829,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:369"
+        "src/app/app-page.ts:371"
       ],
       "note": ""
     },
@@ -24188,7 +24838,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:373"
+        "src/app/app-page.ts:375"
       ],
       "note": ""
     },
@@ -24535,7 +25185,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:131"
+        "src/app/app-page.ts:132"
       ],
       "note": ""
     },
@@ -24740,6 +25390,15 @@
       "plural": false,
       "where": [
         "_site/terms/index.html:68"
+      ],
+      "note": ""
+    },
+    "Token name": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:38"
       ],
       "note": ""
     },
@@ -25038,7 +25697,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:164"
+        "_site/account/settings/index.html:170"
       ],
       "note": ""
     },
@@ -25058,7 +25717,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/account.ts:239"
+        "src/app/account.ts:258"
       ],
       "note": ""
     },
@@ -25328,7 +25987,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:121"
+        "src/app/account.ts:140"
       ],
       "note": ""
     },
@@ -25355,7 +26014,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:124"
+        "src/app/account.ts:143"
       ],
       "note": ""
     },
@@ -25409,7 +26068,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:100"
+        "_site/account/settings/index.html:106"
       ],
       "note": ""
     },
@@ -25874,7 +26533,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:151"
+        "_site/account/settings/index.html:157"
       ],
       "note": ""
     },
@@ -25952,8 +26611,8 @@
       "plural": false,
       "where": [
         "src/app/analytics-connection.ts:101",
-        "src/app/app-page.ts:138",
-        "src/app/app-page.ts:343",
+        "src/app/app-page.ts:139",
+        "src/app/app-page.ts:345",
         "src/app/crux-key.ts:72"
       ],
       "note": ""
@@ -25982,7 +26641,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:388"
+        "src/app/app-page.ts:390"
       ],
       "note": ""
     },
@@ -26004,6 +26663,24 @@
       ],
       "note": ""
     },
+    "We couldn't create the access token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:111"
+      ],
+      "note": ""
+    },
+    "We couldn't create the access token. Sign in again and retry.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:115"
+      ],
+      "note": ""
+    },
     "We couldn't create the upload token": {
       "bundle": "core",
       "vars": [],
@@ -26021,7 +26698,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/account.ts:248"
+        "src/app/account.ts:267"
       ],
       "note": ""
     },
@@ -26059,7 +26736,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:178"
+        "src/app/app-page.ts:180"
       ],
       "note": ""
     },
@@ -26077,7 +26754,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:158"
+        "src/app/account.ts:177"
       ],
       "note": ""
     },
@@ -26086,8 +26763,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:192",
-        "src/app/app-page.ts:205"
+        "src/app/app-page.ts:194",
+        "src/app/app-page.ts:207"
       ],
       "note": ""
     },
@@ -26105,7 +26782,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/account.ts:208"
+        "src/app/account.ts:227"
       ],
       "note": ""
     },
@@ -26208,6 +26885,15 @@
       ],
       "note": ""
     },
+    "We couldn't read your access tokens. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:56"
+      ],
+      "note": ""
+    },
     "We couldn't read your tracker connection. Reload to try again.": {
       "bundle": "core",
       "vars": [],
@@ -26234,6 +26920,15 @@
         "src/app/crawl-now.ts:16",
         "src/app/crawl-now.ts:19",
         "src/app/crawl-now.ts:25"
+      ],
+      "note": ""
+    },
+    "We couldn't revoke the token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:84"
       ],
       "note": ""
     },
@@ -26383,7 +27078,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:292"
+        "src/app/app-page.ts:294"
       ],
       "note": ""
     },
@@ -26459,7 +27154,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:269"
+        "src/app/app-page.ts:271"
       ],
       "note": ""
     },
@@ -26599,8 +27294,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:53",
-        "_site/app/settings/connect-claude/index.html:61"
+        "config/app/pages/settings-connect-claude.json:59",
+        "_site/app/settings/connect-claude/index.html:64"
       ],
       "note": ""
     },
@@ -26609,8 +27304,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:66",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:72",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -26648,8 +27343,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:63",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:69",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -26659,6 +27354,15 @@
       "plural": false,
       "where": [
         "src/shared/findings.ts:270"
+      ],
+      "note": ""
+    },
+    "What it is for, for example \"Claude on my laptop\". At most 60 characters.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:38"
       ],
       "note": ""
     },
@@ -27087,6 +27791,15 @@
       ],
       "note": ""
     },
+    "Words such as the one in the example below get a dotted underline. Select one to read a short explanation and a link to the lexicon. Switch this off to see them as plain text.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/account/settings/index.html:92"
+      ],
+      "note": ""
+    },
     "Words your site should not use, or should use instead of others, words of your own that pages should explain, and abbreviations that need no explanation. The check for banned words reports each page that uses a banned word. Your list is saved and sent to the checks when a crawl is published. It applies from the next full crawl after that. Until a list is saved, no page is checked against it.": {
       "bundle": "core",
       "vars": [],
@@ -27094,6 +27807,15 @@
       "where": [
         "config/app/pages/settings-general.json:45",
         "_site/app/settings/general/index.html:125"
+      ],
+      "note": ""
+    },
+    "Work that helps a site appear in search results for the right searches.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/jargon.json:142"
       ],
       "note": ""
     },
@@ -27304,7 +28026,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:370"
+        "src/app/app-page.ts:372"
       ],
       "note": ""
     },
@@ -27323,6 +28045,24 @@
       "plural": false,
       "where": [
         "_site/app/settings/integrations/index.html:61"
+      ],
+      "note": ""
+    },
+    "You have 50 live access tokens. Revoke one before you make another.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:115"
+      ],
+      "note": ""
+    },
+    "You have no access tokens.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:60"
       ],
       "note": ""
     },
@@ -27392,6 +28132,16 @@
       "plural": false,
       "where": [
         "src/app/confirm.ts:81"
+      ],
+      "note": ""
+    },
+    "Your access tokens": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:100",
+        "src/app/access-tokens.ts:63"
       ],
       "note": ""
     },
@@ -27492,7 +28242,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:105"
+        "_site/account/settings/index.html:111"
       ],
       "note": ""
     },
@@ -27503,7 +28253,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/account.ts:200"
+        "src/app/account.ts:219"
       ],
       "note": ""
     },
@@ -27635,6 +28385,15 @@
       ],
       "note": ""
     },
+    "Your new access token": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/access-tokens.ts:123"
+      ],
+      "note": ""
+    },
     "Your page element rule matched": {
       "bundle": "findings",
       "vars": [],
@@ -27737,7 +28496,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:56",
+        "config/app/pages/settings-connect-claude.json:62",
         "src/app/shell.ts:203",
         "_site/404.html:45",
         "_site/app/audits/detail/index.html:37",
@@ -28133,8 +28892,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:119",
-        "_site/account/settings/index.html:128",
+        "_site/account/settings/index.html:125",
+        "_site/account/settings/index.html:134",
         "_site/login/index.html:48",
         "_site/reset-password/index.html:36",
         "_site/reset-password/index.html:48"
@@ -28344,8 +29103,8 @@
       "plural": false,
       "where": [
         "src/app/ui.ts:107",
-        "_site/account/settings/index.html:119",
-        "_site/account/settings/index.html:128",
+        "_site/account/settings/index.html:125",
+        "_site/account/settings/index.html:134",
         "_site/login/index.html:48",
         "_site/reset-password/index.html:36"
       ],
@@ -28588,7 +29347,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/account/settings/index.html:95",
+        "_site/account/settings/index.html:101",
         "_site/forgot-password/index.html:35",
         "_site/login/index.html:39",
         "_site/magic-link/index.html:35",
@@ -28969,6 +29728,21 @@
       ],
       "note": ""
     },
+    "{n} access tokens, newest first.": {
+      "bundle": "core",
+      "vars": [
+        "n"
+      ],
+      "plural": true,
+      "forms": {
+        "one": "1 access token.",
+        "other": "{n} access tokens, newest first."
+      },
+      "where": [
+        "src/app/access-tokens.ts:60"
+      ],
+      "note": ""
+    },
     "{n} audits with findings": {
       "bundle": "core",
       "vars": [
@@ -29299,7 +30073,7 @@
       "plural": false,
       "where": [
         "src/app/alert-channels.ts:54",
-        "src/app/app-page.ts:205",
+        "src/app/app-page.ts:207",
         "src/app/domains-manage.ts:47",
         "src/app/onboard-review.ts:28"
       ],
@@ -29323,7 +30097,9 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:388",
+        "src/app/access-tokens.ts:111",
+        "src/app/access-tokens.ts:84",
+        "src/app/app-page.ts:390",
         "src/app/decisions.ts:353",
         "src/app/upload-token.ts:52"
       ],
@@ -29373,7 +30149,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:292"
+        "src/app/app-page.ts:294"
       ],
       "note": ""
     },
@@ -29395,7 +30171,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:178"
+        "src/app/app-page.ts:180"
       ],
       "note": ""
     },
@@ -29417,7 +30193,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/account.ts:208",
+        "src/app/account.ts:227",
         "src/app/settings-billing.ts:59"
       ],
       "note": ""
@@ -29490,7 +30266,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:175"
+        "src/app/app-page.ts:177"
       ],
       "note": ""
     },
@@ -29501,7 +30277,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:175"
+        "src/app/app-page.ts:177"
       ],
       "note": ""
     },
