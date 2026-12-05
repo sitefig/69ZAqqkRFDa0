@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "ddb9d45da615e2b5c2eee19b41b83e40bd49e70a64fc23452d3158f446a2b475",
-  "count": 3182,
+  "hash": "de53fda40b1f01322abc229d31a2ff4d178cbc408afd9fdb73f43303700eb477",
+  "count": 3225,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -10,7 +10,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-renderers.ts:46"
+        "src/app/app-renderers.ts:48"
       ],
       "note": ""
     },
@@ -2102,7 +2102,17 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/design-blocks.ts:58",
         "src/app/measurements-blocks.ts:77"
+      ],
+      "note": ""
+    },
+    "Accent": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:221"
       ],
       "note": ""
     },
@@ -2123,7 +2133,7 @@
       "where": [
         "config/app/pages/incidents.json:128",
         "config/app/words.json:86",
-        "_site/app/incidents/index.html:133"
+        "_site/app/incidents/index.html:135"
       ],
       "note": ""
     },
@@ -2519,7 +2529,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:70",
-        "_site/app/i/detail/index.html:168"
+        "_site/app/i/detail/index.html:170"
       ],
       "note": ""
     },
@@ -2548,8 +2558,8 @@
       "where": [
         "config/app/pages/settings-alerts.json:6",
         "config/app/pages/settings.json:28",
-        "_site/app/settings/alerts/index.html:101",
-        "_site/app/settings/index.html:110"
+        "_site/app/settings/alerts/index.html:103",
+        "_site/app/settings/index.html:112"
       ],
       "note": ""
     },
@@ -2567,11 +2577,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:207",
+        "config/app/nav.json:215",
         "src/app/monitoring.ts:90",
         "src/app/search.ts:46",
-        "_site/app/settings/alerts/index.html:62",
-        "_site/app/settings/alerts/index.html:70"
+        "_site/app/settings/alerts/index.html:64",
+        "_site/app/settings/alerts/index.html:72"
       ],
       "note": ""
     },
@@ -2581,7 +2591,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:12",
-        "_site/app/settings/alerts/index.html:109"
+        "_site/app/settings/alerts/index.html:111"
       ],
       "note": ""
     },
@@ -2591,7 +2601,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:39",
-        "_site/app/settings/alerts/index.html:112"
+        "_site/app/settings/alerts/index.html:114"
       ],
       "note": ""
     },
@@ -2601,10 +2611,10 @@
       "plural": false,
       "where": [
         "src/app/filters.ts:25",
-        "_site/app/incidents/index.html:118",
-        "_site/app/incidents/index.html:121",
-        "_site/app/incidents/index.html:124",
-        "_site/app/incidents/index.html:127"
+        "_site/app/incidents/index.html:120",
+        "_site/app/incidents/index.html:123",
+        "_site/app/incidents/index.html:126",
+        "_site/app/incidents/index.html:129"
       ],
       "note": ""
     },
@@ -2624,8 +2634,8 @@
       "where": [
         "config/app/pages/incidents.json:6",
         "config/app/pages/overview.json:49",
-        "_site/app/incidents/index.html:101",
-        "_site/app/overview/index.html:123"
+        "_site/app/incidents/index.html:103",
+        "_site/app/overview/index.html:125"
       ],
       "note": ""
     },
@@ -2696,8 +2706,17 @@
         "_site/app/audits/detail/index.html:26",
         "_site/app/changes/detail/index.html:26",
         "_site/app/decisions/index.html:26",
-        "_site/app/i/detail/index.html:26",
-        "_site/app/incidents/index.html:26"
+        "_site/app/design/index.html:26",
+        "_site/app/i/detail/index.html:26"
+      ],
+      "note": ""
+    },
+    "All templates": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:105"
       ],
       "note": ""
     },
@@ -3006,7 +3025,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:13",
-        "_site/app/incidents/index.html:113"
+        "_site/app/incidents/index.html:115"
       ],
       "note": ""
     },
@@ -3130,6 +3149,15 @@
       "plural": false,
       "where": [
         "_site/privacy/index.html:60"
+      ],
+      "note": ""
+    },
+    "Animation durations": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:215"
       ],
       "note": ""
     },
@@ -3281,7 +3309,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:46",
-        "_site/app/settings/alerts/index.html:113"
+        "_site/app/settings/alerts/index.html:115"
       ],
       "note": ""
     },
@@ -3398,11 +3426,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:240",
+        "config/app/nav.json:248",
         "config/app/pages/standards.json:102",
         "src/app/search.ts:31",
-        "_site/app/audits/detail/index.html:103",
-        "_site/app/audits/detail/index.html:92"
+        "_site/app/audits/detail/index.html:105",
+        "_site/app/audits/detail/index.html:94"
       ],
       "note": ""
     },
@@ -3483,7 +3511,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:28",
-        "_site/app/reports/detail/index.html:115"
+        "_site/app/reports/detail/index.html:117"
       ],
       "note": ""
     },
@@ -3556,8 +3584,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:73",
-        "_site/app/i/detail/index.html:73",
+        "_site/app/audits/detail/index.html:75",
+        "_site/app/i/detail/index.html:75",
         "_site/app/m/audits/index.html:26",
         "_site/app/m/detail/index.html:26",
         "_site/app/m/incidents/index.html:26"
@@ -3600,6 +3628,15 @@
       "where": [
         "config/app/pages/settings-integrations.json:33",
         "_site/app/settings/integrations/index.html:57"
+      ],
+      "note": ""
+    },
+    "Background": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:219"
       ],
       "note": ""
     },
@@ -3672,7 +3709,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:91",
-        "_site/app/i/detail/index.html:181"
+        "_site/app/i/detail/index.html:183"
       ],
       "note": ""
     },
@@ -3862,6 +3899,24 @@
       ],
       "note": ""
     },
+    "Border": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:212"
+      ],
+      "note": ""
+    },
+    "Border widths": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:212"
+      ],
+      "note": ""
+    },
     "Bots and people are served different content": {
       "bundle": "findings",
       "vars": [],
@@ -3949,10 +4004,10 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:26",
-        "_site/app/audits/detail/index.html:103",
-        "_site/app/changes/detail/index.html:70",
-        "_site/app/decisions/index.html:70",
-        "_site/app/experience/index.html:26"
+        "_site/app/audits/detail/index.html:105",
+        "_site/app/changes/detail/index.html:72",
+        "_site/app/decisions/index.html:72",
+        "_site/app/design/index.html:72"
       ],
       "note": ""
     },
@@ -3971,6 +4026,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:875"
+      ],
+      "note": ""
+    },
+    "Breakpoints": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:214"
       ],
       "note": ""
     },
@@ -4024,8 +4088,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/i/detail/index.html:138",
-        "_site/app/incidents/index.html:105",
+        "_site/app/i/detail/index.html:140",
+        "_site/app/incidents/index.html:107",
         "_site/app/m/incidents/index.html:91"
       ],
       "note": ""
@@ -4082,7 +4146,7 @@
       "where": [
         "config/app/pages/reports.json:17",
         "config/app/words.json:54",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -4093,7 +4157,7 @@
       "where": [
         "config/app/pages/reports.json:29",
         "config/app/words.json:56",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -4104,7 +4168,7 @@
       "where": [
         "config/app/pages/reports.json:23",
         "config/app/words.json:55",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -4298,7 +4362,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:108",
-        "_site/app/changes/detail/index.html:119"
+        "_site/app/changes/detail/index.html:121"
       ],
       "note": ""
     },
@@ -4307,11 +4371,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:156",
+        "config/app/nav.json:164",
         "config/app/pages/changes-detail.json:6",
         "config/app/pages/runs.json:76",
-        "_site/app/audits/detail/index.html:54",
-        "_site/app/changes/detail/index.html:101"
+        "_site/app/audits/detail/index.html:56",
+        "_site/app/changes/detail/index.html:103"
       ],
       "note": ""
     },
@@ -4725,7 +4789,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:102",
-        "_site/app/overview/index.html:128"
+        "_site/app/overview/index.html:130"
       ],
       "note": ""
     },
@@ -4912,6 +4976,15 @@
       ],
       "note": ""
     },
+    "Colours": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:203"
+      ],
+      "note": ""
+    },
     "Command that uploads a file": {
       "bundle": "core",
       "vars": [],
@@ -5005,8 +5078,8 @@
         "config/app/pages/pages-detail.json:21",
         "config/app/pages/settings-general.json:26",
         "src/app/measurements-blocks.ts:42",
-        "_site/app/pages/detail/index.html:112",
-        "_site/app/settings/general/index.html:115"
+        "_site/app/pages/detail/index.html:114",
+        "_site/app/settings/general/index.html:117"
       ],
       "note": ""
     },
@@ -5016,7 +5089,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:22",
-        "_site/app/pages/detail/index.html:113"
+        "_site/app/pages/detail/index.html:115"
       ],
       "note": ""
     },
@@ -5180,7 +5253,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:108",
-        "_site/app/overview/index.html:128"
+        "_site/app/overview/index.html:130"
       ],
       "note": ""
     },
@@ -5189,7 +5262,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/alerts/index.html:111"
+        "_site/app/settings/alerts/index.html:113"
       ],
       "note": ""
     },
@@ -5561,6 +5634,24 @@
       ],
       "note": ""
     },
+    "Contrast on black": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58"
+      ],
+      "note": ""
+    },
+    "Contrast on white": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58"
+      ],
+      "note": ""
+    },
     "Control reachable on one device only": {
       "bundle": "findings",
       "vars": [],
@@ -5887,6 +5978,15 @@
       ],
       "note": ""
     },
+    "Corner radii": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:210"
+      ],
+      "note": ""
+    },
     "Could not add {domain}: {state}.": {
       "bundle": "core",
       "vars": [
@@ -5943,7 +6043,7 @@
         "config/app/pages/changes-detail.json:20",
         "config/app/pages/modules-detail.json:16",
         "config/app/pages/runs-detail.json:15",
-        "_site/app/changes/detail/index.html:110",
+        "_site/app/changes/detail/index.html:112",
         "_site/app/m/detail/index.html:95"
       ],
       "note": ""
@@ -5963,8 +6063,8 @@
       "plural": false,
       "where": [
         "src/app/crawl-select.ts:42",
-        "_site/app/audits/detail/index.html:105",
-        "_site/app/audits/detail/index.html:106",
+        "_site/app/audits/detail/index.html:107",
+        "_site/app/audits/detail/index.html:108",
         "_site/app/audits/detail/index.html:39",
         "_site/app/audits/detail/index.html:40"
       ],
@@ -5994,7 +6094,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:21",
-        "_site/app/runs/index.html:109"
+        "_site/app/runs/index.html:111"
       ],
       "note": ""
     },
@@ -6007,7 +6107,7 @@
         "config/app/pages/runs.json:13",
         "_site/app/onboard/crawling/index.html:55",
         "_site/app/onboard/crawling/index.html:57",
-        "_site/app/overview/index.html:105"
+        "_site/app/overview/index.html:107"
       ],
       "note": ""
     },
@@ -6026,7 +6126,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings.json:23",
-        "_site/app/settings/index.html:110"
+        "_site/app/settings/index.html:112"
       ],
       "note": ""
     },
@@ -6035,7 +6135,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/runs/index.html:112"
+        "_site/app/runs/index.html:114"
       ],
       "note": ""
     },
@@ -6055,11 +6155,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:149",
+        "config/app/nav.json:157",
         "config/app/pages/runs.json:6",
         "src/app/search.ts:40",
-        "_site/app/audits/detail/index.html:54",
-        "_site/app/changes/detail/index.html:54"
+        "_site/app/audits/detail/index.html:56",
+        "_site/app/changes/detail/index.html:56"
       ],
       "note": ""
     },
@@ -6077,11 +6177,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:124",
-        "_site/app/changes/detail/index.html:91",
-        "_site/app/decisions/index.html:91",
-        "_site/app/i/detail/index.html:124",
-        "_site/app/incidents/index.html:91"
+        "_site/app/audits/detail/index.html:126",
+        "_site/app/changes/detail/index.html:93",
+        "_site/app/decisions/index.html:93",
+        "_site/app/design/index.html:93",
+        "_site/app/i/detail/index.html:126"
       ],
       "note": ""
     },
@@ -6101,7 +6201,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-monitoring.json:8",
-        "_site/app/settings/monitoring/index.html:102"
+        "_site/app/settings/monitoring/index.html:104"
       ],
       "note": ""
     },
@@ -6202,7 +6302,7 @@
       "where": [
         "config/app/pages/reports.json:48",
         "config/app/words.json:69",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -6211,11 +6311,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:151",
-        "_site/app/audits/detail/index.html:54",
-        "_site/app/changes/detail/index.html:54",
-        "_site/app/decisions/index.html:54",
-        "_site/app/i/detail/index.html:54"
+        "config/app/nav.json:159",
+        "_site/app/audits/detail/index.html:56",
+        "_site/app/changes/detail/index.html:56",
+        "_site/app/decisions/index.html:56",
+        "_site/app/design/index.html:56"
       ],
       "note": ""
     },
@@ -6309,7 +6409,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:129"
+        "_site/app/settings/general/index.html:131"
       ],
       "note": ""
     },
@@ -6388,6 +6488,15 @@
       ],
       "note": ""
     },
+    "Custom property": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58"
+      ],
+      "note": ""
+    },
     "Customers and revenue, the size of the problem, and which decision it needs.": {
       "bundle": "findings",
       "vars": [],
@@ -6395,7 +6504,7 @@
       "where": [
         "config/app/pages/reports.json:18",
         "config/app/words.json:64",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -6441,10 +6550,10 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:35",
-        "_site/app/audits/detail/index.html:116",
-        "_site/app/changes/detail/index.html:83",
-        "_site/app/decisions/index.html:83",
-        "_site/app/experience/index.html:35"
+        "_site/app/audits/detail/index.html:118",
+        "_site/app/changes/detail/index.html:85",
+        "_site/app/decisions/index.html:85",
+        "_site/app/design/index.html:85"
       ],
       "note": "Label of the switch for the dark colour theme. On means dark."
     },
@@ -6473,7 +6582,7 @@
       "where": [
         "config/app/pages/reports.json:53",
         "config/app/words.json:60",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -6575,7 +6684,7 @@
       "where": [
         "config/app/pages/incidents.json:134",
         "config/app/pages/modules-incidents.json:81",
-        "_site/app/incidents/index.html:134",
+        "_site/app/incidents/index.html:136",
         "_site/app/m/incidents/index.html:110"
       ],
       "note": ""
@@ -6618,11 +6727,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:179",
+        "config/app/nav.json:187",
         "config/app/pages/decisions.json:6",
         "src/app/search.ts:41",
-        "_site/app/audits/detail/index.html:59",
-        "_site/app/changes/detail/index.html:59"
+        "_site/app/audits/detail/index.html:61",
+        "_site/app/changes/detail/index.html:61"
       ],
       "note": ""
     },
@@ -6632,7 +6741,7 @@
       "plural": false,
       "where": [
         "config/app/pages/decisions.json:13",
-        "_site/app/decisions/index.html:109"
+        "_site/app/decisions/index.html:111"
       ],
       "note": ""
     },
@@ -6642,7 +6751,7 @@
       "plural": false,
       "where": [
         "config/app/pages/decisions.json:18",
-        "_site/app/decisions/index.html:110"
+        "_site/app/decisions/index.html:112"
       ],
       "note": ""
     },
@@ -6789,7 +6898,7 @@
         "config/app/pages/settings-general.json:62",
         "src/app/project-delete.ts:53",
         "src/app/project-settings.ts:99",
-        "_site/app/settings/general/index.html:133"
+        "_site/app/settings/general/index.html:135"
       ],
       "note": ""
     },
@@ -6838,7 +6947,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:135"
+        "_site/app/settings/general/index.html:137"
       ],
       "note": ""
     },
@@ -6959,6 +7068,28 @@
       ],
       "note": ""
     },
+    "Design tokens": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/nav.json:149",
+        "config/app/pages/design.json:6",
+        "_site/app/audits/detail/index.html:55",
+        "_site/app/changes/detail/index.html:55",
+        "_site/app/decisions/index.html:55"
+      ],
+      "note": ""
+    },
+    "Design tokens · sus.bot": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/design/index.html:6"
+      ],
+      "note": ""
+    },
     "Desktop": {
       "bundle": "findings",
       "vars": [],
@@ -7013,7 +7144,7 @@
       "where": [
         "config/app/pages/reports.json:59",
         "config/app/words.json:61",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -7171,7 +7302,7 @@
       "where": [
         "config/app/pages/incidents.json:124",
         "config/app/words.json:85",
-        "_site/app/incidents/index.html:133"
+        "_site/app/incidents/index.html:135"
       ],
       "note": ""
     },
@@ -7437,13 +7568,31 @@
       ],
       "note": ""
     },
+    "Download CSS variables": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:130"
+      ],
+      "note": ""
+    },
     "Download CSV": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:91",
-        "_site/app/reports/detail/index.html:119"
+        "_site/app/reports/detail/index.html:121"
+      ],
+      "note": ""
+    },
+    "Download W3C tokens (JSON)": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:126"
       ],
       "note": ""
     },
@@ -7527,7 +7676,7 @@
       "where": [
         "config/app/pages/settings-alerts.json:21",
         "_site/account/settings/index.html:99",
-        "_site/app/settings/alerts/index.html:111",
+        "_site/app/settings/alerts/index.html:113",
         "_site/forgot-password/index.html:33",
         "_site/login/index.html:37"
       ],
@@ -7752,7 +7901,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:120",
-        "_site/app/incidents/index.html:131"
+        "_site/app/incidents/index.html:133"
       ],
       "note": ""
     },
@@ -7859,8 +8008,8 @@
         "_site/app/audits/detail/index.html:36",
         "_site/app/changes/detail/index.html:36",
         "_site/app/decisions/index.html:36",
-        "_site/app/i/detail/index.html:36",
-        "_site/app/incidents/index.html:36"
+        "_site/app/design/index.html:36",
+        "_site/app/i/detail/index.html:36"
       ],
       "note": ""
     },
@@ -7960,7 +8109,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs-detail.json:44",
-        "_site/app/runs/detail/index.html:115"
+        "_site/app/runs/detail/index.html:117"
       ],
       "note": ""
     },
@@ -7999,7 +8148,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:8",
-        "_site/app/incidents/index.html:102"
+        "_site/app/incidents/index.html:104"
       ],
       "note": ""
     },
@@ -8130,8 +8279,8 @@
       "where": [
         "config/app/pages/incidents-detail.json:22",
         "src/app/findings-blocks.ts:240",
-        "_site/app/i/detail/index.html:148",
-        "_site/app/i/detail/index.html:173"
+        "_site/app/i/detail/index.html:150",
+        "_site/app/i/detail/index.html:175"
       ],
       "note": ""
     },
@@ -8173,7 +8322,7 @@
       "where": [
         "config/app/pages/reports.json:60",
         "config/app/words.json:71",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -8200,11 +8349,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:213",
+        "config/app/nav.json:221",
         "config/app/pages/settings-exclusions.json:6",
         "config/app/pages/settings.json:35",
         "src/app/search.ts:46",
-        "_site/app/settings/alerts/index.html:62"
+        "_site/app/settings/alerts/index.html:64"
       ],
       "note": ""
     },
@@ -8398,7 +8547,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:34",
-        "_site/app/overview/index.html:116"
+        "_site/app/overview/index.html:118"
       ],
       "note": ""
     },
@@ -8510,7 +8659,7 @@
         "config/app/pages/incidents.json:154",
         "config/app/pages/modules-incidents.json:101",
         "config/app/words.json:141",
-        "_site/app/incidents/index.html:136",
+        "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:112"
       ],
       "note": ""
@@ -8539,7 +8688,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs-detail.json:22",
-        "_site/app/runs/detail/index.html:112"
+        "_site/app/runs/detail/index.html:114"
       ],
       "note": ""
     },
@@ -8706,7 +8855,7 @@
         "_site/app/audits/detail/index.html:33",
         "_site/app/changes/detail/index.html:33",
         "_site/app/decisions/index.html:33",
-        "_site/app/i/detail/index.html:33"
+        "_site/app/design/index.html:33"
       ],
       "note": ""
     },
@@ -8716,7 +8865,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:18",
-        "_site/app/incidents/index.html:114"
+        "_site/app/incidents/index.html:116"
       ],
       "note": ""
     },
@@ -8726,7 +8875,7 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:17",
-        "_site/app/standards/index.html:110"
+        "_site/app/standards/index.html:112"
       ],
       "note": ""
     },
@@ -8736,7 +8885,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:13",
-        "_site/app/pages/index.html:109"
+        "_site/app/pages/index.html:111"
       ],
       "note": ""
     },
@@ -8765,7 +8914,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:97",
-        "_site/app/overview/index.html:127"
+        "_site/app/overview/index.html:129"
       ],
       "note": ""
     },
@@ -8775,7 +8924,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:26",
-        "_site/app/runs/index.html:115"
+        "_site/app/runs/index.html:117"
       ],
       "note": ""
     },
@@ -8846,7 +8995,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:47",
-        "_site/app/overview/index.html:121"
+        "_site/app/overview/index.html:123"
       ],
       "note": ""
     },
@@ -8867,7 +9016,7 @@
         "config/app/pages/incidents.json:114",
         "config/app/pages/modules-incidents.json:75",
         "config/app/words.json:20",
-        "_site/app/incidents/index.html:130",
+        "_site/app/incidents/index.html:132",
         "_site/app/m/incidents/index.html:109"
       ],
       "note": ""
@@ -8887,7 +9036,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:68",
-        "_site/app/changes/detail/index.html:116"
+        "_site/app/changes/detail/index.html:118"
       ],
       "note": ""
     },
@@ -8927,6 +9076,33 @@
       ],
       "note": ""
     },
+    "Font families": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:204"
+      ],
+      "note": ""
+    },
+    "Font sizes": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:205"
+      ],
+      "note": ""
+    },
+    "Font weights": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:206"
+      ],
+      "note": ""
+    },
     "Footer or header differs between pages": {
       "bundle": "findings",
       "vars": [],
@@ -8942,7 +9118,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:98",
-        "_site/app/i/detail/index.html:184"
+        "_site/app/i/detail/index.html:186"
       ],
       "note": ""
     },
@@ -9170,7 +9346,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:99",
-        "_site/app/i/detail/index.html:185"
+        "_site/app/i/detail/index.html:187"
       ],
       "note": ""
     },
@@ -9273,11 +9449,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:195",
+        "config/app/nav.json:203",
         "config/app/pages/settings-general.json:6",
         "config/app/pages/settings.json:16",
         "src/app/search.ts:45",
-        "_site/app/settings/alerts/index.html:62"
+        "_site/app/settings/alerts/index.html:64"
       ],
       "note": ""
     },
@@ -9406,7 +9582,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/incidents/index.html:139",
+        "_site/app/incidents/index.html:141",
         "_site/app/m/incidents/index.html:115"
       ],
       "note": ""
@@ -9750,7 +9926,7 @@
         "config/app/pages/incidents.json:84",
         "config/app/pages/modules-incidents.json:45",
         "config/app/words.json:12",
-        "_site/app/incidents/index.html:127",
+        "_site/app/incidents/index.html:129",
         "_site/app/m/incidents/index.html:106"
       ],
       "note": ""
@@ -9779,7 +9955,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:48",
-        "_site/app/i/detail/index.html:157"
+        "_site/app/i/detail/index.html:159"
       ],
       "note": ""
     },
@@ -9893,7 +10069,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:26",
-        "_site/app/i/detail/index.html:148"
+        "_site/app/i/detail/index.html:150"
       ],
       "note": ""
     },
@@ -9967,7 +10143,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:38",
-        "_site/app/settings/general/index.html:121"
+        "_site/app/settings/general/index.html:123"
       ],
       "note": ""
     },
@@ -9985,8 +10161,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/i/detail/index.html:139",
-        "_site/app/incidents/index.html:106",
+        "_site/app/i/detail/index.html:141",
+        "_site/app/incidents/index.html:108",
         "_site/app/m/incidents/index.html:92"
       ],
       "note": ""
@@ -10034,7 +10210,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:21",
-        "_site/app/settings/general/index.html:113"
+        "_site/app/settings/general/index.html:115"
       ],
       "note": ""
     },
@@ -10080,7 +10256,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:39",
-        "_site/app/settings/general/index.html:122"
+        "_site/app/settings/general/index.html:124"
       ],
       "note": ""
     },
@@ -10283,7 +10459,7 @@
         "config/app/pages/incidents.json:142",
         "config/app/pages/modules-incidents.json:89",
         "config/app/words.json:138",
-        "_site/app/incidents/index.html:136",
+        "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:112"
       ],
       "note": ""
@@ -10359,7 +10535,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:168",
-        "_site/app/incidents/index.html:143"
+        "_site/app/incidents/index.html:145"
       ],
       "note": ""
     },
@@ -10369,7 +10545,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:52",
-        "_site/app/audits/detail/index.html:151"
+        "_site/app/audits/detail/index.html:153"
       ],
       "note": ""
     },
@@ -10435,7 +10611,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:28",
-        "_site/app/settings/alerts/index.html:111"
+        "_site/app/settings/alerts/index.html:113"
       ],
       "note": ""
     },
@@ -10474,7 +10650,7 @@
         "config/app/pages/incidents.json:96",
         "config/app/pages/modules-incidents.json:57",
         "config/app/words.json:15",
-        "_site/app/incidents/index.html:127",
+        "_site/app/incidents/index.html:129",
         "_site/app/m/incidents/index.html:106"
       ],
       "note": ""
@@ -10901,7 +11077,7 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:26",
-        "_site/app/standards/index.html:112"
+        "_site/app/standards/index.html:114"
       ],
       "note": ""
     },
@@ -11037,8 +11213,9 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:31",
+        "src/app/design-blocks.ts:81",
         "src/app/measurements-blocks.ts:77",
-        "_site/app/standards/index.html:115"
+        "_site/app/standards/index.html:117"
       ],
       "note": ""
     },
@@ -11096,7 +11273,7 @@
         "_site/404.html:62",
         "_site/account/settings/index.html:31",
         "_site/account/settings/index.html:81",
-        "_site/app/audits/detail/index.html:112"
+        "_site/app/audits/detail/index.html:114"
       ],
       "note": "Read by screen readers before the name of the current language, on the button that opens the language list."
     },
@@ -11160,7 +11337,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:32",
-        "_site/app/settings/general/index.html:118"
+        "_site/app/settings/general/index.html:120"
       ],
       "note": ""
     },
@@ -11354,7 +11531,16 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:69",
-        "_site/app/standards/index.html:122"
+        "_site/app/standards/index.html:124"
+      ],
+      "note": ""
+    },
+    "Layer order (z-index)": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:213"
       ],
       "note": ""
     },
@@ -11391,7 +11577,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:102",
-        "_site/app/audits/detail/index.html:157"
+        "_site/app/audits/detail/index.html:159"
       ],
       "note": ""
     },
@@ -11419,6 +11605,15 @@
       "plural": false,
       "where": [
         "src/shared/findings.ts:177"
+      ],
+      "note": ""
+    },
+    "Letter spacing": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:208"
       ],
       "note": ""
     },
@@ -11466,6 +11661,15 @@
       "plural": false,
       "where": [
         "src/app/measurements-blocks.ts:26"
+      ],
+      "note": ""
+    },
+    "Line heights": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:207"
       ],
       "note": ""
     },
@@ -11945,7 +12149,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/runs/index.html:113"
+        "_site/app/runs/index.html:115"
       ],
       "note": ""
     },
@@ -12096,10 +12300,10 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:39",
-        "_site/app/audits/detail/index.html:120",
-        "_site/app/changes/detail/index.html:87",
-        "_site/app/decisions/index.html:87",
-        "_site/app/experience/index.html:39"
+        "_site/app/audits/detail/index.html:122",
+        "_site/app/changes/detail/index.html:89",
+        "_site/app/decisions/index.html:89",
+        "_site/app/design/index.html:89"
       ],
       "note": ""
     },
@@ -12291,7 +12495,7 @@
         "config/app/pages/incidents.json:92",
         "config/app/pages/modules-incidents.json:53",
         "config/app/words.json:14",
-        "_site/app/incidents/index.html:127",
+        "_site/app/incidents/index.html:129",
         "_site/app/m/incidents/index.html:106"
       ],
       "note": ""
@@ -12501,7 +12705,7 @@
       "where": [
         "config/app/pages/reports.json:35",
         "config/app/words.json:57",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -12641,7 +12845,7 @@
         "config/app/pages/incidents.json:88",
         "config/app/pages/modules-incidents.json:49",
         "config/app/words.json:13",
-        "_site/app/incidents/index.html:127",
+        "_site/app/incidents/index.html:129",
         "_site/app/m/incidents/index.html:106"
       ],
       "note": ""
@@ -12661,10 +12865,10 @@
       "plural": false,
       "where": [
         "_site/app/audits/detail/index.html:22",
-        "_site/app/audits/detail/index.html:69",
+        "_site/app/audits/detail/index.html:71",
         "_site/app/changes/detail/index.html:22",
         "_site/app/decisions/index.html:22",
-        "_site/app/i/detail/index.html:22"
+        "_site/app/design/index.html:22"
       ],
       "note": "Button that opens and closes the sidebar on a narrow screen."
     },
@@ -12830,8 +13034,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:86",
-        "_site/app/i/detail/index.html:86",
+        "_site/app/audits/detail/index.html:88",
+        "_site/app/i/detail/index.html:88",
         "_site/app/m/audits/index.html:39",
         "_site/app/m/detail/index.html:39",
         "_site/app/m/incidents/index.html:39"
@@ -12876,11 +13080,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:201",
+        "config/app/nav.json:209",
         "config/app/pages/settings.json:22",
         "src/app/search.ts:45",
-        "_site/app/settings/alerts/index.html:62",
-        "_site/app/settings/exclusions/index.html:62"
+        "_site/app/settings/alerts/index.html:64",
+        "_site/app/settings/exclusions/index.html:64"
       ],
       "note": ""
     },
@@ -13087,7 +13291,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:44",
-        "_site/app/settings/alerts/index.html:113"
+        "_site/app/settings/alerts/index.html:115"
       ],
       "note": ""
     },
@@ -13126,7 +13330,7 @@
         "config/app/pages/incidents.json:106",
         "config/app/pages/modules-incidents.json:67",
         "config/app/words.json:18",
-        "_site/app/incidents/index.html:130",
+        "_site/app/incidents/index.html:132",
         "_site/app/m/incidents/index.html:109"
       ],
       "note": ""
@@ -13220,7 +13424,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:27",
-        "_site/app/changes/detail/index.html:113"
+        "_site/app/changes/detail/index.html:115"
       ],
       "note": ""
     },
@@ -13418,7 +13622,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:75",
-        "_site/app/reports/detail/index.html:117"
+        "_site/app/reports/detail/index.html:119"
       ],
       "note": ""
     },
@@ -13523,7 +13727,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:87",
-        "_site/app/runs/index.html:117"
+        "_site/app/runs/index.html:119"
       ],
       "note": ""
     },
@@ -13534,7 +13738,7 @@
       "where": [
         "src/shared/findings.ts:185",
         "_site/app/onboard/crawling/index.html:59",
-        "_site/app/runs/index.html:111"
+        "_site/app/runs/index.html:113"
       ],
       "note": ""
     },
@@ -13562,7 +13766,7 @@
       "plural": false,
       "where": [
         "config/app/pages/decisions.json:22",
-        "_site/app/decisions/index.html:112"
+        "_site/app/decisions/index.html:114"
       ],
       "note": ""
     },
@@ -13584,6 +13788,16 @@
       ],
       "note": ""
     },
+    "No design values were measured in the last crawl.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/design.json:17",
+        "_site/app/design/index.html:113"
+      ],
+      "note": ""
+    },
     "No exclusions are saved for {domain}. A crawl reads the whole site.": {
       "bundle": "core",
       "vars": [
@@ -13601,7 +13815,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:84",
-        "_site/app/overview/index.html:123"
+        "_site/app/overview/index.html:125"
       ],
       "note": ""
     },
@@ -13629,7 +13843,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:155",
-        "_site/app/changes/detail/index.html:121"
+        "_site/app/changes/detail/index.html:123"
       ],
       "note": ""
     },
@@ -13649,7 +13863,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:102",
-        "_site/app/changes/detail/index.html:118"
+        "_site/app/changes/detail/index.html:120"
       ],
       "note": ""
     },
@@ -13696,7 +13910,7 @@
       "plural": false,
       "where": [
         "config/app/pages/marketing.json:22",
-        "_site/app/marketing/index.html:112"
+        "_site/app/marketing/index.html:114"
       ],
       "note": ""
     },
@@ -13715,7 +13929,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:62",
-        "_site/app/changes/detail/index.html:115"
+        "_site/app/changes/detail/index.html:117"
       ],
       "note": ""
     },
@@ -13745,7 +13959,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs-detail.json:38",
-        "_site/app/runs/detail/index.html:114"
+        "_site/app/runs/detail/index.html:116"
       ],
       "note": ""
     },
@@ -13755,7 +13969,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:75",
-        "_site/app/pages/index.html:117"
+        "_site/app/pages/index.html:119"
       ],
       "note": ""
     },
@@ -13953,7 +14167,7 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:113",
-        "_site/app/standards/index.html:124"
+        "_site/app/standards/index.html:126"
       ],
       "note": ""
     },
@@ -13963,6 +14177,16 @@
       "plural": false,
       "where": [
         "src/app/billing.ts:56"
+      ],
+      "note": ""
+    },
+    "No template": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:105",
+        "src/app/design-blocks.ts:21"
       ],
       "note": ""
     },
@@ -14033,6 +14257,15 @@
       ],
       "note": ""
     },
+    "No value matches the filters.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:121"
+      ],
+      "note": ""
+    },
     "No way to contact you found": {
       "bundle": "findings",
       "vars": [],
@@ -14094,8 +14327,9 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/design-blocks.ts:65",
         "src/shared/findings.ts:323",
-        "_site/app/incidents/index.html:140",
+        "_site/app/incidents/index.html:142",
         "_site/app/m/incidents/index.html:116"
       ],
       "note": ""
@@ -14192,7 +14426,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-renderers.ts:46"
+        "src/app/app-renderers.ts:48"
       ],
       "note": ""
     },
@@ -14293,7 +14527,7 @@
         "config/app/pages/incidents.json:138",
         "config/app/pages/modules-incidents.json:85",
         "config/app/words.json:137",
-        "_site/app/incidents/index.html:136",
+        "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:112"
       ],
       "note": ""
@@ -14385,6 +14619,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/app/design-blocks.ts:26",
         "src/app/measurements-blocks.ts:31",
         "src/app/measurements-blocks.ts:75"
       ],
@@ -14581,7 +14816,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:57",
-        "_site/app/settings/general/index.html:131"
+        "_site/app/settings/general/index.html:133"
       ],
       "note": ""
     },
@@ -14591,7 +14826,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:33",
-        "_site/app/settings/general/index.html:119"
+        "_site/app/settings/general/index.html:121"
       ],
       "note": ""
     },
@@ -14654,11 +14889,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:125",
-        "_site/app/changes/detail/index.html:92",
-        "_site/app/decisions/index.html:92",
-        "_site/app/i/detail/index.html:125",
-        "_site/app/incidents/index.html:92"
+        "_site/app/audits/detail/index.html:127",
+        "_site/app/changes/detail/index.html:94",
+        "_site/app/decisions/index.html:94",
+        "_site/app/design/index.html:94",
+        "_site/app/i/detail/index.html:127"
       ],
       "note": ""
     },
@@ -14754,8 +14989,8 @@
       "plural": false,
       "where": [
         "config/app/pages/runs-detail.json:6",
-        "_site/app/runs/detail/index.html:101",
-        "_site/app/runs/detail/index.html:70"
+        "_site/app/runs/detail/index.html:103",
+        "_site/app/runs/detail/index.html:72"
       ],
       "note": ""
     },
@@ -14867,7 +15102,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports.json:13",
-        "_site/app/reports/index.html:109"
+        "_site/app/reports/index.html:111"
       ],
       "note": ""
     },
@@ -14931,7 +15166,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:8",
-        "_site/app/pages/index.html:102"
+        "_site/app/pages/index.html:104"
       ],
       "note": ""
     },
@@ -14941,6 +15176,15 @@
       "plural": false,
       "where": [
         "_site/privacy/index.html:72"
+      ],
+      "note": ""
+    },
+    "Only values without a custom property": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:140"
       ],
       "note": ""
     },
@@ -15143,11 +15387,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:127",
-        "_site/app/changes/detail/index.html:94",
-        "_site/app/decisions/index.html:94",
-        "_site/app/i/detail/index.html:127",
-        "_site/app/incidents/index.html:94"
+        "_site/app/audits/detail/index.html:129",
+        "_site/app/changes/detail/index.html:96",
+        "_site/app/decisions/index.html:96",
+        "_site/app/design/index.html:96",
+        "_site/app/i/detail/index.html:129"
       ],
       "note": ""
     },
@@ -15268,7 +15512,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:56",
-        "_site/app/settings/general/index.html:130"
+        "_site/app/settings/general/index.html:132"
       ],
       "note": ""
     },
@@ -15341,7 +15585,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:20",
-        "_site/app/settings/general/index.html:112"
+        "_site/app/settings/general/index.html:114"
       ],
       "note": ""
     },
@@ -15351,6 +15595,15 @@
       "plural": false,
       "where": [
         "src/app/origin.ts:47"
+      ],
+      "note": ""
+    },
+    "Other": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:222"
       ],
       "note": ""
     },
@@ -15683,8 +15936,8 @@
         "config/app/pages/pages-detail.json:2",
         "config/app/pages/pages.json:2",
         "src/app/findings-blocks.ts:80",
-        "_site/app/pages/detail/index.html:101",
-        "_site/app/pages/detail/index.html:115"
+        "_site/app/pages/detail/index.html:103",
+        "_site/app/pages/detail/index.html:117"
       ],
       "note": ""
     },
@@ -16221,11 +16474,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:249",
+        "config/app/nav.json:257",
         "src/app/findings-blocks.ts:249",
         "src/shared/findings.ts:410",
-        "_site/app/audits/detail/index.html:94",
-        "_site/app/i/detail/index.html:94"
+        "_site/app/audits/detail/index.html:96",
+        "_site/app/i/detail/index.html:96"
       ],
       "note": ""
     },
@@ -16359,7 +16612,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:27",
-        "_site/app/settings/general/index.html:116"
+        "_site/app/settings/general/index.html:118"
       ],
       "note": ""
     },
@@ -16416,7 +16669,7 @@
         "config/app/pages/pages.json:39",
         "src/app/findings-blocks.ts:567",
         "_site/app/experience/index.html:86",
-        "_site/app/pages/index.html:115"
+        "_site/app/pages/index.html:117"
       ],
       "note": ""
     },
@@ -16480,7 +16733,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:22",
-        "_site/app/settings/alerts/index.html:111"
+        "_site/app/settings/alerts/index.html:113"
       ],
       "note": ""
     },
@@ -16684,7 +16937,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-exclusions.json:14",
-        "_site/app/settings/exclusions/index.html:110"
+        "_site/app/settings/exclusions/index.html:112"
       ],
       "note": ""
     },
@@ -16694,7 +16947,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-exclusions.json:17",
-        "_site/app/settings/exclusions/index.html:102"
+        "_site/app/settings/exclusions/index.html:104"
       ],
       "note": ""
     },
@@ -17360,7 +17613,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:85",
-        "_site/app/reports/detail/index.html:119"
+        "_site/app/reports/detail/index.html:121"
       ],
       "note": ""
     },
@@ -17508,7 +17761,7 @@
         "_site/app/audits/detail/index.html:27",
         "_site/app/changes/detail/index.html:27",
         "_site/app/decisions/index.html:27",
-        "_site/app/i/detail/index.html:27"
+        "_site/app/design/index.html:27"
       ],
       "note": ""
     },
@@ -17528,7 +17781,7 @@
       "where": [
         "config/app/pages/reports.json:41",
         "config/app/words.json:58",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -17556,7 +17809,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings.json:17",
-        "_site/app/settings/index.html:110"
+        "_site/app/settings/index.html:112"
       ],
       "note": ""
     },
@@ -17568,8 +17821,8 @@
         "_site/app/audits/detail/index.html:45",
         "_site/app/changes/detail/index.html:45",
         "_site/app/decisions/index.html:45",
-        "_site/app/i/detail/index.html:45",
-        "_site/app/incidents/index.html:45"
+        "_site/app/design/index.html:45",
+        "_site/app/i/detail/index.html:45"
       ],
       "note": ""
     },
@@ -18062,7 +18315,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:63",
-        "_site/app/i/detail/index.html:163"
+        "_site/app/i/detail/index.html:165"
       ],
       "note": ""
     },
@@ -18119,7 +18372,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:63",
-        "_site/app/settings/general/index.html:134"
+        "_site/app/settings/general/index.html:136"
       ],
       "note": ""
     },
@@ -18208,8 +18461,8 @@
       "where": [
         "config/app/pages/reports-detail.json:6",
         "src/app/findings-blocks.ts:87",
-        "_site/app/reports/detail/index.html:101",
-        "_site/app/reports/detail/index.html:70"
+        "_site/app/reports/detail/index.html:103",
+        "_site/app/reports/detail/index.html:72"
       ],
       "note": ""
     },
@@ -18258,11 +18511,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:163",
+        "config/app/nav.json:171",
         "config/app/pages/reports.json:6",
         "src/app/search.ts:41",
-        "_site/app/audits/detail/index.html:55",
-        "_site/app/changes/detail/index.html:55"
+        "_site/app/audits/detail/index.html:57",
+        "_site/app/changes/detail/index.html:57"
       ],
       "note": ""
     },
@@ -18413,7 +18666,7 @@
         "config/app/pages/incidents.json:146",
         "config/app/pages/modules-incidents.json:93",
         "config/app/words.json:139",
-        "_site/app/incidents/index.html:136",
+        "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:112"
       ],
       "note": ""
@@ -18568,7 +18821,7 @@
         "config/app/pages/incidents.json:150",
         "config/app/pages/modules-incidents.json:97",
         "config/app/words.json:140",
-        "_site/app/incidents/index.html:136",
+        "_site/app/incidents/index.html:138",
         "_site/app/m/incidents/index.html:112"
       ],
       "note": ""
@@ -18587,7 +18840,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-team.json:20"
+        "config/app/pages/settings-team.json:20",
+        "src/app/design-blocks.ts:58"
       ],
       "note": ""
     },
@@ -18636,7 +18890,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:28",
-        "_site/app/audits/detail/index.html:148"
+        "_site/app/audits/detail/index.html:150"
       ],
       "note": ""
     },
@@ -18655,7 +18909,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:108",
-        "_site/app/audits/detail/index.html:160"
+        "_site/app/audits/detail/index.html:162"
       ],
       "note": ""
     },
@@ -18766,7 +19020,7 @@
       "where": [
         "config/app/pages/reports.json:47",
         "config/app/words.json:59",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -19056,7 +19310,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:97",
-        "_site/app/reports/detail/index.html:119"
+        "_site/app/reports/detail/index.html:121"
       ],
       "note": ""
     },
@@ -19066,7 +19320,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:100",
-        "_site/app/reports/detail/index.html:120"
+        "_site/app/reports/detail/index.html:122"
       ],
       "note": ""
     },
@@ -19206,7 +19460,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/monitoring/index.html:114"
+        "_site/app/settings/monitoring/index.html:116"
       ],
       "note": ""
     },
@@ -19215,7 +19469,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:123"
+        "_site/app/settings/general/index.html:125"
       ],
       "note": ""
     },
@@ -19224,7 +19478,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:132"
+        "_site/app/settings/general/index.html:134"
       ],
       "note": ""
     },
@@ -19233,7 +19487,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:117"
+        "_site/app/settings/general/index.html:119"
       ],
       "note": ""
     },
@@ -19251,7 +19505,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/exclusions/index.html:111"
+        "_site/app/settings/exclusions/index.html:113"
       ],
       "note": ""
     },
@@ -19278,7 +19532,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:120"
+        "_site/app/settings/general/index.html:122"
       ],
       "note": ""
     },
@@ -19287,7 +19541,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:114"
+        "_site/app/settings/general/index.html:116"
       ],
       "note": ""
     },
@@ -19296,7 +19550,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:111"
+        "_site/app/settings/general/index.html:113"
       ],
       "note": ""
     },
@@ -19305,7 +19559,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/general/index.html:126"
+        "_site/app/settings/general/index.html:128"
       ],
       "note": ""
     },
@@ -19337,7 +19591,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-monitoring.json:6",
-        "_site/app/settings/monitoring/index.html:101"
+        "_site/app/settings/monitoring/index.html:103"
       ],
       "note": ""
     },
@@ -19368,7 +19622,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-monitoring.json:13",
-        "_site/app/settings/monitoring/index.html:109"
+        "_site/app/settings/monitoring/index.html:111"
       ],
       "note": ""
     },
@@ -19396,7 +19650,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-monitoring.json:14",
-        "_site/app/settings/monitoring/index.html:112"
+        "_site/app/settings/monitoring/index.html:114"
       ],
       "note": ""
     },
@@ -19416,7 +19670,7 @@
       "where": [
         "config/app/pages/reports.json:42",
         "config/app/words.json:68",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -19516,7 +19770,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:28",
-        "_site/app/pages/detail/index.html:116"
+        "_site/app/pages/detail/index.html:118"
       ],
       "note": ""
     },
@@ -19526,7 +19780,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:28",
-        "_site/app/pages/detail/index.html:119"
+        "_site/app/pages/detail/index.html:121"
       ],
       "note": ""
     },
@@ -19649,9 +19903,9 @@
       "where": [
         "src/app/search.ts:108",
         "_site/account/settings/index.html:29",
-        "_site/app/audits/detail/index.html:110",
-        "_site/app/changes/detail/index.html:77",
-        "_site/app/decisions/index.html:77"
+        "_site/app/audits/detail/index.html:112",
+        "_site/app/changes/detail/index.html:79",
+        "_site/app/decisions/index.html:79"
       ],
       "note": "Button that opens the search dialog."
     },
@@ -19772,7 +20026,7 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:21",
-        "_site/app/standards/index.html:111"
+        "_site/app/standards/index.html:113"
       ],
       "note": ""
     },
@@ -19810,7 +20064,7 @@
       "where": [
         "config/app/pages/incidents.json:22",
         "config/app/pages/modules-incidents.json:22",
-        "_site/app/incidents/index.html:115",
+        "_site/app/incidents/index.html:117",
         "_site/app/m/incidents/index.html:100"
       ],
       "note": ""
@@ -20060,7 +20314,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-monitoring.json:16",
-        "_site/app/settings/monitoring/index.html:113"
+        "_site/app/settings/monitoring/index.html:115"
       ],
       "note": ""
     },
@@ -20079,7 +20333,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:51",
-        "_site/app/settings/general/index.html:128"
+        "_site/app/settings/general/index.html:130"
       ],
       "note": ""
     },
@@ -20402,11 +20656,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:187",
+        "config/app/nav.json:195",
         "config/app/pages/settings.json:6",
         "src/app/search.ts:34",
         "src/app/search.ts:45",
-        "_site/app/audits/detail/index.html:61"
+        "_site/app/audits/detail/index.html:63"
       ],
       "note": ""
     },
@@ -20416,7 +20670,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings.json:12",
-        "_site/app/settings/index.html:109"
+        "_site/app/settings/index.html:111"
       ],
       "note": ""
     },
@@ -20547,7 +20801,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:109",
-        "_site/app/changes/detail/index.html:120"
+        "_site/app/changes/detail/index.html:122"
       ],
       "note": ""
     },
@@ -20557,7 +20811,16 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:26",
-        "_site/app/overview/index.html:112"
+        "_site/app/overview/index.html:114"
+      ],
+      "note": ""
+    },
+    "Shadows": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:211"
       ],
       "note": ""
     },
@@ -21095,7 +21358,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-exclusions.json:13",
-        "_site/app/settings/exclusions/index.html:109"
+        "_site/app/settings/exclusions/index.html:111"
       ],
       "note": ""
     },
@@ -21105,7 +21368,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:27",
-        "_site/app/settings/alerts/index.html:111"
+        "_site/app/settings/alerts/index.html:113"
       ],
       "note": ""
     },
@@ -21335,7 +21598,7 @@
         "config/app/pages/pages-detail.json:35",
         "config/app/pages/settings-integrations.json:68",
         "src/app/findings-blocks.ts:525",
-        "_site/app/pages/detail/index.html:116"
+        "_site/app/pages/detail/index.html:118"
       ],
       "note": ""
     },
@@ -21368,7 +21631,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:35",
-        "_site/app/pages/detail/index.html:124"
+        "_site/app/pages/detail/index.html:126"
       ],
       "note": ""
     },
@@ -21378,6 +21641,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:703"
+      ],
+      "note": ""
+    },
+    "Spacing": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:209"
       ],
       "note": ""
     },
@@ -21485,11 +21757,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:171",
+        "config/app/nav.json:179",
         "config/app/pages/standards.json:6",
         "src/app/search.ts:41",
-        "_site/app/audits/detail/index.html:57",
-        "_site/app/changes/detail/index.html:57"
+        "_site/app/audits/detail/index.html:59",
+        "_site/app/changes/detail/index.html:59"
       ],
       "note": ""
     },
@@ -21508,7 +21780,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:8",
-        "_site/app/runs/index.html:102"
+        "_site/app/runs/index.html:104"
       ],
       "note": ""
     },
@@ -21652,7 +21924,7 @@
         "config/app/pages/incidents.json:110",
         "config/app/pages/modules-incidents.json:71",
         "config/app/words.json:19",
-        "_site/app/incidents/index.html:130",
+        "_site/app/incidents/index.html:132",
         "_site/app/m/incidents/index.html:109"
       ],
       "note": ""
@@ -21819,7 +22091,16 @@
         "config/app/pages/reports-detail.json:21",
         "src/app/findings-blocks.ts:257",
         "src/shared/findings.ts:78",
-        "_site/app/i/detail/index.html:151"
+        "_site/app/i/detail/index.html:153"
+      ],
+      "note": ""
+    },
+    "Swatch": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58"
       ],
       "note": ""
     },
@@ -21828,8 +22109,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:103",
-        "_site/app/i/detail/index.html:103",
+        "_site/app/audits/detail/index.html:105",
+        "_site/app/i/detail/index.html:105",
         "_site/app/m/audits/index.html:56",
         "_site/app/m/detail/index.html:56",
         "_site/app/m/incidents/index.html:56"
@@ -21841,11 +22122,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/audits/detail/index.html:103",
-        "_site/app/changes/detail/index.html:70",
-        "_site/app/decisions/index.html:70",
-        "_site/app/i/detail/index.html:103",
-        "_site/app/incidents/index.html:70"
+        "_site/app/audits/detail/index.html:105",
+        "_site/app/changes/detail/index.html:72",
+        "_site/app/decisions/index.html:72",
+        "_site/app/design/index.html:72",
+        "_site/app/i/detail/index.html:105"
       ],
       "note": ""
     },
@@ -21960,7 +22241,7 @@
       "where": [
         "config/app/pages/reports.json:24",
         "config/app/words.json:65",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -21982,13 +22263,23 @@
       ],
       "note": ""
     },
+    "Template": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:106"
+      ],
+      "note": ""
+    },
     "Templates": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/pages/marketing.json:18",
-        "_site/app/marketing/index.html:110"
+        "src/app/design-blocks.ts:58",
+        "_site/app/marketing/index.html:112"
       ],
       "note": ""
     },
@@ -22100,6 +22391,7 @@
       "vars": [],
       "plural": false,
       "where": [
+        "config/app/words.json:218",
         "src/app/measurements-blocks.ts:77"
       ],
       "note": ""
@@ -22785,6 +23077,25 @@
       ],
       "note": ""
     },
+    "The colours, type sizes, spacing and other design values of the site, with downloads": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/experience/index.html:86"
+      ],
+      "note": ""
+    },
+    "The colours, type sizes, spacing, corner radii and other design values the site uses, counted on one example page for each page template. This is a measurement, not a finding.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/design.json:8",
+        "_site/app/design/index.html:104"
+      ],
+      "note": ""
+    },
     "The competitor pages are saved for {domain}. The crawler gets them within a minute, or after the first crawl of {domain}.": {
       "bundle": "core",
       "vars": [
@@ -23179,6 +23490,15 @@
       ],
       "note": ""
     },
+    "The downloads hold the values of the whole site without the filters, and leave out the values of cookie banners and chat widgets.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:136"
+      ],
+      "note": ""
+    },
     "The elements could not be read.": {
       "bundle": "core",
       "vars": [],
@@ -23244,6 +23564,17 @@
       ],
       "note": ""
     },
+    "The file {name} was downloaded.": {
+      "bundle": "core",
+      "vars": [
+        "name"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:94"
+      ],
+      "note": ""
+    },
     "The first alert handled, or a week with us": {
       "bundle": "core",
       "vars": [],
@@ -23259,7 +23590,7 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:15",
-        "_site/app/changes/detail/index.html:109"
+        "_site/app/changes/detail/index.html:111"
       ],
       "note": ""
     },
@@ -23496,7 +23827,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:27",
-        "_site/app/runs/index.html:116"
+        "_site/app/runs/index.html:118"
       ],
       "note": ""
     },
@@ -23506,7 +23837,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:178",
-        "_site/app/incidents/index.html:145"
+        "_site/app/incidents/index.html:147"
       ],
       "note": ""
     },
@@ -23535,7 +23866,7 @@
       "where": [
         "config/app/pages/reports.json:54",
         "config/app/words.json:70",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -23639,7 +23970,7 @@
       "plural": false,
       "where": [
         "config/app/pages/marketing.json:8",
-        "_site/app/marketing/index.html:102"
+        "_site/app/marketing/index.html:104"
       ],
       "note": ""
     },
@@ -23687,7 +24018,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:15",
-        "_site/app/settings/general/index.html:110"
+        "_site/app/settings/general/index.html:112"
       ],
       "note": ""
     },
@@ -24007,7 +24338,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:9",
-        "_site/app/settings/general/index.html:102"
+        "_site/app/settings/general/index.html:104"
       ],
       "note": ""
     },
@@ -24114,7 +24445,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports.json:8",
-        "_site/app/reports/index.html:102"
+        "_site/app/reports/index.html:104"
       ],
       "note": ""
     },
@@ -24751,7 +25082,7 @@
       "plural": false,
       "where": [
         "config/app/pages/marketing.json:13",
-        "_site/app/marketing/index.html:109"
+        "_site/app/marketing/index.html:111"
       ],
       "note": ""
     },
@@ -24922,7 +25253,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:90",
-        "_site/app/audits/detail/index.html:153"
+        "_site/app/audits/detail/index.html:155"
       ],
       "note": ""
     },
@@ -25024,7 +25355,7 @@
       "plural": false,
       "where": [
         "config/app/pages/standards.json:12",
-        "_site/app/standards/index.html:109"
+        "_site/app/standards/index.html:111"
       ],
       "note": ""
     },
@@ -25069,7 +25400,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/i/detail/index.html:174"
+        "_site/app/i/detail/index.html:176"
       ],
       "note": ""
     },
@@ -25759,7 +26090,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:17",
-        "_site/app/pages/index.html:110"
+        "_site/app/pages/index.html:112"
       ],
       "note": ""
     },
@@ -25844,7 +26175,7 @@
         "config/app/pages/modules-incidents.json:169",
         "config/app/pages/modules-pages.json:33",
         "src/app/findings-blocks.ts:241",
-        "_site/app/incidents/index.html:141"
+        "_site/app/incidents/index.html:143"
       ],
       "note": ""
     },
@@ -25863,7 +26194,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings.json:36",
-        "_site/app/settings/index.html:110"
+        "_site/app/settings/index.html:112"
       ],
       "note": ""
     },
@@ -26105,7 +26436,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:50",
-        "_site/app/settings/general/index.html:127"
+        "_site/app/settings/general/index.html:129"
       ],
       "note": ""
     },
@@ -26201,7 +26532,7 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:81",
-        "_site/app/reports/detail/index.html:118"
+        "_site/app/reports/detail/index.html:120"
       ],
       "note": ""
     },
@@ -26211,6 +26542,16 @@
       "plural": false,
       "where": [
         "src/app/auth.ts:120"
+      ],
+      "note": ""
+    },
+    "Uses": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58",
+        "src/app/design-blocks.ts:81"
       ],
       "note": ""
     },
@@ -26229,6 +26570,44 @@
       "plural": false,
       "where": [
         "_site/auth/confirm/index.html:32"
+      ],
+      "note": ""
+    },
+    "Value": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:58",
+        "src/app/design-blocks.ts:81"
+      ],
+      "note": ""
+    },
+    "Values from a cookie banner or chat widget": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:78"
+      ],
+      "note": ""
+    },
+    "Values in use": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/design.json:13",
+        "_site/app/design/index.html:111"
+      ],
+      "note": ""
+    },
+    "Values used by third-party widgets, not by the site itself": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:79"
       ],
       "note": ""
     },
@@ -26356,8 +26735,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/i/detail/index.html:137",
-        "_site/app/incidents/index.html:104",
+        "_site/app/i/detail/index.html:139",
+        "_site/app/incidents/index.html:106",
         "_site/app/m/incidents/index.html:90"
       ],
       "note": ""
@@ -27383,8 +27762,8 @@
       "where": [
         "config/app/pages/audits-detail.json:96",
         "config/app/pages/incidents-detail.json:41",
-        "_site/app/audits/detail/index.html:154",
-        "_site/app/i/detail/index.html:154"
+        "_site/app/audits/detail/index.html:156",
+        "_site/app/i/detail/index.html:156"
       ],
       "note": ""
     },
@@ -27448,7 +27827,7 @@
       "plural": false,
       "where": [
         "config/app/pages/audits-detail.json:21",
-        "_site/app/audits/detail/index.html:145"
+        "_site/app/audits/detail/index.html:147"
       ],
       "note": ""
     },
@@ -27461,7 +27840,7 @@
         "src/app/findings-blocks.ts:261",
         "src/shared/findings.ts:277",
         "src/shared/findings.ts:77",
-        "_site/app/i/detail/index.html:178"
+        "_site/app/i/detail/index.html:180"
       ],
       "note": ""
     },
@@ -27472,7 +27851,7 @@
       "where": [
         "config/app/pages/reports.json:30",
         "config/app/words.json:66",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -27512,7 +27891,7 @@
         "config/app/pages/modules-detail.json:85",
         "config/app/pages/overview.json:90",
         "_site/app/m/detail/index.html:107",
-        "_site/app/overview/index.html:124"
+        "_site/app/overview/index.html:126"
       ],
       "note": ""
     },
@@ -27552,7 +27931,7 @@
       "plural": false,
       "where": [
         "config/app/pages/decisions.json:8",
-        "_site/app/decisions/index.html:102"
+        "_site/app/decisions/index.html:104"
       ],
       "note": ""
     },
@@ -27580,7 +27959,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-alerts.json:17",
-        "_site/app/settings/alerts/index.html:110"
+        "_site/app/settings/alerts/index.html:112"
       ],
       "note": ""
     },
@@ -27590,7 +27969,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings.json:29",
-        "_site/app/settings/index.html:110"
+        "_site/app/settings/index.html:112"
       ],
       "note": ""
     },
@@ -27611,7 +27990,7 @@
       "where": [
         "config/app/pages/reports.json:36",
         "config/app/words.json:67",
-        "_site/app/reports/index.html:110"
+        "_site/app/reports/index.html:112"
       ],
       "note": ""
     },
@@ -27751,7 +28130,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:44",
-        "_site/app/settings/general/index.html:124"
+        "_site/app/settings/general/index.html:126"
       ],
       "note": ""
     },
@@ -27806,7 +28185,7 @@
       "plural": false,
       "where": [
         "config/app/pages/settings-general.json:45",
-        "_site/app/settings/general/index.html:125"
+        "_site/app/settings/general/index.html:127"
       ],
       "note": ""
     },
@@ -27834,7 +28213,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:22",
-        "_site/app/pages/index.html:111"
+        "_site/app/pages/index.html:113"
       ],
       "note": ""
     },
@@ -28654,14 +29033,27 @@
       ],
       "note": ""
     },
+    "colours, type, spacing": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/nav.json:150",
+        "_site/app/audits/detail/index.html:55",
+        "_site/app/changes/detail/index.html:55",
+        "_site/app/decisions/index.html:55",
+        "_site/app/design/index.html:55"
+      ],
+      "note": ""
+    },
     "counts and what was checked": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:224",
-        "_site/app/audits/detail/index.html:88",
-        "_site/app/i/detail/index.html:88",
+        "config/app/nav.json:232",
+        "_site/app/audits/detail/index.html:90",
+        "_site/app/i/detail/index.html:90",
         "_site/app/m/audits/index.html:41",
         "_site/app/m/detail/index.html:41"
       ],
@@ -28691,7 +29083,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/overview/index.html:128"
+        "_site/app/overview/index.html:130"
       ],
       "note": ""
     },
@@ -28720,7 +29112,7 @@
       "where": [
         "config/app/nav.json:69",
         "_site/app/audits/detail/index.html:49",
-        "_site/app/audits/detail/index.html:90",
+        "_site/app/audits/detail/index.html:92",
         "_site/app/changes/detail/index.html:49",
         "_site/app/decisions/index.html:49"
       ],
@@ -28849,11 +29241,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:164",
-        "_site/app/audits/detail/index.html:55",
-        "_site/app/changes/detail/index.html:55",
-        "_site/app/decisions/index.html:55",
-        "_site/app/i/detail/index.html:55"
+        "config/app/nav.json:172",
+        "_site/app/audits/detail/index.html:57",
+        "_site/app/changes/detail/index.html:57",
+        "_site/app/decisions/index.html:57",
+        "_site/app/design/index.html:57"
       ],
       "note": ""
     },
@@ -28914,11 +29306,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:188",
-        "_site/app/audits/detail/index.html:61",
-        "_site/app/changes/detail/index.html:61",
-        "_site/app/decisions/index.html:61",
-        "_site/app/i/detail/index.html:61"
+        "config/app/nav.json:196",
+        "_site/app/audits/detail/index.html:63",
+        "_site/app/changes/detail/index.html:63",
+        "_site/app/decisions/index.html:63",
+        "_site/app/design/index.html:63"
       ],
       "note": ""
     },
@@ -28931,7 +29323,7 @@
         "_site/app/audits/detail/index.html:51",
         "_site/app/changes/detail/index.html:51",
         "_site/app/decisions/index.html:51",
-        "_site/app/i/detail/index.html:51"
+        "_site/app/design/index.html:51"
       ],
       "note": ""
     },
@@ -29134,10 +29526,10 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:25",
-        "_site/app/audits/detail/index.html:102",
-        "_site/app/changes/detail/index.html:69",
-        "_site/app/decisions/index.html:69",
-        "_site/app/experience/index.html:25"
+        "_site/app/audits/detail/index.html:104",
+        "_site/app/changes/detail/index.html:71",
+        "_site/app/decisions/index.html:71",
+        "_site/app/design/index.html:71"
       ],
       "note": "Name of the logo link in the top bar; it leads to the list of projects."
     },
@@ -29264,7 +29656,7 @@
         "_site/app/audits/detail/index.html:53",
         "_site/app/changes/detail/index.html:53",
         "_site/app/decisions/index.html:53",
-        "_site/app/i/detail/index.html:53"
+        "_site/app/design/index.html:53"
       ],
       "note": ""
     },
@@ -29273,11 +29665,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:172",
-        "_site/app/audits/detail/index.html:57",
-        "_site/app/changes/detail/index.html:57",
-        "_site/app/decisions/index.html:57",
-        "_site/app/i/detail/index.html:57"
+        "config/app/nav.json:180",
+        "_site/app/audits/detail/index.html:59",
+        "_site/app/changes/detail/index.html:59",
+        "_site/app/decisions/index.html:59",
+        "_site/app/design/index.html:59"
       ],
       "note": ""
     },
@@ -29290,7 +29682,7 @@
         "_site/app/audits/detail/index.html:47",
         "_site/app/changes/detail/index.html:47",
         "_site/app/decisions/index.html:47",
-        "_site/app/i/detail/index.html:47"
+        "_site/app/design/index.html:47"
       ],
       "note": ""
     },
@@ -29299,9 +29691,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:241",
-        "_site/app/audits/detail/index.html:92",
-        "_site/app/i/detail/index.html:92",
+        "config/app/nav.json:249",
+        "_site/app/audits/detail/index.html:94",
+        "_site/app/i/detail/index.html:94",
         "_site/app/m/audits/index.html:45",
         "_site/app/m/detail/index.html:45"
       ],
@@ -29312,9 +29704,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:250",
-        "_site/app/audits/detail/index.html:94",
-        "_site/app/i/detail/index.html:94",
+        "config/app/nav.json:258",
+        "_site/app/audits/detail/index.html:96",
+        "_site/app/i/detail/index.html:96",
         "_site/app/m/audits/index.html:47",
         "_site/app/m/detail/index.html:47"
       ],
@@ -29334,11 +29726,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/nav.json:180",
-        "_site/app/audits/detail/index.html:59",
-        "_site/app/changes/detail/index.html:59",
-        "_site/app/decisions/index.html:59",
-        "_site/app/i/detail/index.html:59"
+        "config/app/nav.json:188",
+        "_site/app/audits/detail/index.html:61",
+        "_site/app/changes/detail/index.html:61",
+        "_site/app/decisions/index.html:61",
+        "_site/app/design/index.html:61"
       ],
       "note": ""
     },
@@ -29642,6 +30034,17 @@
       "plural": false,
       "where": [
         "src/app/send-to-it.ts:71"
+      ],
+      "note": ""
+    },
+    "{kind}: values and where they are used": {
+      "bundle": "core",
+      "vars": [
+        "kind"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/design-blocks.ts:55"
       ],
       "note": ""
     },
@@ -30021,6 +30424,21 @@
       },
       "where": [
         "src/app/search.ts:211"
+      ],
+      "note": ""
+    },
+    "{n} values are shown.": {
+      "bundle": "core",
+      "vars": [
+        "n"
+      ],
+      "plural": true,
+      "forms": {
+        "one": "{n} value is shown.",
+        "other": "{n} values are shown."
+      },
+      "where": [
+        "src/app/design-blocks.ts:120"
       ],
       "note": ""
     },
