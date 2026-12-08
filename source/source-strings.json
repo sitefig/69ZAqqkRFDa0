@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "a33ca7acf9f30ac94d0b9ce206e1ae2b4072cf52d59cb5aaa12c0d93d9a5ce29",
-  "count": 3242,
+  "hash": "68f4a61af691dd29dc0a983f4093e303bf69ffe95bb29016a9b9cc8f51fb33d5",
+  "count": 3222,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -11,6 +11,15 @@
       "plural": false,
       "where": [
         "src/app/app-renderers.ts:48"
+      ],
+      "note": ""
+    },
+    "(not in total)": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:195"
       ],
       "note": ""
     },
@@ -503,6 +512,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:173"
+      ],
+      "note": ""
+    },
+    "A decision is saved for your team. The next crawl still reports the incident.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/decisions.ts:271"
       ],
       "note": ""
     },
@@ -1301,12 +1319,21 @@
       ],
       "note": ""
     },
+    "A payment failed. We keep your plan running while Stripe retries; update your card to be safe.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/billing.ts:64"
+      ],
+      "note": ""
+    },
     "A person has to look at these. They are not failures.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:180"
+        "src/app/findings-blocks.ts:170"
       ],
       "note": ""
     },
@@ -2327,7 +2354,7 @@
       "plural": false,
       "where": [
         "src/app/decisions.ts:364",
-        "src/app/table.ts:212"
+        "src/app/table.ts:214"
       ],
       "note": ""
     },
@@ -2668,9 +2695,9 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:6",
-        "config/app/pages/overview.json:49",
+        "config/app/pages/overview.json:41",
         "_site/app/incidents/index.html:103",
-        "_site/app/overview/index.html:125"
+        "_site/app/overview/index.html:122"
       ],
       "note": ""
     },
@@ -3080,7 +3107,7 @@
       ],
       "note": ""
     },
-    "An incident is one rule and check with every page it affects. In the first crawl every incident is open, because there is no earlier crawl to compare with.": {
+    "An incident is one rule and check with every page it affects.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
@@ -3163,7 +3190,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:57",
+        "config/app/pages/settings-integrations.json:24",
         "_site/403/index.html:69",
         "_site/404.html:71",
         "_site/account/settings/index.html:198",
@@ -3451,8 +3478,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:261",
-        "src/shared/findings.ts:287"
+        "src/shared/findings.ts:258",
+        "src/shared/findings.ts:284"
       ],
       "note": ""
     },
@@ -3472,7 +3499,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:77"
+        "src/app/findings-blocks.ts:72"
       ],
       "note": ""
     },
@@ -3513,19 +3540,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:68",
-        "src/app/findings-blocks.ts:559",
+        "config/app/pages/modules-audits.json:66",
+        "src/app/findings-blocks.ts:572",
         "_site/app/m/audits/index.html:98"
-      ],
-      "note": ""
-    },
-    "Audits that have no rule yet have no result and no document, so they are not listed here.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/modules-audits.json:97",
-        "_site/app/m/audits/index.html:101"
       ],
       "note": ""
     },
@@ -3534,7 +3551,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:181"
+        "src/app/findings-blocks.ts:171"
       ],
       "note": ""
     },
@@ -3543,7 +3560,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:411"
+        "src/shared/findings.ts:409"
       ],
       "note": ""
     },
@@ -3552,9 +3569,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:18",
+        "config/app/pages/modules-audits.json:17",
         "config/app/pages/modules-detail.json:29",
-        "src/app/findings-blocks.ts:181",
+        "src/app/findings-blocks.ts:171",
         "_site/app/m/audits/index.html:95",
         "_site/app/m/detail/index.html:101"
       ],
@@ -3676,16 +3693,6 @@
       ],
       "note": ""
     },
-    "Backfill 16 months": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:33",
-        "_site/app/settings/integrations/index.html:57"
-      ],
-      "note": ""
-    },
     "Background": {
       "bundle": "findings",
       "vars": [],
@@ -3775,7 +3782,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:281"
+        "src/shared/findings.ts:278"
       ],
       "note": ""
     },
@@ -4407,7 +4414,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:421"
+        "src/shared/findings.ts:419"
       ],
       "note": ""
     },
@@ -4428,9 +4435,19 @@
       "where": [
         "config/app/nav.json:164",
         "config/app/pages/changes-detail.json:6",
-        "config/app/pages/runs.json:76",
+        "config/app/pages/runs.json:77",
         "_site/app/audits/detail/index.html:56",
         "_site/app/changes/detail/index.html:103"
+      ],
+      "note": ""
+    },
+    "Changes appear from the second crawl on.": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/changes-detail.json:15",
+        "_site/app/changes/detail/index.html:111"
       ],
       "note": ""
     },
@@ -4441,7 +4458,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:106"
+        "src/app/findings-blocks.ts:96"
       ],
       "note": ""
     },
@@ -4450,7 +4467,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:77"
+        "config/app/pages/runs.json:78"
       ],
       "note": ""
     },
@@ -4504,7 +4521,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:236"
+        "src/app/findings-blocks.ts:248"
       ],
       "note": ""
     },
@@ -4608,7 +4625,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:60"
+        "_site/app/settings/integrations/index.html:58"
       ],
       "note": ""
     },
@@ -4828,23 +4845,13 @@
       ],
       "note": ""
     },
-    "Choose the property": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:28",
-        "_site/app/settings/integrations/index.html:57"
-      ],
-      "note": ""
-    },
     "Choose where alerts go": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/overview.json:102",
-        "_site/app/overview/index.html:130"
+        "config/app/pages/overview.json:94",
+        "_site/app/overview/index.html:127"
       ],
       "note": ""
     },
@@ -4862,8 +4869,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:51",
-        "_site/app/settings/integrations/index.html:64"
+        "config/app/pages/settings-integrations.json:18",
+        "_site/app/settings/integrations/index.html:62"
       ],
       "note": ""
     },
@@ -4954,7 +4961,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:69",
+        "config/app/pages/modules-audits.json:67",
         "_site/app/m/audits/index.html:99"
       ],
       "note": ""
@@ -5094,7 +5101,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:70"
+        "src/app/findings-blocks.ts:67"
       ],
       "note": ""
     },
@@ -5189,7 +5196,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:244"
+        "src/app/findings-blocks.ts:256"
       ],
       "note": ""
     },
@@ -5287,8 +5294,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:58",
-        "_site/app/settings/integrations/index.html:68"
+        "config/app/pages/settings-integrations.json:25",
+        "_site/app/settings/integrations/index.html:66"
       ],
       "note": ""
     },
@@ -5298,7 +5305,7 @@
       "plural": false,
       "where": [
         "src/app/search-console-text.ts:10",
-        "_site/app/settings/integrations/index.html:62"
+        "_site/app/settings/integrations/index.html:60"
       ],
       "note": ""
     },
@@ -5316,8 +5323,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/overview.json:108",
-        "_site/app/overview/index.html:130"
+        "config/app/pages/overview.json:100",
+        "_site/app/overview/index.html:127"
       ],
       "note": ""
     },
@@ -5348,13 +5355,13 @@
       ],
       "note": ""
     },
-    "Connect analytics": {
+    "Connect analytics to see search traffic next to your results. Connect a tracker to send incidents to IT as tickets.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:13",
-        "_site/app/settings/integrations/index.html:56"
+        "config/app/pages/settings-integrations.json:8",
+        "_site/app/settings/integrations/index.html:49"
       ],
       "note": ""
     },
@@ -5373,16 +5380,6 @@
       "plural": false,
       "where": [
         "_site/extension/connect/index.html:6"
-      ],
-      "note": ""
-    },
-    "Connect the analytics you already have, and every incident gets a number next to it. Connect your tracker, and anyone in the business can send an incident or an opportunity to IT as a ticket.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:8",
-        "_site/app/settings/integrations/index.html:49"
       ],
       "note": ""
     },
@@ -5409,8 +5406,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:63",
-        "_site/app/settings/integrations/index.html:70"
+        "config/app/pages/settings-integrations.json:30",
+        "_site/app/settings/integrations/index.html:68"
       ],
       "note": ""
     },
@@ -5647,6 +5644,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:1084"
+      ],
+      "note": ""
+    },
+    "Content shows incidents of SEO, QA and AI again, so it is not in the total.": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:204"
       ],
       "note": ""
     },
@@ -5978,7 +5984,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:515"
+        "src/app/findings-blocks.ts:528"
       ],
       "note": ""
     },
@@ -6170,7 +6176,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:569"
+        "src/app/findings-blocks.ts:582"
       ],
       "note": ""
     },
@@ -6276,8 +6282,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:56",
-        "src/shared/findings.ts:388"
+        "config/app/pages/runs.json:57",
+        "src/shared/findings.ts:386"
       ],
       "note": ""
     },
@@ -6291,6 +6297,16 @@
       ],
       "note": ""
     },
+    "Crawl your site when you press \"Crawl now\".": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:65",
+        "_site/index.html:35"
+      ],
+      "note": ""
+    },
     "Crawl {crawl}": {
       "bundle": "findings",
       "vars": [
@@ -6298,9 +6314,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:105",
-        "src/app/findings-blocks.ts:232",
-        "src/app/findings-blocks.ts:65"
+        "src/app/findings-blocks.ts:244",
+        "src/app/findings-blocks.ts:95"
       ],
       "note": ""
     },
@@ -6327,37 +6342,23 @@
       ],
       "note": ""
     },
-    "Crawl {crawl}. Pages crawled: {crawled}. Pages with results: {results}.": {
-      "bundle": "core",
-      "vars": [
-        "crawl",
-        "crawled",
-        "results"
-      ],
-      "plural": false,
-      "where": [
-        "src/shared/findings.ts:239"
-      ],
-      "note": ""
-    },
-    "Crawl {crawl}. Pages with results: {results}.": {
-      "bundle": "core",
-      "vars": [
-        "crawl",
-        "results"
-      ],
-      "plural": false,
-      "where": [
-        "src/shared/findings.ts:238"
-      ],
-      "note": ""
-    },
     "Crawled page with no visits for a year": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/labels.json:856"
+      ],
+      "note": ""
+    },
+    "Crawled {date}.": {
+      "bundle": "core",
+      "vars": [
+        "date"
+      ],
+      "plural": false,
+      "where": [
+        "src/shared/findings.ts:234"
       ],
       "note": ""
     },
@@ -6821,7 +6822,7 @@
       ],
       "note": ""
     },
-    "Decisions are saved for your team here. Sending them to the rule engine is not connected yet, so a decision does not change what the next crawl reports.": {
+    "Decisions are saved for your team. They do not change what the next crawl reports.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
@@ -7223,7 +7224,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:285"
+        "src/shared/findings.ts:282"
       ],
       "note": ""
     },
@@ -7576,7 +7577,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:626"
+        "src/app/findings-blocks.ts:639"
       ],
       "note": ""
     },
@@ -7746,7 +7747,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:523"
+        "src/app/findings-blocks.ts:536"
       ],
       "note": ""
     },
@@ -7994,16 +7995,6 @@
       ],
       "note": ""
     },
-    "Engine decision": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/incidents.json:120",
-        "_site/app/incidents/index.html:133"
-      ],
-      "note": ""
-    },
     "Engine decision: {decision} ({by}).": {
       "bundle": "core",
       "vars": [
@@ -8180,7 +8171,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:392"
+        "src/shared/findings.ts:390"
       ],
       "note": ""
     },
@@ -8217,18 +8208,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:91",
+        "config/app/pages/modules-audits.json:89",
         "_site/app/m/audits/index.html:100"
-      ],
-      "note": ""
-    },
-    "Every audit of this module that has a rule, with its counts. Audits that found nothing are listed apart.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/modules-audits.json:13",
-        "_site/app/m/audits/index.html:88"
       ],
       "note": ""
     },
@@ -8241,7 +8222,7 @@
       ],
       "note": ""
     },
-    "Every incident of the last crawl, across all modules, worst first. Failing and to-review incidents are never added together. Choose a module in the filter, or open a module from the menu.": {
+    "Every incident of the last crawl, worst first.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
@@ -8265,7 +8246,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:602"
+        "src/app/findings-blocks.ts:615"
       ],
       "note": ""
     },
@@ -8274,7 +8255,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:586"
+        "src/app/findings-blocks.ts:599"
       ],
       "note": ""
     },
@@ -8361,23 +8342,13 @@
       ],
       "note": ""
     },
-    "Everything you need to get started.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/app/settings/billing/index.html:65",
-        "_site/index.html:35"
-      ],
-      "note": ""
-    },
     "Evidence": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:22",
-        "src/app/findings-blocks.ts:240",
+        "src/app/findings-blocks.ts:252",
         "_site/app/i/detail/index.html:150",
         "_site/app/i/detail/index.html:175"
       ],
@@ -8401,7 +8372,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:433"
+        "src/app/findings-blocks.ts:446"
       ],
       "note": ""
     },
@@ -8410,7 +8381,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:441"
+        "src/app/findings-blocks.ts:454"
       ],
       "note": ""
     },
@@ -8439,7 +8410,17 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:283"
+        "src/shared/findings.ts:280"
+      ],
+      "note": ""
+    },
+    "Exception": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/incidents.json:120",
+        "_site/app/incidents/index.html:133"
       ],
       "note": ""
     },
@@ -8624,39 +8605,10 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:70",
-        "config/app/pages/modules-incidents.json:13",
+        "config/app/pages/modules-incidents.json:31",
         "config/app/pages/pages.json:26",
         "config/app/words.json:4",
-        "src/app/findings-blocks.ts:179"
-      ],
-      "note": ""
-    },
-    "Failing and review items are counted apart.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/findings-blocks.ts:76"
-      ],
-      "note": ""
-    },
-    "Failing and to-review incidents are counted apart. Content is a view across SEO, QA and AI, so its incidents are also counted in their own module.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/overview.json:34",
-        "_site/app/overview/index.html:118"
-      ],
-      "note": ""
-    },
-    "Failing and to-review incidents are separate, worst first. Group them by URL pattern to see which part of the site a fix clears.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/modules-incidents.json:13",
-        "_site/app/m/incidents/index.html:88"
+        "src/app/findings-blocks.ts:169"
       ],
       "note": ""
     },
@@ -8665,23 +8617,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:35",
-        "config/app/pages/modules-detail.json:46",
+        "config/app/pages/modules-audits.json:33",
+        "config/app/pages/modules-detail.json:45",
         "config/app/pages/modules-pages.json:42",
         "config/app/pages/reports-detail.json:55",
-        "config/app/pages/runs.json:66"
-      ],
-      "note": ""
-    },
-    "Failing incidents: {fail}. Incidents to review: {review}.": {
-      "bundle": "core",
-      "vars": [
-        "fail",
-        "review"
-      ],
-      "plural": false,
-      "where": [
-        "src/shared/findings.ts:240"
+        "config/app/pages/runs.json:67"
       ],
       "note": ""
     },
@@ -8690,9 +8630,18 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:45",
-        "config/app/pages/modules-detail.json:56",
+        "config/app/pages/modules-audits.json:43",
+        "config/app/pages/modules-detail.json:55",
         "config/app/pages/pages.json:59"
+      ],
+      "note": ""
+    },
+    "Failing, high": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:200"
       ],
       "note": ""
     },
@@ -8701,7 +8650,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:399"
+        "src/shared/findings.ts:397"
       ],
       "note": ""
     },
@@ -8710,7 +8659,17 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:401"
+        "src/app/findings-blocks.ts:200",
+        "src/shared/findings.ts:399"
+      ],
+      "note": ""
+    },
+    "Failing, medium": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:200"
       ],
       "note": ""
     },
@@ -8719,7 +8678,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:400"
+        "src/shared/findings.ts:398"
       ],
       "note": ""
     },
@@ -8841,8 +8800,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:52",
-        "_site/app/settings/integrations/index.html:65"
+        "config/app/pages/settings-integrations.json:19",
+        "_site/app/settings/integrations/index.html:63"
       ],
       "note": ""
     },
@@ -9012,8 +8971,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/overview.json:97",
-        "_site/app/overview/index.html:129"
+        "config/app/pages/overview.json:89",
+        "_site/app/overview/index.html:126"
       ],
       "note": ""
     },
@@ -9053,9 +9012,9 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:97",
-        "src/app/findings-blocks.ts:239",
-        "src/app/findings-blocks.ts:248",
-        "src/shared/findings.ts:266"
+        "src/app/findings-blocks.ts:251",
+        "src/app/findings-blocks.ts:260",
+        "src/shared/findings.ts:263"
       ],
       "note": ""
     },
@@ -9093,8 +9052,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/overview.json:47",
-        "_site/app/overview/index.html:123"
+        "config/app/pages/overview.json:39",
+        "_site/app/overview/index.html:120"
       ],
       "note": ""
     },
@@ -9125,7 +9084,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:419"
+        "src/shared/findings.ts:417"
       ],
       "note": ""
     },
@@ -9144,7 +9103,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:412"
+        "src/shared/findings.ts:410"
       ],
       "note": ""
     },
@@ -9153,7 +9112,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:420"
+        "src/shared/findings.ts:418"
       ],
       "note": ""
     },
@@ -9721,6 +9680,16 @@
       ],
       "note": ""
     },
+    "Group by URL pattern to see which part of the site a fix clears.": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/modules-incidents.json:13",
+        "_site/app/m/incidents/index.html:88"
+      ],
+      "note": ""
+    },
     "Group the list": {
       "bundle": "findings",
       "vars": [],
@@ -9736,7 +9705,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:220"
+        "src/app/table.ts:222"
       ],
       "note": ""
     },
@@ -9754,7 +9723,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:242"
+        "src/app/findings-blocks.ts:254"
       ],
       "note": ""
     },
@@ -10070,7 +10039,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:409"
+        "src/shared/findings.ts:407"
       ],
       "note": ""
     },
@@ -10193,7 +10162,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:280"
+        "src/shared/findings.ts:277"
       ],
       "note": ""
     },
@@ -10221,7 +10190,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:288",
+        "src/app/findings-blocks.ts:301",
         "src/shared/findings.ts:81"
       ],
       "note": ""
@@ -10298,16 +10267,6 @@
         "_site/app/i/detail/index.html:141",
         "_site/app/incidents/index.html:108",
         "_site/app/m/incidents/index.html:92"
-      ],
-      "note": ""
-    },
-    "IT gets a ticket": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:107",
-        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -10637,8 +10596,19 @@
         "config/app/nav.json:68",
         "config/app/pages/audits-detail.json:44",
         "config/app/pages/pages.json:69",
-        "src/app/findings-blocks.ts:179",
-        "src/app/findings-blocks.ts:180"
+        "src/app/findings-blocks.ts:169",
+        "src/app/findings-blocks.ts:170"
+      ],
+      "note": ""
+    },
+    "Incidents by module and severity": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/overview.json:26",
+        "src/app/findings-blocks.ts:199",
+        "_site/app/overview/index.html:114"
       ],
       "note": ""
     },
@@ -10658,7 +10628,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:76"
+        "src/app/findings-blocks.ts:74"
       ],
       "note": ""
     },
@@ -10726,7 +10696,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:408"
+        "src/shared/findings.ts:406"
       ],
       "note": ""
     },
@@ -11074,26 +11044,6 @@
       ],
       "note": ""
     },
-    "It carries what was found, how many pages it affects and the exact fix, with your urgency and note.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:108",
-        "_site/app/settings/integrations/index.html:74"
-      ],
-      "note": ""
-    },
-    "It says in plain words what is wrong, or what is worth doing, and what it costs.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:98",
-        "_site/app/settings/integrations/index.html:74"
-      ],
-      "note": ""
-    },
     "It uses your account to check robots.txt files and to show your plan. It never sees your password. It stays connected while you are logged in here, and you can disconnect it with Log out in the extension.": {
       "bundle": "core",
       "vars": [],
@@ -11117,9 +11067,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:179",
-        "src/app/findings-blocks.ts:180",
-        "src/shared/findings.ts:267"
+        "src/app/findings-blocks.ts:169",
+        "src/app/findings-blocks.ts:170",
+        "src/shared/findings.ts:264"
       ],
       "note": ""
     },
@@ -11128,7 +11078,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:134"
+        "config/app/pages/changes-detail.json:133"
       ],
       "note": ""
     },
@@ -11137,7 +11087,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:139"
+        "config/app/pages/changes-detail.json:138"
       ],
       "note": ""
     },
@@ -11156,15 +11106,6 @@
       "plural": false,
       "where": [
         "src/app/project-delete.ts:35"
-      ],
-      "note": ""
-    },
-    "Its incidents are counted again in their own modules, so do not add this card to the others.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/findings-blocks.ts:192"
       ],
       "note": ""
     },
@@ -11367,7 +11308,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:41"
+        "config/app/pages/runs.json:42"
       ],
       "note": ""
     },
@@ -11619,7 +11560,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:80"
+        "config/app/pages/settings-integrations.json:47"
       ],
       "note": ""
     },
@@ -11729,7 +11670,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:484"
+        "src/app/findings-blocks.ts:497"
       ],
       "note": ""
     },
@@ -12328,7 +12269,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:76"
+        "_site/app/settings/integrations/index.html:72"
       ],
       "note": ""
     },
@@ -12365,11 +12306,11 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:23",
         "_site/403/index.html:21",
         "_site/404.html:21",
-        "_site/app/settings/integrations/index.html:57",
-        "_site/auth/confirm/index.html:21"
+        "_site/auth/confirm/index.html:21",
+        "_site/extension/connect/index.html:21",
+        "_site/forgot-password/index.html:21"
       ],
       "note": ""
     },
@@ -13167,7 +13108,7 @@
         "config/app/pages/changes-detail.json:41",
         "config/app/pages/incidents.json:27",
         "config/app/pages/modules-detail.json:7",
-        "config/app/pages/overview.json:33",
+        "config/app/pages/overview.json:55",
         "config/app/pages/reports-detail.json:45"
       ],
       "note": ""
@@ -13201,7 +13142,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:175"
+        "src/app/findings-blocks.ts:165"
       ],
       "note": ""
     },
@@ -13211,10 +13152,10 @@
       "plural": false,
       "where": [
         "config/app/nav.json:79",
-        "config/app/pages/overview.json:33",
         "src/app/search.ts:29",
         "src/app/shell.ts:227",
-        "src/app/shell.ts:245"
+        "src/app/shell.ts:245",
+        "_site/app/audits/detail/index.html:50"
       ],
       "note": ""
     },
@@ -13528,7 +13469,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:417"
+        "src/shared/findings.ts:415"
       ],
       "note": ""
     },
@@ -13631,7 +13572,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:412"
+        "src/shared/findings.ts:410"
       ],
       "note": ""
     },
@@ -13649,7 +13590,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:418"
+        "src/shared/findings.ts:416"
       ],
       "note": ""
     },
@@ -13716,7 +13657,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:257"
+        "src/app/table.ts:259"
       ],
       "note": ""
     },
@@ -13774,8 +13715,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:61",
-        "config/app/pages/modules-detail.json:72",
+        "config/app/pages/modules-audits.json:59",
+        "config/app/pages/modules-detail.json:71",
         "_site/app/m/audits/index.html:97",
         "_site/app/m/detail/index.html:103"
       ],
@@ -13869,7 +13810,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:87",
+        "config/app/pages/runs.json:88",
         "_site/app/runs/index.html:119"
       ],
       "note": ""
@@ -13957,8 +13898,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/overview.json:84",
-        "_site/app/overview/index.html:125"
+        "config/app/pages/overview.json:76",
+        "_site/app/overview/index.html:122"
       ],
       "note": ""
     },
@@ -13976,7 +13917,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:298"
+        "src/app/findings-blocks.ts:311"
       ],
       "note": ""
     },
@@ -13985,7 +13926,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:155",
+        "config/app/pages/changes-detail.json:154",
         "_site/app/changes/detail/index.html:123"
       ],
       "note": ""
@@ -14034,7 +13975,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:485"
+        "src/app/findings-blocks.ts:498"
       ],
       "note": ""
     },
@@ -14314,7 +14255,7 @@
       ],
       "note": ""
     },
-    "No subscription. You are on the Free plan.": {
+    "No subscription.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -14339,16 +14280,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:610"
-      ],
-      "note": ""
-    },
-    "No tracker account needed. You say how much it matters; IT gets the technical detail.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:93",
-        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -14471,7 +14402,7 @@
       "plural": false,
       "where": [
         "src/app/design-blocks.ts:65",
-        "src/shared/findings.ts:323",
+        "src/shared/findings.ts:321",
         "_site/app/incidents/index.html:142",
         "_site/app/m/incidents/index.html:116"
       ],
@@ -14502,7 +14433,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:566"
+        "src/app/findings-blocks.ts:579"
       ],
       "note": ""
     },
@@ -14560,7 +14491,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:229"
+        "src/app/findings-blocks.ts:241"
       ],
       "note": ""
     },
@@ -14570,15 +14501,6 @@
       "plural": false,
       "where": [
         "src/app/app-renderers.ts:48"
-      ],
-      "note": ""
-    },
-    "Not connected yet: sending decisions to the rule engine. A decision is saved for your team here and does not change what the next crawl reports.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/decisions.ts:271"
       ],
       "note": ""
     },
@@ -14606,7 +14528,7 @@
       "plural": false,
       "where": [
         "config/app/words.json:8",
-        "src/app/findings-blocks.ts:624"
+        "src/app/findings-blocks.ts:637"
       ],
       "note": ""
     },
@@ -14630,7 +14552,7 @@
       ],
       "note": ""
     },
-    "Not enough data: {noData}. Not implemented: {notImplemented}. Open the audit for the reason.": {
+    "Not enough data: {noData}. Not implemented: {notImplemented}.": {
       "bundle": "findings",
       "vars": [
         "noData",
@@ -14638,7 +14560,16 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:594"
+        "src/app/findings-blocks.ts:607"
+      ],
+      "note": ""
+    },
+    "Not fixed": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/words.json:19"
       ],
       "note": ""
     },
@@ -14681,7 +14612,7 @@
       "plural": false,
       "where": [
         "config/app/words.json:9",
-        "src/app/findings-blocks.ts:625"
+        "src/app/findings-blocks.ts:638"
       ],
       "note": ""
     },
@@ -14721,7 +14652,7 @@
       ],
       "note": ""
     },
-    "Not implemented: this version of the rule engine does not know this check.": {
+    "Not implemented: this check is not available yet.": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
@@ -14735,7 +14666,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:520"
+        "src/app/findings-blocks.ts:533"
       ],
       "note": ""
     },
@@ -14801,9 +14732,9 @@
       "vars": [],
       "plural": false,
       "where": [
+        "src/shared/findings.ts:268",
         "src/shared/findings.ts:271",
-        "src/shared/findings.ts:274",
-        "src/shared/findings.ts:278"
+        "src/shared/findings.ts:275"
       ],
       "note": ""
     },
@@ -14857,8 +14788,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:85",
-        "_site/app/settings/integrations/index.html:72"
+        "config/app/pages/settings-integrations.json:52",
+        "_site/app/settings/integrations/index.html:70"
       ],
       "note": ""
     },
@@ -14898,7 +14829,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:227"
+        "src/app/table.ts:229"
       ],
       "note": ""
     },
@@ -14916,7 +14847,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:192"
+        "src/app/table.ts:194"
       ],
       "note": ""
     },
@@ -15129,16 +15060,6 @@
       ],
       "note": ""
     },
-    "One button. Say how urgent it is for the business and why, in a line.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:103",
-        "_site/app/settings/integrations/index.html:74"
-      ],
-      "note": ""
-    },
     "One crawl": {
       "bundle": "findings",
       "vars": [],
@@ -15202,15 +15123,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:148"
-      ],
-      "note": ""
-    },
-    "One link, one click, valid for a single use.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/magic-link/index.html:28"
       ],
       "note": ""
     },
@@ -15489,13 +15401,12 @@
       ],
       "note": ""
     },
-    "Open an incident or an opportunity": {
-      "bundle": "core",
+    "Open an audit to see why.": {
+      "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:97",
-        "_site/app/settings/integrations/index.html:74"
+        "src/app/findings-blocks.ts:611"
       ],
       "note": ""
     },
@@ -15504,7 +15415,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:416"
+        "src/app/findings-blocks.ts:429"
       ],
       "note": ""
     },
@@ -15515,7 +15426,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:417"
+        "src/app/findings-blocks.ts:430"
       ],
       "note": ""
     },
@@ -15565,7 +15476,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:83"
+        "src/app/findings-blocks.ts:78"
       ],
       "note": ""
     },
@@ -15842,7 +15753,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:85"
+        "config/app/pages/modules-audits.json:83"
       ],
       "note": ""
     },
@@ -16091,9 +16002,9 @@
       "where": [
         "config/app/pages/pages-detail.json:2",
         "config/app/pages/pages.json:2",
-        "src/app/findings-blocks.ts:80",
         "_site/app/pages/detail/index.html:103",
-        "_site/app/pages/detail/index.html:117"
+        "_site/app/pages/detail/index.html:117",
+        "_site/app/pages/detail/index.html:72"
       ],
       "note": ""
     },
@@ -16543,7 +16454,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:445"
+        "src/app/findings-blocks.ts:458"
       ],
       "note": ""
     },
@@ -16599,7 +16510,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:84"
+        "src/app/findings-blocks.ts:76"
       ],
       "note": ""
     },
@@ -16631,8 +16542,8 @@
       "plural": false,
       "where": [
         "config/app/nav.json:257",
-        "src/app/findings-blocks.ts:249",
-        "src/shared/findings.ts:410",
+        "src/app/findings-blocks.ts:261",
+        "src/shared/findings.ts:408",
         "_site/app/audits/detail/index.html:96",
         "_site/app/i/detail/index.html:96"
       ],
@@ -16664,7 +16575,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:76"
+        "src/app/findings-blocks.ts:74"
       ],
       "note": ""
     },
@@ -16673,7 +16584,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:144"
+        "config/app/pages/changes-detail.json:143"
       ],
       "note": ""
     },
@@ -16691,8 +16602,19 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:61",
-        "src/app/findings-blocks.ts:568"
+        "config/app/pages/runs.json:62",
+        "src/app/findings-blocks.ts:581"
+      ],
+      "note": ""
+    },
+    "Pages crawled: {crawled}.": {
+      "bundle": "core",
+      "vars": [
+        "crawled"
+      ],
+      "plural": false,
+      "where": [
+        "src/shared/findings.ts:235"
       ],
       "note": ""
     },
@@ -16710,7 +16632,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:390"
+        "src/shared/findings.ts:388"
       ],
       "note": ""
     },
@@ -16758,7 +16680,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:149"
+        "config/app/pages/changes-detail.json:148"
       ],
       "note": ""
     },
@@ -16804,7 +16726,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:181"
+        "src/app/findings-blocks.ts:171"
       ],
       "note": ""
     },
@@ -16823,9 +16745,20 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:39",
-        "src/app/findings-blocks.ts:567",
+        "src/app/findings-blocks.ts:580",
         "_site/app/experience/index.html:86",
         "_site/app/pages/index.html:117"
+      ],
+      "note": ""
+    },
+    "Pages with results: {results}.": {
+      "bundle": "core",
+      "vars": [
+        "results"
+      ],
+      "plural": false,
+      "where": [
+        "src/shared/findings.ts:236"
       ],
       "note": ""
     },
@@ -17134,6 +17067,15 @@
       ],
       "note": ""
     },
+    "Paused.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/billing.ts:68"
+      ],
+      "note": ""
+    },
     "Paused. {domain} is no longer crawled on a timer. Your settings are kept.": {
       "bundle": "core",
       "vars": [
@@ -17215,7 +17157,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:434"
+        "src/shared/findings.ts:433"
       ],
       "note": ""
     },
@@ -17252,16 +17194,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:433"
-      ],
-      "note": ""
-    },
-    "Pick a source": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:18",
-        "_site/app/settings/integrations/index.html:57"
       ],
       "note": ""
     },
@@ -17653,16 +17585,6 @@
       ],
       "note": ""
     },
-    "Press Send to IT": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:102",
-        "_site/app/settings/integrations/index.html:74"
-      ],
-      "note": ""
-    },
     "Press the button and we show the record to add. DNS can take a while to answer, so you can press it again later.": {
       "bundle": "core",
       "vars": [],
@@ -17686,7 +17608,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:566"
+        "src/app/findings-blocks.ts:579"
       ],
       "note": ""
     },
@@ -17847,8 +17769,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:258",
-        "src/shared/findings.ts:275",
+        "src/app/findings-blocks.ts:271",
+        "src/shared/findings.ts:272",
         "src/shared/findings.ts:79"
       ],
       "note": ""
@@ -18166,7 +18088,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:181"
+        "src/app/findings-blocks.ts:171"
       ],
       "note": ""
     },
@@ -18188,7 +18110,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:331"
+        "src/app/findings-blocks.ts:344"
       ],
       "note": ""
     },
@@ -18198,16 +18120,6 @@
       "plural": false,
       "where": [
         "_site/oauth/consent/index.html:35"
-      ],
-      "note": ""
-    },
-    "Read-only access. If you decline, nothing else changes.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:24",
-        "_site/app/settings/integrations/index.html:57"
       ],
       "note": ""
     },
@@ -18288,7 +18200,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:502"
+        "src/app/findings-blocks.ts:515"
       ],
       "note": ""
     },
@@ -18299,7 +18211,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:436"
+        "src/shared/findings.ts:435"
       ],
       "note": ""
     },
@@ -18454,8 +18366,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:293",
-        "src/shared/findings.ts:282",
+        "src/app/findings-blocks.ts:306",
+        "src/shared/findings.ts:279",
         "src/shared/findings.ts:82"
       ],
       "note": ""
@@ -18629,7 +18541,6 @@
       "plural": false,
       "where": [
         "config/app/pages/reports-detail.json:6",
-        "src/app/findings-blocks.ts:87",
         "_site/app/reports/detail/index.html:103",
         "_site/app/reports/detail/index.html:72"
       ],
@@ -18641,17 +18552,6 @@
       "plural": false,
       "where": [
         "_site/404.html:47"
-      ],
-      "note": ""
-    },
-    "Report for the role: {role}": {
-      "bundle": "findings",
-      "vars": [
-        "role"
-      ],
-      "plural": false,
-      "where": [
-        "src/app/findings-blocks.ts:88"
       ],
       "note": ""
     },
@@ -18671,7 +18571,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:90"
+        "src/app/findings-blocks.ts:81"
       ],
       "note": ""
     },
@@ -18858,7 +18758,7 @@
         "config/app/pages/changes-detail.json:46",
         "config/app/pages/incidents.json:66",
         "config/app/pages/modules-incidents.json:27",
-        "src/shared/findings.ts:264"
+        "src/shared/findings.ts:261"
       ],
       "note": ""
     },
@@ -19031,7 +18931,7 @@
         "config/app/pages/audits-detail.json:28",
         "config/app/pages/incidents.json:225",
         "config/app/pages/modules-incidents.json:160",
-        "src/app/findings-blocks.ts:235"
+        "src/app/findings-blocks.ts:247"
       ],
       "note": ""
     },
@@ -19101,7 +19001,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:581"
+        "src/app/findings-blocks.ts:594"
       ],
       "note": ""
     },
@@ -19156,16 +19056,6 @@
       "plural": false,
       "where": [
         "config/app/words.json:40"
-      ],
-      "note": ""
-    },
-    "Runs in the background; we tell you when it is done.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:34",
-        "_site/app/settings/integrations/index.html:57"
       ],
       "note": ""
     },
@@ -19678,7 +19568,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:69"
+        "_site/app/settings/integrations/index.html:67"
       ],
       "note": ""
     },
@@ -19705,7 +19595,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:66"
+        "_site/app/settings/integrations/index.html:64"
       ],
       "note": ""
     },
@@ -20096,8 +19986,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:19",
-        "_site/app/settings/integrations/index.html:58"
+        "config/app/pages/settings-integrations.json:13",
+        "_site/app/settings/integrations/index.html:56"
       ],
       "note": ""
     },
@@ -20134,7 +20024,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:72"
+        "config/app/pages/settings-integrations.json:39"
       ],
       "note": ""
     },
@@ -20144,16 +20034,6 @@
       "plural": false,
       "where": [
         "_site/app/experience/index.html:86"
-      ],
-      "note": ""
-    },
-    "Search Console, GA4, Plausible, Matomo or Adobe with an API key.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:19",
-        "_site/app/settings/integrations/index.html:57"
       ],
       "note": ""
     },
@@ -20257,16 +20137,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:504"
-      ],
-      "note": ""
-    },
-    "Search traffic next to your results, and how many clicks the pages of an incident get.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:39",
-        "_site/app/settings/integrations/index.html:57"
       ],
       "note": ""
     },
@@ -20534,16 +20404,6 @@
       "plural": false,
       "where": [
         "src/app/handoff.ts:31"
-      ],
-      "note": ""
-    },
-    "Send it to IT": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:91",
-        "_site/app/settings/integrations/index.html:73"
       ],
       "note": ""
     },
@@ -20946,7 +20806,7 @@
         "config/app/pages/changes-detail.json:51",
         "config/app/pages/incidents.json:80",
         "config/app/pages/modules-incidents.json:41",
-        "config/app/pages/overview.json:26"
+        "config/app/pages/overview.json:60"
       ],
       "note": ""
     },
@@ -20955,7 +20815,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:124"
+        "config/app/pages/changes-detail.json:123"
       ],
       "note": ""
     },
@@ -20964,7 +20824,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:227"
+        "src/app/findings-blocks.ts:239"
       ],
       "note": ""
     },
@@ -20973,27 +20833,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/changes-detail.json:129"
-      ],
-      "note": ""
-    },
-    "Severity or size moved.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/changes-detail.json:109",
-        "_site/app/changes/detail/index.html:122"
-      ],
-      "note": ""
-    },
-    "Severity totals": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/overview.json:26",
-        "_site/app/overview/index.html:114"
+        "config/app/pages/changes-detail.json:128"
       ],
       "note": ""
     },
@@ -21058,7 +20898,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:279"
+        "src/app/table.ts:281"
       ],
       "note": ""
     },
@@ -21067,7 +20907,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:453"
+        "src/app/findings-blocks.ts:466"
       ],
       "note": ""
     },
@@ -21076,7 +20916,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:390"
+        "src/app/findings-blocks.ts:403"
       ],
       "note": ""
     },
@@ -21112,7 +20952,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/runs.json:46"
+        "config/app/pages/runs.json:47"
       ],
       "note": ""
     },
@@ -21289,7 +21129,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:393"
+        "src/shared/findings.ts:391"
       ],
       "note": ""
     },
@@ -21521,7 +21361,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:391"
+        "src/shared/findings.ts:389"
       ],
       "note": ""
     },
@@ -21727,18 +21567,6 @@
       ],
       "note": ""
     },
-    "Sorted by worst severity. Audits that found nothing are in the panel below.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/modules-audits.json:19",
-        "config/app/pages/modules-detail.json:30",
-        "_site/app/m/audits/index.html:96",
-        "_site/app/m/detail/index.html:102"
-      ],
-      "note": ""
-    },
     "Sorted by {column}, ascending.": {
       "bundle": "findings",
       "vars": [
@@ -21746,8 +21574,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/table.ts:207",
-        "src/app/table.ts:221"
+        "src/app/table.ts:209",
+        "src/app/table.ts:223"
       ],
       "note": ""
     },
@@ -21758,8 +21586,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/table.ts:207",
-        "src/app/table.ts:221"
+        "src/app/table.ts:209",
+        "src/app/table.ts:223"
       ],
       "note": ""
     },
@@ -21778,8 +21606,8 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:35",
-        "config/app/pages/settings-integrations.json:68",
-        "src/app/findings-blocks.ts:525",
+        "config/app/pages/settings-integrations.json:35",
+        "src/app/findings-blocks.ts:538",
         "_site/app/pages/detail/index.html:118"
       ],
       "note": ""
@@ -21930,7 +21758,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:482"
+        "src/app/findings-blocks.ts:495"
       ],
       "note": ""
     },
@@ -22020,7 +21848,7 @@
         "config/app/pages/incidents-detail.json:55",
         "config/app/pages/incidents.json:102",
         "config/app/pages/modules-incidents.json:63",
-        "config/app/pages/overview.json:73"
+        "config/app/pages/overview.json:65"
       ],
       "note": ""
     },
@@ -22093,7 +21921,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:286",
+        "src/app/findings-blocks.ts:299",
         "src/shared/findings.ts:80"
       ],
       "note": ""
@@ -22105,7 +21933,6 @@
       "where": [
         "config/app/pages/incidents.json:110",
         "config/app/pages/modules-incidents.json:71",
-        "config/app/words.json:19",
         "_site/app/incidents/index.html:132",
         "_site/app/m/incidents/index.html:109"
       ],
@@ -22271,9 +22098,9 @@
       "where": [
         "config/app/pages/incidents-detail.json:34",
         "config/app/pages/reports-detail.json:21",
-        "src/app/findings-blocks.ts:257",
         "src/shared/findings.ts:78",
-        "_site/app/i/detail/index.html:153"
+        "_site/app/i/detail/index.html:153",
+        "_site/app/reports/detail/index.html:114"
       ],
       "note": ""
     },
@@ -23570,16 +23397,6 @@
       ],
       "note": ""
     },
-    "The data lights up": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:38",
-        "_site/app/settings/integrations/index.html:57"
-      ],
-      "note": ""
-    },
     "The database did not accept that choice. Nothing was saved.": {
       "bundle": "core",
       "vars": [],
@@ -23766,16 +23583,6 @@
       ],
       "note": ""
     },
-    "The first crawl of a site has nothing to compare with, so it has no changes page.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/changes-detail.json:15",
-        "_site/app/changes/detail/index.html:111"
-      ],
-      "note": ""
-    },
     "The first page was handed to the crawler.": {
       "bundle": "findings",
       "vars": [],
@@ -23876,16 +23683,6 @@
       "where": [
         "config/app/pages/settings-connect-claude.json:68",
         "_site/app/settings/connect-claude/index.html:65"
-      ],
-      "note": ""
-    },
-    "The incident or opportunity shows its ticket from then on and links to it. Press Check state next to the ticket to read its state from the tracker.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:113",
-        "_site/app/settings/integrations/index.html:74"
       ],
       "note": ""
     },
@@ -24058,6 +23855,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:423"
+      ],
+      "note": ""
+    },
+    "The link works once.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/magic-link/index.html:28"
       ],
       "note": ""
     },
@@ -24814,7 +24620,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:241"
+        "src/app/findings-blocks.ts:253"
       ],
       "note": ""
     },
@@ -25091,16 +24897,6 @@
       ],
       "note": ""
     },
-    "The ticket stays with it": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:112",
-        "_site/app/settings/integrations/index.html:74"
-      ],
-      "note": ""
-    },
     "The title does not contain the search query the page is shown for most": {
       "bundle": "findings",
       "vars": [],
@@ -25273,7 +25069,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:325"
+        "src/app/findings-blocks.ts:338"
       ],
       "note": ""
     },
@@ -25324,7 +25120,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:352"
+        "src/app/findings-blocks.ts:365"
       ],
       "note": ""
     },
@@ -25453,7 +25249,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:565"
+        "src/app/findings-blocks.ts:578"
       ],
       "note": ""
     },
@@ -25518,7 +25314,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:387"
+        "src/app/findings-blocks.ts:400"
       ],
       "note": ""
     },
@@ -25527,7 +25323,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:440"
+        "src/app/findings-blocks.ts:453"
       ],
       "note": ""
     },
@@ -25546,7 +25342,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:255"
+        "src/app/findings-blocks.ts:267"
       ],
       "note": ""
     },
@@ -25555,7 +25351,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:532"
+        "src/app/findings-blocks.ts:545"
       ],
       "note": ""
     },
@@ -25591,7 +25387,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:69"
+        "src/app/findings-blocks.ts:66"
       ],
       "note": ""
     },
@@ -25609,7 +25405,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/table.ts:145"
+        "src/app/table.ts:147"
       ],
       "note": ""
     },
@@ -25881,8 +25677,8 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents.json:74",
-        "config/app/pages/modules-audits.json:40",
-        "config/app/pages/modules-detail.json:51",
+        "config/app/pages/modules-audits.json:38",
+        "config/app/pages/modules-detail.json:50",
         "config/app/pages/modules-incidents.json:35",
         "config/app/pages/modules-pages.json:47"
       ],
@@ -25893,7 +25689,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:402"
+        "src/app/findings-blocks.ts:200",
+        "src/shared/findings.ts:400"
       ],
       "note": ""
     },
@@ -25957,6 +25754,15 @@
       "plural": false,
       "where": [
         "config/app/labels.json:948"
+      ],
+      "note": ""
+    },
+    "Total, without Content": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:203"
       ],
       "note": ""
     },
@@ -26356,7 +26162,7 @@
         "config/app/pages/incidents.json:239",
         "config/app/pages/modules-incidents.json:169",
         "config/app/pages/modules-pages.json:33",
-        "src/app/findings-blocks.ts:241",
+        "src/app/findings-blocks.ts:253",
         "_site/app/incidents/index.html:143"
       ],
       "note": ""
@@ -26389,12 +26195,21 @@
       ],
       "note": ""
     },
+    "URLs affected": {
+      "bundle": "findings",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/findings-blocks.ts:200"
+      ],
+      "note": ""
+    },
     "URLs found": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:389"
+        "src/shared/findings.ts:387"
       ],
       "note": ""
     },
@@ -26405,7 +26220,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:435"
+        "src/shared/findings.ts:434"
       ],
       "note": ""
     },
@@ -26414,7 +26229,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:422"
+        "src/shared/findings.ts:420"
       ],
       "note": ""
     },
@@ -27691,16 +27506,6 @@
       ],
       "note": ""
     },
-    "We match it to your domain. Search Console also proves ownership.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-integrations.json:29",
-        "_site/app/settings/integrations/index.html:57"
-      ],
-      "note": ""
-    },
     "We read every report of a broken link.": {
       "bundle": "core",
       "vars": [],
@@ -27832,15 +27637,6 @@
       ],
       "note": ""
     },
-    "Welcome back": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/login/index.html:27"
-      ],
-      "note": ""
-    },
     "Welcome, your account is ready": {
       "bundle": "core",
       "vars": [],
@@ -27914,7 +27710,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:270"
+        "src/shared/findings.ts:267"
       ],
       "note": ""
     },
@@ -28019,8 +27815,8 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:84",
-        "src/app/findings-blocks.ts:261",
-        "src/shared/findings.ts:277",
+        "src/app/findings-blocks.ts:274",
+        "src/shared/findings.ts:274",
         "src/shared/findings.ts:77",
         "_site/app/i/detail/index.html:180"
       ],
@@ -28051,7 +27847,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-detail.json:79",
+        "config/app/pages/modules-detail.json:78",
         "_site/app/m/detail/index.html:104"
       ],
       "note": ""
@@ -28061,7 +27857,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:273"
+        "src/shared/findings.ts:270"
       ],
       "note": ""
     },
@@ -28070,10 +27866,10 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-detail.json:85",
-        "config/app/pages/overview.json:90",
+        "config/app/pages/modules-detail.json:84",
+        "config/app/pages/overview.json:82",
         "_site/app/m/detail/index.html:107",
-        "_site/app/overview/index.html:126"
+        "_site/app/overview/index.html:123"
       ],
       "note": ""
     },
@@ -28160,8 +27956,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:121",
-        "_site/app/settings/integrations/index.html:76"
+        "config/app/pages/settings-integrations.json:59",
+        "_site/app/settings/integrations/index.html:72"
       ],
       "note": ""
     },
@@ -28265,7 +28061,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:260",
+        "src/app/findings-blocks.ts:273",
         "src/shared/findings.ts:76"
       ],
       "note": ""
@@ -28380,15 +28176,6 @@
       ],
       "note": ""
     },
-    "Worst first, as published.": {
-      "bundle": "findings",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "src/app/table.ts:222"
-      ],
-      "note": ""
-    },
     "Worst result": {
       "bundle": "findings",
       "vars": [],
@@ -28404,8 +28191,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/modules-audits.json:50",
-        "config/app/pages/modules-detail.json:61",
+        "config/app/pages/modules-audits.json:48",
+        "config/app/pages/modules-detail.json:60",
         "config/app/pages/reports-detail.json:50"
       ],
       "note": ""
@@ -28605,7 +28392,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/integrations/index.html:61"
+        "_site/app/settings/integrations/index.html:59"
       ],
       "note": ""
     },
@@ -29150,8 +28937,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-integrations.json:120",
-        "_site/app/settings/integrations/index.html:75"
+        "config/app/pages/settings-integrations.json:58",
+        "_site/app/settings/integrations/index.html:71"
       ],
       "note": ""
     },
@@ -29291,7 +29078,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/overview/index.html:130"
+        "_site/app/overview/index.html:127"
       ],
       "note": ""
     },
@@ -29431,7 +29218,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:360"
+        "src/shared/findings.ts:358"
       ],
       "note": ""
     },
@@ -30008,7 +29795,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:434"
+        "src/app/findings-blocks.ts:447"
       ],
       "note": ""
     },
@@ -30219,7 +30006,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:546"
+        "src/app/findings-blocks.ts:559"
       ],
       "note": ""
     },
@@ -30264,7 +30051,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:258"
+        "src/shared/findings.ts:255"
       ],
       "note": ""
     },
@@ -30427,7 +30214,7 @@
         "other": "{n} evidence rows"
       },
       "where": [
-        "src/app/findings-blocks.ts:230"
+        "src/app/findings-blocks.ts:242"
       ],
       "note": ""
     },
@@ -30442,7 +30229,7 @@
         "other": "{n} evidence rows."
       },
       "where": [
-        "src/app/findings-blocks.ts:433"
+        "src/app/findings-blocks.ts:446"
       ],
       "note": ""
     },
@@ -30489,7 +30276,7 @@
         "other": "{n} incidents ({severities})"
       },
       "where": [
-        "src/app/findings-blocks.ts:169"
+        "src/app/findings-blocks.ts:159"
       ],
       "note": ""
     },
@@ -30566,7 +30353,7 @@
         "other": "{n} pages: {fail} failing, {review} to review"
       },
       "where": [
-        "src/app/table.ts:261"
+        "src/app/table.ts:263"
       ],
       "note": ""
     },
@@ -30584,7 +30371,7 @@
         "other": "{n} pages: {fail} failing, {review} to review, worst severity {severity}"
       },
       "where": [
-        "src/app/table.ts:260"
+        "src/app/table.ts:262"
       ],
       "note": ""
     },
@@ -30843,7 +30630,7 @@
       ],
       "plural": false,
       "where": [
-        "src/shared/findings.ts:359"
+        "src/shared/findings.ts:357"
       ],
       "note": ""
     },
