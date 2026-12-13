@@ -1,6 +1,6 @@
 {
   "schema": "i18n-source/1",
-  "hash": "68f4a61af691dd29dc0a983f4093e303bf69ffe95bb29016a9b9cc8f51fb33d5",
+  "hash": "65fa0ed4185379fc27eb6c2718de1f740efbab8259197d7c7524cb318dd0cb14",
   "count": 3222,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
@@ -19,7 +19,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:195"
+        "src/app/findings-blocks.ts:196"
       ],
       "note": ""
     },
@@ -1333,7 +1333,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:170"
+        "src/app/findings-blocks.ts:171"
       ],
       "note": ""
     },
@@ -3499,7 +3499,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:72"
+        "src/app/findings-blocks.ts:73"
       ],
       "note": ""
     },
@@ -3541,7 +3541,7 @@
       "plural": false,
       "where": [
         "config/app/pages/modules-audits.json:66",
-        "src/app/findings-blocks.ts:572",
+        "src/app/findings-blocks.ts:579",
         "_site/app/m/audits/index.html:98"
       ],
       "note": ""
@@ -3551,7 +3551,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:171"
+        "src/app/findings-blocks.ts:172"
       ],
       "note": ""
     },
@@ -3571,7 +3571,7 @@
       "where": [
         "config/app/pages/modules-audits.json:17",
         "config/app/pages/modules-detail.json:29",
-        "src/app/findings-blocks.ts:171",
+        "src/app/findings-blocks.ts:172",
         "_site/app/m/audits/index.html:95",
         "_site/app/m/detail/index.html:101"
       ],
@@ -4458,7 +4458,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:96"
+        "src/app/findings-blocks.ts:97"
       ],
       "note": ""
     },
@@ -4521,7 +4521,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:248"
+        "src/app/findings-blocks.ts:249"
       ],
       "note": ""
     },
@@ -4588,7 +4588,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:117"
+        "src/app/auth.ts:119"
       ],
       "note": ""
     },
@@ -4606,7 +4606,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:147"
+        "src/app/auth.ts:149"
       ],
       "note": ""
     },
@@ -4795,8 +4795,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:114",
-        "src/app/auth.ts:134"
+        "src/app/auth.ts:116",
+        "src/app/auth.ts:136"
       ],
       "note": ""
     },
@@ -4832,7 +4832,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:135"
+        "src/app/auth.ts:137"
       ],
       "note": ""
     },
@@ -5101,7 +5101,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:67"
+        "src/app/findings-blocks.ts:68"
       ],
       "note": ""
     },
@@ -5196,7 +5196,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:256"
+        "src/app/findings-blocks.ts:257"
       ],
       "note": ""
     },
@@ -5243,7 +5243,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:111"
+        "src/app/auth.ts:113"
       ],
       "note": ""
     },
@@ -5652,7 +5652,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:204"
+        "src/app/findings-blocks.ts:205"
       ],
       "note": ""
     },
@@ -5984,7 +5984,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:528"
+        "src/app/findings-blocks.ts:535"
       ],
       "note": ""
     },
@@ -6176,7 +6176,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:582"
+        "src/app/findings-blocks.ts:589"
       ],
       "note": ""
     },
@@ -6314,8 +6314,8 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:244",
-        "src/app/findings-blocks.ts:95"
+        "src/app/findings-blocks.ts:245",
+        "src/app/findings-blocks.ts:96"
       ],
       "note": ""
     },
@@ -7577,7 +7577,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:639"
+        "src/app/findings-blocks.ts:646"
       ],
       "note": ""
     },
@@ -7747,7 +7747,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:536"
+        "src/app/findings-blocks.ts:543"
       ],
       "note": ""
     },
@@ -8246,7 +8246,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:615"
+        "src/app/findings-blocks.ts:622"
       ],
       "note": ""
     },
@@ -8255,7 +8255,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:599"
+        "src/app/findings-blocks.ts:606"
       ],
       "note": ""
     },
@@ -8348,7 +8348,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:22",
-        "src/app/findings-blocks.ts:252",
+        "src/app/findings-blocks.ts:253",
         "_site/app/i/detail/index.html:150",
         "_site/app/i/detail/index.html:175"
       ],
@@ -8372,7 +8372,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:446"
+        "src/app/findings-blocks.ts:453"
       ],
       "note": ""
     },
@@ -8381,7 +8381,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:454"
+        "src/app/findings-blocks.ts:461"
       ],
       "note": ""
     },
@@ -8608,7 +8608,7 @@
         "config/app/pages/modules-incidents.json:31",
         "config/app/pages/pages.json:26",
         "config/app/words.json:4",
-        "src/app/findings-blocks.ts:169"
+        "src/app/findings-blocks.ts:170"
       ],
       "note": ""
     },
@@ -8641,7 +8641,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:200"
+        "src/app/findings-blocks.ts:201"
       ],
       "note": ""
     },
@@ -8659,7 +8659,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:200",
+        "src/app/findings-blocks.ts:201",
         "src/shared/findings.ts:399"
       ],
       "note": ""
@@ -8669,7 +8669,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:200"
+        "src/app/findings-blocks.ts:201"
       ],
       "note": ""
     },
@@ -9012,8 +9012,8 @@
       "plural": false,
       "where": [
         "config/app/pages/changes-detail.json:97",
-        "src/app/findings-blocks.ts:251",
-        "src/app/findings-blocks.ts:260",
+        "src/app/findings-blocks.ts:252",
+        "src/app/findings-blocks.ts:261",
         "src/shared/findings.ts:263"
       ],
       "note": ""
@@ -9214,7 +9214,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:138"
+        "src/app/auth.ts:140"
       ],
       "note": ""
     },
@@ -9723,7 +9723,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:254"
+        "src/app/findings-blocks.ts:255"
       ],
       "note": ""
     },
@@ -10190,7 +10190,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:301",
+        "src/app/findings-blocks.ts:307",
         "src/shared/findings.ts:81"
       ],
       "note": ""
@@ -10596,8 +10596,8 @@
         "config/app/nav.json:68",
         "config/app/pages/audits-detail.json:44",
         "config/app/pages/pages.json:69",
-        "src/app/findings-blocks.ts:169",
-        "src/app/findings-blocks.ts:170"
+        "src/app/findings-blocks.ts:170",
+        "src/app/findings-blocks.ts:171"
       ],
       "note": ""
     },
@@ -10607,7 +10607,7 @@
       "plural": false,
       "where": [
         "config/app/pages/overview.json:26",
-        "src/app/findings-blocks.ts:199",
+        "src/app/findings-blocks.ts:200",
         "_site/app/overview/index.html:114"
       ],
       "note": ""
@@ -10628,7 +10628,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:74"
+        "src/app/findings-blocks.ts:75"
       ],
       "note": ""
     },
@@ -11067,8 +11067,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:169",
         "src/app/findings-blocks.ts:170",
+        "src/app/findings-blocks.ts:171",
         "src/shared/findings.ts:264"
       ],
       "note": ""
@@ -11670,7 +11670,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:497"
+        "src/app/findings-blocks.ts:504"
       ],
       "note": ""
     },
@@ -11706,7 +11706,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/term.ts:61"
+        "src/app/term.ts:56"
       ],
       "note": ""
     },
@@ -13142,7 +13142,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:165"
+        "src/app/findings-blocks.ts:166"
       ],
       "note": ""
     },
@@ -13917,7 +13917,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:311"
+        "src/app/findings-blocks.ts:317"
       ],
       "note": ""
     },
@@ -13975,7 +13975,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:498"
+        "src/app/findings-blocks.ts:505"
       ],
       "note": ""
     },
@@ -14433,7 +14433,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:579"
+        "src/app/findings-blocks.ts:586"
       ],
       "note": ""
     },
@@ -14491,7 +14491,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:241"
+        "src/app/findings-blocks.ts:242"
       ],
       "note": ""
     },
@@ -14528,7 +14528,7 @@
       "plural": false,
       "where": [
         "config/app/words.json:8",
-        "src/app/findings-blocks.ts:637"
+        "src/app/findings-blocks.ts:644"
       ],
       "note": ""
     },
@@ -14560,7 +14560,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:607"
+        "src/app/findings-blocks.ts:614"
       ],
       "note": ""
     },
@@ -14612,7 +14612,7 @@
       "plural": false,
       "where": [
         "config/app/words.json:9",
-        "src/app/findings-blocks.ts:638"
+        "src/app/findings-blocks.ts:645"
       ],
       "note": ""
     },
@@ -14666,7 +14666,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:533"
+        "src/app/findings-blocks.ts:540"
       ],
       "note": ""
     },
@@ -15406,7 +15406,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:611"
+        "src/app/findings-blocks.ts:618"
       ],
       "note": ""
     },
@@ -15415,7 +15415,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:429"
+        "src/app/findings-blocks.ts:436"
       ],
       "note": ""
     },
@@ -15426,7 +15426,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:430"
+        "src/app/findings-blocks.ts:437"
       ],
       "note": ""
     },
@@ -15435,7 +15435,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:111"
+        "src/app/auth.ts:113"
       ],
       "note": ""
     },
@@ -15476,7 +15476,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:78"
+        "src/app/findings-blocks.ts:79"
       ],
       "note": ""
     },
@@ -16454,7 +16454,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:458"
+        "src/app/findings-blocks.ts:465"
       ],
       "note": ""
     },
@@ -16510,7 +16510,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:76"
+        "src/app/findings-blocks.ts:77"
       ],
       "note": ""
     },
@@ -16542,7 +16542,7 @@
       "plural": false,
       "where": [
         "config/app/nav.json:257",
-        "src/app/findings-blocks.ts:261",
+        "src/app/findings-blocks.ts:262",
         "src/shared/findings.ts:408",
         "_site/app/audits/detail/index.html:96",
         "_site/app/i/detail/index.html:96"
@@ -16575,7 +16575,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:74"
+        "src/app/findings-blocks.ts:75"
       ],
       "note": ""
     },
@@ -16603,7 +16603,7 @@
       "plural": false,
       "where": [
         "config/app/pages/runs.json:62",
-        "src/app/findings-blocks.ts:581"
+        "src/app/findings-blocks.ts:588"
       ],
       "note": ""
     },
@@ -16726,7 +16726,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:171"
+        "src/app/findings-blocks.ts:172"
       ],
       "note": ""
     },
@@ -16745,7 +16745,7 @@
       "plural": false,
       "where": [
         "config/app/pages/pages.json:39",
-        "src/app/findings-blocks.ts:580",
+        "src/app/findings-blocks.ts:587",
         "_site/app/experience/index.html:86",
         "_site/app/pages/index.html:117"
       ],
@@ -16944,7 +16944,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:127"
+        "src/app/auth.ts:129"
       ],
       "note": ""
     },
@@ -17275,7 +17275,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:144"
+        "src/app/auth.ts:146"
       ],
       "note": ""
     },
@@ -17284,7 +17284,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:138"
+        "src/app/auth.ts:140"
       ],
       "note": ""
     },
@@ -17293,7 +17293,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:141"
+        "src/app/auth.ts:143"
       ],
       "note": ""
     },
@@ -17608,7 +17608,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:579"
+        "src/app/findings-blocks.ts:586"
       ],
       "note": ""
     },
@@ -17769,7 +17769,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:271",
+        "src/app/findings-blocks.ts:274",
         "src/shared/findings.ts:272",
         "src/shared/findings.ts:79"
       ],
@@ -18088,7 +18088,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:171"
+        "src/app/findings-blocks.ts:172"
       ],
       "note": ""
     },
@@ -18110,7 +18110,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:344"
+        "src/app/findings-blocks.ts:351"
       ],
       "note": ""
     },
@@ -18200,7 +18200,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:515"
+        "src/app/findings-blocks.ts:522"
       ],
       "note": ""
     },
@@ -18366,7 +18366,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:306",
+        "src/app/findings-blocks.ts:312",
         "src/shared/findings.ts:279",
         "src/shared/findings.ts:82"
       ],
@@ -18571,7 +18571,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:81"
+        "src/app/findings-blocks.ts:82"
       ],
       "note": ""
     },
@@ -18931,7 +18931,7 @@
         "config/app/pages/audits-detail.json:28",
         "config/app/pages/incidents.json:225",
         "config/app/pages/modules-incidents.json:160",
-        "src/app/findings-blocks.ts:247"
+        "src/app/findings-blocks.ts:248"
       ],
       "note": ""
     },
@@ -19001,7 +19001,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:594"
+        "src/app/findings-blocks.ts:601"
       ],
       "note": ""
     },
@@ -20824,7 +20824,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:239"
+        "src/app/findings-blocks.ts:240"
       ],
       "note": ""
     },
@@ -20907,7 +20907,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:466"
+        "src/app/findings-blocks.ts:473"
       ],
       "note": ""
     },
@@ -20916,7 +20916,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:403"
+        "src/app/findings-blocks.ts:410"
       ],
       "note": ""
     },
@@ -21075,7 +21075,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:144"
+        "src/app/auth.ts:146"
       ],
       "note": ""
     },
@@ -21554,7 +21554,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:149"
+        "src/app/auth.ts:151"
       ],
       "note": ""
     },
@@ -21607,7 +21607,7 @@
       "where": [
         "config/app/pages/pages-detail.json:35",
         "config/app/pages/settings-integrations.json:35",
-        "src/app/findings-blocks.ts:538",
+        "src/app/findings-blocks.ts:545",
         "_site/app/pages/detail/index.html:118"
       ],
       "note": ""
@@ -21758,7 +21758,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:495"
+        "src/app/findings-blocks.ts:502"
       ],
       "note": ""
     },
@@ -21921,7 +21921,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:299",
+        "src/app/findings-blocks.ts:305",
         "src/shared/findings.ts:80"
       ],
       "note": ""
@@ -22545,7 +22545,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:117"
+        "src/app/auth.ts:119"
       ],
       "note": ""
     },
@@ -22590,7 +22590,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:108"
+        "src/app/auth.ts:110"
       ],
       "note": ""
     },
@@ -22635,7 +22635,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:120"
+        "src/app/auth.ts:122"
       ],
       "note": ""
     },
@@ -22644,7 +22644,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:134"
+        "src/app/auth.ts:136"
       ],
       "note": ""
     },
@@ -22653,7 +22653,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:127"
+        "src/app/auth.ts:129"
       ],
       "note": ""
     },
@@ -24024,7 +24024,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:114"
+        "src/app/auth.ts:116"
       ],
       "note": ""
     },
@@ -24620,7 +24620,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:253"
+        "src/app/findings-blocks.ts:254"
       ],
       "note": ""
     },
@@ -25069,7 +25069,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:338"
+        "src/app/findings-blocks.ts:345"
       ],
       "note": ""
     },
@@ -25120,7 +25120,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:365"
+        "src/app/findings-blocks.ts:372"
       ],
       "note": ""
     },
@@ -25249,7 +25249,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:578"
+        "src/app/findings-blocks.ts:585"
       ],
       "note": ""
     },
@@ -25314,7 +25314,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:400"
+        "src/app/findings-blocks.ts:407"
       ],
       "note": ""
     },
@@ -25323,7 +25323,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:453"
+        "src/app/findings-blocks.ts:460"
       ],
       "note": ""
     },
@@ -25342,7 +25342,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:267"
+        "src/app/findings-blocks.ts:270"
       ],
       "note": ""
     },
@@ -25351,7 +25351,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:545"
+        "src/app/findings-blocks.ts:552"
       ],
       "note": ""
     },
@@ -25387,7 +25387,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:66"
+        "src/app/findings-blocks.ts:67"
       ],
       "note": ""
     },
@@ -25689,7 +25689,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:200",
+        "src/app/findings-blocks.ts:201",
         "src/shared/findings.ts:400"
       ],
       "note": ""
@@ -25735,7 +25735,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:141"
+        "src/app/auth.ts:143"
       ],
       "note": ""
     },
@@ -25762,7 +25762,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:203"
+        "src/app/findings-blocks.ts:204"
       ],
       "note": ""
     },
@@ -26162,7 +26162,7 @@
         "config/app/pages/incidents.json:239",
         "config/app/pages/modules-incidents.json:169",
         "config/app/pages/modules-pages.json:33",
-        "src/app/findings-blocks.ts:253",
+        "src/app/findings-blocks.ts:254",
         "_site/app/incidents/index.html:143"
       ],
       "note": ""
@@ -26200,7 +26200,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:200"
+        "src/app/findings-blocks.ts:201"
       ],
       "note": ""
     },
@@ -26478,7 +26478,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:135"
+        "src/app/auth.ts:137"
       ],
       "note": ""
     },
@@ -26538,7 +26538,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:120"
+        "src/app/auth.ts:122"
       ],
       "note": ""
     },
@@ -27167,7 +27167,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:147"
+        "src/app/auth.ts:149"
       ],
       "note": ""
     },
@@ -27463,7 +27463,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/auth.ts:108"
+        "src/app/auth.ts:110"
       ],
       "note": ""
     },
@@ -27815,7 +27815,7 @@
       "plural": false,
       "where": [
         "config/app/pages/incidents-detail.json:84",
-        "src/app/findings-blocks.ts:274",
+        "src/app/findings-blocks.ts:277",
         "src/shared/findings.ts:274",
         "src/shared/findings.ts:77",
         "_site/app/i/detail/index.html:180"
@@ -28061,7 +28061,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:273",
+        "src/app/findings-blocks.ts:276",
         "src/shared/findings.ts:76"
       ],
       "note": ""
@@ -29795,7 +29795,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:447"
+        "src/app/findings-blocks.ts:454"
       ],
       "note": ""
     },
@@ -30006,7 +30006,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/findings-blocks.ts:559"
+        "src/app/findings-blocks.ts:566"
       ],
       "note": ""
     },
@@ -30084,7 +30084,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/auth.ts:149"
+        "src/app/auth.ts:151"
       ],
       "note": ""
     },
@@ -30214,7 +30214,7 @@
         "other": "{n} evidence rows"
       },
       "where": [
-        "src/app/findings-blocks.ts:242"
+        "src/app/findings-blocks.ts:243"
       ],
       "note": ""
     },
@@ -30229,7 +30229,7 @@
         "other": "{n} evidence rows."
       },
       "where": [
-        "src/app/findings-blocks.ts:446"
+        "src/app/findings-blocks.ts:453"
       ],
       "note": ""
     },
@@ -30276,7 +30276,7 @@
         "other": "{n} incidents ({severities})"
       },
       "where": [
-        "src/app/findings-blocks.ts:159"
+        "src/app/findings-blocks.ts:160"
       ],
       "note": ""
     },
