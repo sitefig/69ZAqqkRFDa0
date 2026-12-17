@@ -383,7 +383,6 @@
   "Crawl date": "Skannimise kuupäev",
   "Crawl details": "Skannimise üksikasjad",
   "Crawl in progress": "Skannimine käib",
-  "Crawl now": "Skanni kohe",
   "Crawl {crawl}": "Skannimine {crawl}",
   "Crawled page with no visits for a year": "Skannitud leht, mida ei ole aasta jooksul külastatud",
   "Crawling, indexing and ranking, the page groups affected, and example URLs.": "Skannimine, indekseerimine ja asetus, mõjutatud lehtede rühmad ning näidis-URL-id.",

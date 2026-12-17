@@ -383,7 +383,6 @@
   "Crawl date": "A bejárás dátuma",
   "Crawl details": "A bejárás részletei",
   "Crawl in progress": "Bejárás folyamatban",
-  "Crawl now": "Bejárás indítása",
   "Crawl {crawl}": "Bejárás: {crawl}",
   "Crawled page with no visits for a year": "Bejárt oldal, amelyet egy éve senki nem látogatott",
   "Crawling, indexing and ranking, the page groups affected, and example URLs.": "Bejárás, indexelés és rangsorolás, az érintett oldalcsoportok és példa-URL-ek.",

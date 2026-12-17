@@ -383,7 +383,6 @@
   "Crawl date": "Skannauksen päivämäärä",
   "Crawl details": "Skannauksen tiedot",
   "Crawl in progress": "Skannaus käynnissä",
-  "Crawl now": "Skannaa nyt",
   "Crawl {crawl}": "Skannaus {crawl}",
   "Crawled page with no visits for a year": "Skannattu sivu, jolla ei ole käyntejä vuoteen",
   "Crawling, indexing and ranking, the page groups affected, and example URLs.": "Skannaus, indeksointi ja sijoitus, vaikutuksen alaiset sivuryhmät ja esimerkki-URL:t.",

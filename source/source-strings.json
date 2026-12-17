@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "65fa0ed4185379fc27eb6c2718de1f740efbab8259197d7c7524cb318dd0cb14",
-  "count": 3222,
+  "hash": "dce7be35ba2141c529c601662972b9960614eefa8257bc13daa3a28d0cb314ae",
+  "count": 3263,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -1459,8 +1459,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:71",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:125",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -1470,6 +1470,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:190"
+      ],
+      "note": ""
+    },
+    "A running crawl": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:161",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -1613,8 +1623,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:74",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:143",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -2182,7 +2192,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:369"
+        "src/app/app-page.ts:371"
       ],
       "note": ""
     },
@@ -2191,8 +2201,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:53",
-        "_site/app/settings/connect-claude/index.html:61"
+        "config/app/pages/settings-connect-claude.json:59",
+        "_site/app/settings/connect-claude/index.html:64"
       ],
       "note": ""
     },
@@ -2397,12 +2407,32 @@
       ],
       "note": ""
     },
+    "Add a domain": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:199",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Add a project": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "_site/app/index.html:70"
+      ],
+      "note": ""
+    },
+    "Add a site to your account.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:200",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -2745,8 +2775,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:67",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:101",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -2825,6 +2855,15 @@
       "plural": false,
       "where": [
         "src/app/model-route.ts:44"
+      ],
+      "note": ""
+    },
+    "Allow the assistant to make changes": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:22"
       ],
       "note": ""
     },
@@ -3252,6 +3291,16 @@
       ],
       "note": ""
     },
+    "Answer a review question": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:223",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Answer for {file}": {
       "bundle": "core",
       "vars": [
@@ -3361,12 +3410,12 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:64",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:83",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
-    "Ask Claude about your audit results in plain language. Claude reads your projects, incidents and audits from sus.bot, only for the account you sign in with.": {
+    "Ask Claude about your audit results in plain language. Claude reads your projects, incidents and audits from sus.bot, only for the account you sign in with. If you allow it, Claude can also change settings.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -3382,6 +3431,16 @@
       "plural": false,
       "where": [
         "_site/app/index.html:85"
+      ],
+      "note": ""
+    },
+    "Ask for a crawl of one site.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:206",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -4409,6 +4468,16 @@
       ],
       "note": ""
     },
+    "Change the name shown for a site.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:230",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Changed": {
       "bundle": "core",
       "vars": [],
@@ -4448,6 +4517,16 @@
       "where": [
         "config/app/pages/changes-detail.json:15",
         "_site/app/changes/detail/index.html:111"
+      ],
+      "note": ""
+    },
+    "Changes by the assistant": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:53",
+        "_site/app/settings/connect-claude/index.html:61"
       ],
       "note": ""
     },
@@ -4504,6 +4583,15 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:113"
+      ],
+      "note": ""
+    },
+    "Changing this setting needs JavaScript.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/connect-claude/index.html:63"
       ],
       "note": ""
     },
@@ -4845,6 +4933,16 @@
       ],
       "note": ""
     },
+    "Choose up to 3 competitor pages to measure.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:242",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Choose where alerts go": {
       "bundle": "findings",
       "vars": [],
@@ -4861,6 +4959,16 @@
       "plural": false,
       "where": [
         "_site/account/settings/index.html:91"
+      ],
+      "note": ""
+    },
+    "Choose which paths are not crawled.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:236",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -4934,16 +5042,6 @@
       "plural": false,
       "where": [
         "config/app/labels.json:889"
-      ],
-      "note": ""
-    },
-    "Claude can only read. It cannot change a setting, start a crawl or send anything to anyone. These tools are on the Pro plan; on other plans Claude connects but sees none.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "config/app/pages/settings-connect-claude.json:60",
-        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -5147,10 +5245,10 @@
       "plural": false,
       "where": [
         "config/app/pages/pages-detail.json:21",
+        "config/app/pages/settings-connect-claude.json:241",
         "config/app/pages/settings-general.json:26",
         "src/app/measurements-blocks.ts:42",
-        "_site/app/pages/detail/index.html:114",
-        "_site/app/settings/general/index.html:117"
+        "_site/app/pages/detail/index.html:114"
       ],
       "note": ""
     },
@@ -6191,15 +6289,15 @@
       "note": ""
     },
     "Crawl now": {
-      "bundle": "findings",
+      "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/pages/overview.json:12",
         "config/app/pages/runs.json:13",
+        "config/app/pages/settings-connect-claude.json:205",
         "_site/app/onboard/crawling/index.html:55",
-        "_site/app/onboard/crawling/index.html:57",
-        "_site/app/overview/index.html:107"
+        "_site/app/onboard/crawling/index.html:57"
       ],
       "note": ""
     },
@@ -6412,6 +6510,16 @@
       "plural": false,
       "where": [
         "_site/index.html:29"
+      ],
+      "note": ""
+    },
+    "Create a ticket for an incident in your connected tracker.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:266",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -6816,9 +6924,9 @@
       "where": [
         "config/app/nav.json:187",
         "config/app/pages/decisions.json:6",
+        "config/app/pages/settings-connect-claude.json:167",
         "src/app/search.ts:41",
-        "_site/app/audits/detail/index.html:61",
-        "_site/app/changes/detail/index.html:61"
+        "_site/app/audits/detail/index.html:61"
       ],
       "note": ""
     },
@@ -8059,7 +8167,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:279"
+        "src/app/app-page.ts:281"
       ],
       "note": ""
     },
@@ -8210,6 +8318,16 @@
       "where": [
         "config/app/pages/modules-audits.json:89",
         "_site/app/m/audits/index.html:100"
+      ],
+      "note": ""
+    },
+    "Every domain of your account, also ones not crawled yet.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:150",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -8421,6 +8539,16 @@
       "where": [
         "config/app/pages/incidents.json:120",
         "_site/app/incidents/index.html:133"
+      ],
+      "note": ""
+    },
+    "Excluded paths": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:235",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -9180,13 +9308,13 @@
       ],
       "note": ""
     },
-    "For a client that cannot sign in with a browser. A token gives read access to your account until it expires or you revoke it. Treat it like a password.": {
+    "For a client that cannot sign in with a browser. A token gives access to your account until it expires or you revoke it, and can make changes if you allowed them above. Treat it like a password: put it in the client's settings, never in a chat.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:54",
-        "_site/app/settings/connect-claude/index.html:62"
+        "config/app/pages/settings-connect-claude.json:60",
+        "_site/app/settings/connect-claude/index.html:65"
       ],
       "note": ""
     },
@@ -10131,8 +10259,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:67",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:102",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -10141,8 +10269,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:74",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:144",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -10245,7 +10373,9 @@
       "vars": [],
       "plural": false,
       "where": [
+        "config/app/pages/settings-connect-claude.json:259",
         "config/app/pages/settings-general.json:38",
+        "_site/app/settings/connect-claude/index.html:70",
         "_site/app/settings/general/index.html:123"
       ],
       "note": ""
@@ -10637,8 +10767,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:68",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:108",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -10930,7 +11060,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:373"
+        "src/app/app-page.ts:375"
       ],
       "note": ""
     },
@@ -10939,7 +11069,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:265"
+        "src/app/app-page.ts:267"
       ],
       "note": ""
     },
@@ -10977,7 +11107,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:266"
+        "src/app/app-page.ts:268"
       ],
       "note": ""
     },
@@ -11114,8 +11244,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:70",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:120",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -11252,6 +11382,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:598"
+      ],
+      "note": ""
+    },
+    "Keys, connections, DNS records, the AI image checks, team members, billing and deleting anything stay here in the app. Never paste a key or token into a chat.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:54",
+        "_site/app/settings/connect-claude/index.html:62"
       ],
       "note": ""
     },
@@ -12760,7 +12900,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/connect-claude/index.html:63"
+        "_site/app/settings/connect-claude/index.html:66"
       ],
       "note": ""
     },
@@ -12770,6 +12910,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:1197"
+      ],
+      "note": ""
+    },
+    "Mark an incident as in progress, resolved, accepted or a false positive.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:218",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -13196,8 +13346,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:66",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:95",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -13608,8 +13758,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:72",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:132",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -15036,8 +15186,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:65",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:89",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -15046,8 +15196,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:70",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:119",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -15094,8 +15244,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:69",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:113",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -15215,7 +15365,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:370"
+        "src/app/app-page.ts:372"
       ],
       "note": ""
     },
@@ -15224,7 +15374,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:267"
+        "src/app/app-page.ts:269"
       ],
       "note": ""
     },
@@ -15271,7 +15421,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:194"
+        "src/app/app-page.ts:196"
       ],
       "note": ""
     },
@@ -15512,7 +15662,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:192"
+        "src/app/app-page.ts:194"
       ],
       "note": ""
     },
@@ -15578,7 +15728,9 @@
       "vars": [],
       "plural": false,
       "where": [
+        "config/app/pages/settings-connect-claude.json:253",
         "config/app/pages/settings-general.json:56",
+        "_site/app/settings/connect-claude/index.html:70",
         "_site/app/settings/general/index.html:132"
       ],
       "note": ""
@@ -17868,7 +18020,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/project-settings.ts:36"
+        "config/app/pages/settings-connect-claude.json:229",
+        "src/app/project-settings.ts:36",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -18220,8 +18374,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:73",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:137",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -18244,12 +18398,32 @@
       ],
       "note": ""
     },
+    "Record a decision": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:217",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Record points to unclaimed cloud resource": {
       "bundle": "findings",
       "vars": [],
       "plural": false,
       "where": [
         "config/app/labels.json:1014"
+      ],
+      "note": ""
+    },
+    "Record whether your analytics anonymises IP addresses.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:260",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -18822,6 +18996,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:680"
+      ],
+      "note": ""
+    },
+    "Review answers": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:173",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -19401,6 +19585,15 @@
       ],
       "note": ""
     },
+    "Save change permission": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:26"
+      ],
+      "note": ""
+    },
     "Save changes": {
       "bundle": "core",
       "vars": [],
@@ -19474,6 +19667,16 @@
         "_site/account/settings/index.html:211",
         "_site/app/audits/detail/index.html:187",
         "_site/app/changes/detail/index.html:146"
+      ],
+      "note": ""
+    },
+    "Save pass, fail or not applicable after a person has looked.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:224",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -19654,6 +19857,16 @@
       "plural": false,
       "where": [
         "src/app/decisions.ts:286"
+      ],
+      "note": ""
+    },
+    "Schedule": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:211",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -20449,7 +20662,9 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/send-to-it.ts:88"
+        "config/app/pages/settings-connect-claude.json:265",
+        "src/app/send-to-it.ts:88",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -20664,6 +20879,26 @@
       ],
       "note": ""
     },
+    "Set banned and preferred words.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:248",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
+    "Set or pause the scheduled crawl.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:212",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "Set up schedule and monitoring": {
       "bundle": "core",
       "vars": [],
@@ -20713,6 +20948,16 @@
       "where": [
         "config/app/pages/settings.json:12",
         "_site/app/settings/index.html:111"
+      ],
+      "note": ""
+    },
+    "Settings of a site": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:155",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -21167,8 +21412,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:63",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:77",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -21803,6 +22048,16 @@
       ],
       "note": ""
     },
+    "State of a ticket": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:185",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
     "Stated retention and real lifetimes differ": {
       "bundle": "findings",
       "vars": [],
@@ -22110,6 +22365,16 @@
       "plural": false,
       "where": [
         "src/app/design-blocks.ts:58"
+      ],
+      "note": ""
+    },
+    "Switch an optional audit on or off.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:254",
+        "_site/app/settings/connect-claude/index.html:70"
       ],
       "note": ""
     },
@@ -22581,7 +22846,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:270"
+        "src/app/app-page.ts:272"
       ],
       "note": ""
     },
@@ -22608,7 +22873,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:374"
+        "src/app/app-page.ts:376"
       ],
       "note": ""
     },
@@ -22626,7 +22891,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:268"
+        "src/app/app-page.ts:270"
       ],
       "note": ""
     },
@@ -22927,13 +23192,41 @@
       ],
       "note": ""
     },
+    "The answers your team gave to review questions.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:174",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
+    "The assistant can only read. It cannot make changes.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:14"
+      ],
+      "note": ""
+    },
+    "The assistant may make changes in your account.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:13"
+      ],
+      "note": ""
+    },
     "The audits and incidents of one area.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:65",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:90",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -22951,8 +23244,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:71",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:126",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -23617,8 +23910,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:63",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:78",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -23681,8 +23974,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:68",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:107",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -23711,7 +24004,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:298"
+        "src/app/app-page.ts:300"
       ],
       "note": ""
     },
@@ -23795,8 +24088,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:73",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:138",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -24033,8 +24326,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:66",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:96",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -24583,8 +24876,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:64",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:84",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -24775,8 +25068,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:62",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:72",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -24894,6 +25187,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:155"
+      ],
+      "note": ""
+    },
+    "The tickets already made in your tracker.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:180",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -25090,7 +25393,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:123"
+        "src/app/app-page.ts:124"
       ],
       "note": ""
     },
@@ -25099,7 +25402,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:177"
+        "src/app/app-page.ts:179"
       ],
       "note": ""
     },
@@ -25124,12 +25427,32 @@
       ],
       "note": ""
     },
+    "These tools only read. They are on the Pro plan; on other plans Claude connects but sees none.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:66",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
+    "These work only after you allow changes and save. Claude asks before it changes something if your client is set to ask.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:194",
+        "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
     "They are already on this account.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:269"
+        "src/app/app-page.ts:271"
       ],
       "note": ""
     },
@@ -25138,7 +25461,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:371"
+        "src/app/app-page.ts:373"
       ],
       "note": ""
     },
@@ -25147,7 +25470,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:375"
+        "src/app/app-page.ts:377"
       ],
       "note": ""
     },
@@ -25222,6 +25545,15 @@
       "where": [
         "src/app/domains-manage.ts:127",
         "src/app/onboard-describe.ts:30"
+      ],
+      "note": ""
+    },
+    "This applies to your connector and to your access tokens, including ones you made before.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:23"
       ],
       "note": ""
     },
@@ -25494,7 +25826,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:132"
+        "src/app/app-page.ts:133"
       ],
       "note": ""
     },
@@ -25560,6 +25892,16 @@
       "plural": false,
       "where": [
         "src/app/measurements-blocks.ts:109"
+      ],
+      "note": ""
+    },
+    "Tickets": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:179",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -26987,8 +27329,8 @@
       "plural": false,
       "where": [
         "src/app/analytics-connection.ts:101",
-        "src/app/app-page.ts:139",
-        "src/app/app-page.ts:345",
+        "src/app/app-page.ts:140",
+        "src/app/app-page.ts:347",
         "src/app/crux-key.ts:72"
       ],
       "note": ""
@@ -27017,7 +27359,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:390"
+        "src/app/app-page.ts:392"
       ],
       "note": ""
     },
@@ -27112,7 +27454,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:180"
+        "src/app/app-page.ts:182"
       ],
       "note": ""
     },
@@ -27139,8 +27481,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:194",
-        "src/app/app-page.ts:207"
+        "src/app/app-page.ts:196",
+        "src/app/app-page.ts:209"
       ],
       "note": ""
     },
@@ -27258,6 +27600,15 @@
       "plural": false,
       "where": [
         "src/app/monitoring.ts:144"
+      ],
+      "note": ""
+    },
+    "We couldn't read this setting. Reload to try again.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/mcp-access.ts:65"
       ],
       "note": ""
     },
@@ -27454,7 +27805,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:294"
+        "src/app/app-page.ts:296"
       ],
       "note": ""
     },
@@ -27520,7 +27871,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:271"
+        "src/app/app-page.ts:273"
       ],
       "note": ""
     },
@@ -27646,13 +27997,23 @@
       ],
       "note": ""
     },
+    "What Claude can change": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:193",
+        "_site/app/settings/connect-claude/index.html:69"
+      ],
+      "note": ""
+    },
     "What Claude can read": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:59",
-        "_site/app/settings/connect-claude/index.html:64"
+        "config/app/pages/settings-connect-claude.json:65",
+        "_site/app/settings/connect-claude/index.html:67"
       ],
       "note": ""
     },
@@ -27661,8 +28022,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:72",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:131",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -27695,13 +28056,23 @@
       ],
       "note": ""
     },
+    "What is set up for one site and which connections exist, never a key.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:156",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
     "What is wrong, why it matters and how to fix it, in business and in IT words.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:69",
-        "_site/app/settings/connect-claude/index.html:65"
+        "config/app/pages/settings-connect-claude.json:114",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -27913,6 +28284,16 @@
       ],
       "note": ""
     },
+    "What your team decided about incidents.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:168",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
     "When": {
       "bundle": "core",
       "vars": [],
@@ -27958,6 +28339,26 @@
       "where": [
         "config/app/pages/settings-integrations.json:59",
         "_site/app/settings/integrations/index.html:72"
+      ],
+      "note": ""
+    },
+    "Whether a crawl is asked for or running, and how far it is.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:162",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
+    "Whether a ticket is open or closed.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:186",
+        "_site/app/settings/connect-claude/index.html:68"
       ],
       "note": ""
     },
@@ -28107,7 +28508,9 @@
       "vars": [],
       "plural": false,
       "where": [
+        "config/app/pages/settings-connect-claude.json:247",
         "config/app/pages/settings-general.json:44",
+        "_site/app/settings/connect-claude/index.html:70",
         "_site/app/settings/general/index.html:126"
       ],
       "note": ""
@@ -28374,7 +28777,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:372"
+        "src/app/app-page.ts:374"
       ],
       "note": ""
     },
@@ -28723,6 +29126,16 @@
       ],
       "note": ""
     },
+    "Your domains": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "config/app/pages/settings-connect-claude.json:149",
+        "_site/app/settings/connect-claude/index.html:68"
+      ],
+      "note": ""
+    },
     "Your email address and password, so you can log in. The password is stored only as a cryptographic hash, which cannot be read back.": {
       "bundle": "core",
       "vars": [],
@@ -28870,7 +29283,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-connect-claude.json:62",
+        "config/app/pages/settings-connect-claude.json:71",
         "src/app/shell.ts:203",
         "_site/404.html:45",
         "_site/app/audits/detail/index.html:37",
@@ -30486,7 +30899,7 @@
       "plural": false,
       "where": [
         "src/app/alert-channels.ts:54",
-        "src/app/app-page.ts:207",
+        "src/app/app-page.ts:209",
         "src/app/domains-manage.ts:47",
         "src/app/onboard-review.ts:28"
       ],
@@ -30512,7 +30925,7 @@
       "where": [
         "src/app/access-tokens.ts:111",
         "src/app/access-tokens.ts:84",
-        "src/app/app-page.ts:390",
+        "src/app/app-page.ts:392",
         "src/app/decisions.ts:353",
         "src/app/upload-token.ts:52"
       ],
@@ -30562,7 +30975,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:294"
+        "src/app/app-page.ts:296"
       ],
       "note": ""
     },
@@ -30584,7 +30997,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:180"
+        "src/app/app-page.ts:182"
       ],
       "note": ""
     },
@@ -30679,7 +31092,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:177"
+        "src/app/app-page.ts:179"
       ],
       "note": ""
     },
@@ -30690,7 +31103,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/app-page.ts:177"
+        "src/app/app-page.ts:179"
       ],
       "note": ""
     },
