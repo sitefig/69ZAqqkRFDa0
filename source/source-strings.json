@@ -1,7 +1,7 @@
 {
   "schema": "i18n-source/1",
-  "hash": "dce7be35ba2141c529c601662972b9960614eefa8257bc13daa3a28d0cb314ae",
-  "count": 3263,
+  "hash": "678416ac205e6faeaaa1f11d2843decdce9cce9038da04a8b5c67ba4bd44f1b6",
+  "count": 3270,
   "entries": {
     "\"{label}\" needs the part of sus.bot that makes changes, which isn't connected to this app yet. Nothing was changed.": {
       "bundle": "core",
@@ -515,6 +515,16 @@
       ],
       "note": ""
     },
+    "A dated evidence file with every crawl.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:80",
+        "_site/index.html:47"
+      ],
+      "note": ""
+    },
     "A decision is saved for your team. The next crawl still reports the incident.": {
       "bundle": "core",
       "vars": [],
@@ -620,6 +630,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:89"
+      ],
+      "note": ""
+    },
+    "A fresh crawl every month with what changed since the last one.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:75",
+        "_site/index.html:43"
       ],
       "note": ""
     },
@@ -1324,7 +1344,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:64"
+        "src/app/billing.ts:72"
       ],
       "note": ""
     },
@@ -2384,7 +2404,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/billing.ts:62"
+        "src/app/billing.ts:70"
       ],
       "note": ""
     },
@@ -2393,7 +2413,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:62"
+        "src/app/billing.ts:70"
       ],
       "note": ""
     },
@@ -2630,7 +2650,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/oauth/consent/index.html:40"
+        "_site/oauth/consent/index.html:39"
       ],
       "note": ""
     },
@@ -2639,7 +2659,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/oauth/consent/index.html:41"
+        "_site/oauth/consent/index.html:40"
       ],
       "note": ""
     },
@@ -2692,7 +2712,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-alerts.json:39",
+        "config/app/pages/settings-alerts.json:42",
         "_site/app/settings/alerts/index.html:114"
       ],
       "note": ""
@@ -2819,7 +2839,7 @@
       "where": [
         "config/app/pages/settings-connect-claude.json:40",
         "_site/app/settings/connect-claude/index.html:60",
-        "_site/oauth/consent/index.html:44"
+        "_site/oauth/consent/index.html:43"
       ],
       "note": ""
     },
@@ -3449,7 +3469,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-alerts.json:46",
+        "config/app/pages/settings-alerts.json:49",
         "_site/app/settings/alerts/index.html:115"
       ],
       "note": ""
@@ -3468,7 +3488,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/billing/index.html:74"
+        "_site/app/settings/billing/index.html:94"
       ],
       "note": ""
     },
@@ -4256,7 +4276,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/billing/index.html:74"
+        "_site/app/settings/billing/index.html:94"
       ],
       "note": ""
     },
@@ -4319,7 +4339,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:65"
+        "src/app/billing.ts:73"
       ],
       "note": ""
     },
@@ -4800,7 +4820,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:67"
+        "src/app/billing.ts:75"
       ],
       "note": ""
     },
@@ -4857,24 +4877,6 @@
       "where": [
         "config/app/pages/settings-connect-claude.json:36",
         "_site/app/settings/connect-claude/index.html:60"
-      ],
-      "note": ""
-    },
-    "Choose Free": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/app/settings/billing/index.html:67"
-      ],
-      "note": ""
-    },
-    "Choose Pro": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/app/settings/billing/index.html:72"
       ],
       "note": ""
     },
@@ -4969,6 +4971,18 @@
       "where": [
         "config/app/pages/settings-connect-claude.json:236",
         "_site/app/settings/connect-claude/index.html:70"
+      ],
+      "note": ""
+    },
+    "Choose {plan}: {price}": {
+      "bundle": "core",
+      "vars": [
+        "plan",
+        "price"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/settings-billing.ts:47"
       ],
       "note": ""
     },
@@ -7191,7 +7205,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/oauth/consent/index.html:45"
+        "_site/oauth/consent/index.html:44"
       ],
       "note": ""
     },
@@ -8088,7 +8102,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:61"
+        "src/app/billing.ts:69"
       ],
       "note": ""
     },
@@ -8099,7 +8113,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/billing.ts:61"
+        "src/app/billing.ts:69"
       ],
       "note": ""
     },
@@ -8468,7 +8482,8 @@
         "config/app/pages/incidents-detail.json:22",
         "src/app/findings-blocks.ts:253",
         "_site/app/i/detail/index.html:150",
-        "_site/app/i/detail/index.html:175"
+        "_site/app/i/detail/index.html:175",
+        "_site/app/settings/billing/index.html:79"
       ],
       "note": ""
     },
@@ -9327,16 +9342,6 @@
       ],
       "note": ""
     },
-    "For teams that monitor their site on a schedule.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/app/settings/billing/index.html:70",
-        "_site/index.html:39"
-      ],
-      "note": ""
-    },
     "For your security, this needs a fresh login. Log out, log in, and try again.": {
       "bundle": "core",
       "vars": [],
@@ -9695,8 +9700,18 @@
       "where": [
         "_site/404.html:40",
         "_site/extension/connect/index.html:42",
-        "_site/oauth/consent/index.html:51",
+        "_site/oauth/consent/index.html:50",
         "_site/reset-password/index.html:64"
+      ],
+      "note": ""
+    },
+    "Go-live check": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:69",
+        "_site/index.html:38"
       ],
       "note": ""
     },
@@ -9795,6 +9810,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:62"
+      ],
+      "note": ""
+    },
+    "Granted by hand to operators and partners. Not for sale.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:90",
+        "_site/index.html:55"
       ],
       "note": ""
     },
@@ -12904,6 +12929,16 @@
       ],
       "note": ""
     },
+    "Many client sites side by side.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:85",
+        "_site/index.html:51"
+      ],
+      "note": ""
+    },
     "Many links point to redirected addresses": {
       "bundle": "findings",
       "vars": [],
@@ -13524,7 +13559,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "config/app/pages/settings-alerts.json:44",
+        "config/app/pages/settings-alerts.json:47",
         "_site/app/settings/alerts/index.html:115"
       ],
       "note": ""
@@ -14257,7 +14292,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/index.html:36"
+        "_site/index.html:36",
+        "_site/index.html:40"
       ],
       "note": ""
     },
@@ -14410,7 +14446,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:56"
+        "src/app/billing.ts:64"
       ],
       "note": ""
     },
@@ -15671,8 +15707,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/settings-billing.ts:42",
-        "src/app/settings-billing.ts:55"
+        "src/app/settings-billing.ts:50",
+        "src/app/settings-billing.ts:64"
       ],
       "note": ""
     },
@@ -16968,6 +17004,17 @@
       ],
       "note": ""
     },
+    "Paid once. Active until {date}.": {
+      "bundle": "core",
+      "vars": [
+        "date"
+      ],
+      "plural": false,
+      "where": [
+        "src/app/settings-billing.ts:31"
+      ],
+      "note": ""
+    },
     "Part of monitoring. Once a schedule is saved, critical changes are emailed to the address you signed up with. Turn it off on the Schedule and monitoring page.": {
       "bundle": "core",
       "vars": [],
@@ -17224,7 +17271,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:68"
+        "src/app/billing.ts:76"
       ],
       "note": ""
     },
@@ -17584,6 +17631,16 @@
       ],
       "note": ""
     },
+    "Portfolio": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:84",
+        "_site/index.html:50"
+      ],
+      "note": ""
+    },
     "Position of your citation": {
       "bundle": "findings",
       "vars": [],
@@ -17911,8 +17968,8 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/app/settings/billing/index.html:69",
-        "_site/index.html:38"
+        "_site/app/settings/billing/index.html:89",
+        "_site/index.html:54"
       ],
       "note": ""
     },
@@ -18986,7 +19043,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/oauth/consent/index.html:53"
+        "_site/oauth/consent/index.html:52"
       ],
       "note": ""
     },
@@ -19944,7 +20001,10 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/index.html:40"
+        "_site/index.html:44",
+        "_site/index.html:48",
+        "_site/index.html:52",
+        "_site/index.html:56"
       ],
       "note": ""
     },
@@ -25427,7 +25487,7 @@
       ],
       "note": ""
     },
-    "These tools only read. They are on the Pro plan; on other plans Claude connects but sees none.": {
+    "These tools only read. They are part of every plan, free included.": {
       "bundle": "core",
       "vars": [],
       "plural": false,
@@ -25747,7 +25807,7 @@
       "plural": false,
       "where": [
         "_site/extension/connect/index.html:40",
-        "_site/oauth/consent/index.html:49"
+        "_site/oauth/consent/index.html:48"
       ],
       "note": ""
     },
@@ -25794,7 +25854,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "_site/oauth/consent/index.html:50"
+        "_site/oauth/consent/index.html:49"
       ],
       "note": ""
     },
@@ -26693,7 +26753,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/billing.ts:66"
+        "src/app/billing.ts:74"
       ],
       "note": ""
     },
@@ -26730,6 +26790,16 @@
       "plural": false,
       "where": [
         "config/app/labels.json:1345"
+      ],
+      "note": ""
+    },
+    "Up to 500 pages checked at once, with a fix list in launch order.": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:70",
+        "_site/index.html:39"
       ],
       "note": ""
     },
@@ -27266,6 +27336,16 @@
       ],
       "note": ""
     },
+    "Watch": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "_site/app/settings/billing/index.html:74",
+        "_site/index.html:42"
+      ],
+      "note": ""
+    },
     "We are reading a lot of new sites right now. Try again in a few minutes.": {
       "bundle": "core",
       "vars": [],
@@ -27491,7 +27571,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/settings-billing.ts:59"
+        "src/app/settings-billing.ts:68"
       ],
       "note": ""
     },
@@ -27835,7 +27915,7 @@
       "vars": [],
       "plural": false,
       "where": [
-        "src/app/settings-billing.ts:46"
+        "src/app/settings-billing.ts:54"
       ],
       "note": ""
     },
@@ -29218,15 +29298,6 @@
       ],
       "note": ""
     },
-    "Your plan does not include findings yet. You can connect now, but the tools only return findings on the Pro plan.": {
-      "bundle": "core",
-      "vars": [],
-      "plural": false,
-      "where": [
-        "_site/oauth/consent/index.html:39"
-      ],
-      "note": ""
-    },
     "Your plan does not include scheduled crawls and monitoring. Nothing was saved.": {
       "bundle": "core",
       "vars": [],
@@ -29641,6 +29712,15 @@
       "plural": false,
       "where": [
         "_site/403/index.html:35"
+      ],
+      "note": ""
+    },
+    "once": {
+      "bundle": "core",
+      "vars": [],
+      "plural": false,
+      "where": [
+        "src/app/settings-billing.ts:36"
       ],
       "note": ""
     },
@@ -30938,7 +31018,7 @@
       ],
       "plural": false,
       "where": [
-        "src/app/settings-billing.ts:46"
+        "src/app/settings-billing.ts:54"
       ],
       "note": ""
     },
@@ -31020,7 +31100,7 @@
       "plural": false,
       "where": [
         "src/app/account.ts:227",
-        "src/app/settings-billing.ts:59"
+        "src/app/settings-billing.ts:68"
       ],
       "note": ""
     },
